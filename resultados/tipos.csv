@@ -1,0 +1,301 @@
+﻿id,titulo,dificuldade,modelo,arquivo,tipo_id,nome_binario,posicao,especie,nom,npm,campos_instancia,metodos_lcom,lcom_elegivel,p,q,lcom,lcom_estado
+PROMPT-facil-001,Cadastro de alunos,facil,codellama_7b,prompt_facil_001/codellama_7b/Aluno.java,Aluno@1:7,Aluno,1:7,ClassDeclaration,3,3,5,3,1,2,1,1,ok
+PROMPT-facil-001,Cadastro de alunos,facil,codellama_7b,prompt_facil_001/codellama_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-facil-001,Cadastro de alunos,facil,codegemma_7b,prompt_facil_001/codegemma_7b/Aluno.java,Aluno@1:14,Aluno,1:14,ClassDeclaration,7,7,5,7,1,18,3,15,ok
+PROMPT-facil-001,Cadastro de alunos,facil,codegemma_7b,prompt_facil_001/codegemma_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-facil-001,Cadastro de alunos,facil,qwen2_5_coder_7b,prompt_facil_001/qwen2_5_coder_7b/Aluno.java,Aluno@1:14,Aluno,1:14,ClassDeclaration,6,6,3,6,1,10,5,5,ok
+PROMPT-facil-001,Cadastro de alunos,facil,qwen2_5_coder_7b,prompt_facil_001/qwen2_5_coder_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-facil-002,Conta bancária,facil,codellama_7b,prompt_facil_002/codellama_7b/ContaBancaria.java,ContaBancaria@3:14,ContaBancaria,3:14,ClassDeclaration,4,4,2,3,1,0,3,0,ok
+PROMPT-facil-002,Conta bancária,facil,codegemma_7b,prompt_facil_002/codegemma_7b/ContaBancaria.java,ContaBancaria@1:14,ContaBancaria,1:14,ClassDeclaration,8,8,2,7,1,10,11,0,ok
+PROMPT-facil-002,Conta bancária,facil,qwen2_5_coder_7b,prompt_facil_002/qwen2_5_coder_7b/ContaBancaria.java,ContaBancaria@1:14,ContaBancaria,1:14,ClassDeclaration,4,4,2,4,1,3,3,0,ok
+PROMPT-facil-002,Conta bancária,facil,qwen2_5_coder_7b,prompt_facil_002/qwen2_5_coder_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-facil-003,Cadastro de produtos,facil,codellama_7b,prompt_facil_003/codellama_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-facil-003,Cadastro de produtos,facil,codellama_7b,prompt_facil_003/codellama_7b/Produto.java,Produto@1:14,Produto,1:14,ClassDeclaration,3,3,3,3,1,0,3,0,ok
+PROMPT-facil-003,Cadastro de produtos,facil,codegemma_7b,prompt_facil_003/codegemma_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-facil-003,Cadastro de produtos,facil,codegemma_7b,prompt_facil_003/codegemma_7b/Produto.java,Produto@1:14,Produto,1:14,ClassDeclaration,6,6,3,6,1,8,7,1,ok
+PROMPT-facil-003,Cadastro de produtos,facil,qwen2_5_coder_7b,prompt_facil_003/qwen2_5_coder_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-facil-003,Cadastro de produtos,facil,qwen2_5_coder_7b,prompt_facil_003/qwen2_5_coder_7b/Produto.java,Produto@1:14,Produto,1:14,ClassDeclaration,8,8,3,8,1,15,13,2,ok
+PROMPT-facil-004,Controle de funcionários,facil,codellama_7b,prompt_facil_004/codellama_7b/Funcionario.java,Funcionario@3:14,Funcionario,3:14,ClassDeclaration,8,8,3,7,1,16,5,11,ok
+PROMPT-facil-004,Controle de funcionários,facil,codegemma_7b,prompt_facil_004/codegemma_7b/Funcionario.java,Funcionario@1:14,Funcionario,1:14,ClassDeclaration,3,3,3,2,1,0,1,0,ok
+PROMPT-facil-004,Controle de funcionários,facil,qwen2_5_coder_7b,prompt_facil_004/qwen2_5_coder_7b/Funcionario.java,Funcionario@1:14,Funcionario,1:14,ClassDeclaration,8,8,3,8,1,16,12,4,ok
+PROMPT-facil-004,Controle de funcionários,facil,qwen2_5_coder_7b,prompt_facil_004/qwen2_5_coder_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-facil-005,Biblioteca de livros,facil,codellama_7b,prompt_facil_005/codellama_7b/Livro.java,Livro@1:14,Livro,1:14,ClassDeclaration,6,6,4,6,1,12,3,9,ok
+PROMPT-facil-005,Biblioteca de livros,facil,codellama_7b,prompt_facil_005/codellama_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-facil-005,Biblioteca de livros,facil,codegemma_7b,prompt_facil_005/codegemma_7b/Livro.java,Livro@1:14,Livro,1:14,ClassDeclaration,6,6,4,6,1,12,3,9,ok
+PROMPT-facil-005,Biblioteca de livros,facil,codegemma_7b,prompt_facil_005/codegemma_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-facil-005,Biblioteca de livros,facil,qwen2_5_coder_7b,prompt_facil_005/qwen2_5_coder_7b/Livro.java,Livro@1:14,Livro,1:14,ClassDeclaration,6,6,4,6,1,10,5,5,ok
+PROMPT-facil-005,Biblioteca de livros,facil,qwen2_5_coder_7b,prompt_facil_005/qwen2_5_coder_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-facil-006,Conversor de temperaturas,facil,codellama_7b,prompt_facil_006/codellama_7b/ConversorTemperatura.java,ConversorTemperatura@3:14,ConversorTemperatura,3:14,ClassDeclaration,3,3,0,0,0,,,,na_sem_campos
+PROMPT-facil-006,Conversor de temperaturas,facil,codegemma_7b,prompt_facil_006/codegemma_7b/ConversorTemperatura.java,ConversorTemperatura@1:14,ConversorTemperatura,1:14,ClassDeclaration,3,3,0,0,0,,,,na_sem_campos
+PROMPT-facil-006,Conversor de temperaturas,facil,qwen2_5_coder_7b,prompt_facil_006/qwen2_5_coder_7b/ConversorTemperatura.java,ConversorTemperatura@1:14,ConversorTemperatura,1:14,ClassDeclaration,2,2,0,0,0,,,,na_sem_campos
+PROMPT-facil-006,Conversor de temperaturas,facil,qwen2_5_coder_7b,prompt_facil_006/qwen2_5_coder_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-facil-007,Cadastro de veículos,facil,codellama_7b,prompt_facil_007/codellama_7b/Main.java,Main@1:7,Main,1:7,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-facil-007,Cadastro de veículos,facil,codellama_7b,prompt_facil_007/codellama_7b/Veiculo.java,Veiculo@1:7,Veiculo,1:7,ClassDeclaration,4,4,4,4,1,0,6,0,ok
+PROMPT-facil-007,Cadastro de veículos,facil,codegemma_7b,prompt_facil_007/codegemma_7b/Veiculo.java,Veiculo@1:14,Veiculo,1:14,ClassDeclaration,3,3,4,3,1,0,3,0,ok
+PROMPT-facil-007,Cadastro de veículos,facil,qwen2_5_coder_7b,prompt_facil_007/qwen2_5_coder_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-facil-007,Cadastro de veículos,facil,qwen2_5_coder_7b,prompt_facil_007/qwen2_5_coder_7b/Veiculo.java,Veiculo@1:14,Veiculo,1:14,ClassDeclaration,9,9,4,9,1,30,6,24,ok
+PROMPT-facil-008,Calculadora geométrica,facil,codellama_7b,prompt_facil_008/codellama_7b/Retangulo.java,Retangulo@3:14,Retangulo,3:14,ClassDeclaration,5,5,2,4,1,1,5,0,ok
+PROMPT-facil-008,Calculadora geométrica,facil,codegemma_7b,prompt_facil_008/codegemma_7b/Retangulo.java,Retangulo@1:14,Retangulo,1:14,ClassDeclaration,3,3,2,2,1,0,1,0,ok
+PROMPT-facil-008,Calculadora geométrica,facil,qwen2_5_coder_7b,prompt_facil_008/qwen2_5_coder_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-facil-008,Calculadora geométrica,facil,qwen2_5_coder_7b,prompt_facil_008/qwen2_5_coder_7b/Retangulo.java,Retangulo@1:14,Retangulo,1:14,ClassDeclaration,6,6,2,6,1,4,11,0,ok
+PROMPT-facil-009,Cadastro de clientes,facil,codellama_7b,prompt_facil_009/codellama_7b/Cliente.java,Cliente@1:7,Cliente,1:7,ClassDeclaration,5,5,3,5,1,5,5,0,ok
+PROMPT-facil-009,Cadastro de clientes,facil,codellama_7b,prompt_facil_009/codellama_7b/Main.java,Main@1:7,Main,1:7,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-facil-009,Cadastro de clientes,facil,codegemma_7b,prompt_facil_009/codegemma_7b/Cliente.java,Cliente@1:14,Cliente,1:14,ClassDeclaration,2,2,3,2,1,0,1,0,ok
+PROMPT-facil-009,Cadastro de clientes,facil,codegemma_7b,prompt_facil_009/codegemma_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-facil-009,Cadastro de clientes,facil,qwen2_5_coder_7b,prompt_facil_009/qwen2_5_coder_7b/Cliente.java,Cliente@1:14,Cliente,1:14,ClassDeclaration,8,8,3,8,1,19,9,10,ok
+PROMPT-facil-009,Cadastro de clientes,facil,qwen2_5_coder_7b,prompt_facil_009/qwen2_5_coder_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-facil-010,Controle de estoque simples,facil,codellama_7b,prompt_facil_010/codellama_7b/Estoque.java,Estoque@3:14,Estoque,3:14,ClassDeclaration,4,4,2,3,1,0,3,0,ok
+PROMPT-facil-010,Controle de estoque simples,facil,codegemma_7b,prompt_facil_010/codegemma_7b/Estoque.java,Estoque@1:14,Estoque,1:14,ClassDeclaration,4,4,2,3,1,0,3,0,ok
+PROMPT-facil-010,Controle de estoque simples,facil,qwen2_5_coder_7b,prompt_facil_010/qwen2_5_coder_7b/Estoque.java,Estoque@1:14,Estoque,1:14,ClassDeclaration,4,4,2,4,1,3,3,0,ok
+PROMPT-facil-010,Controle de estoque simples,facil,qwen2_5_coder_7b,prompt_facil_010/qwen2_5_coder_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codellama_7b,prompt_medio_011/codellama_7b/Biblioteca.java,Biblioteca@3:7,Biblioteca,3:7,ClassDeclaration,5,5,1,5,1,0,10,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codellama_7b,prompt_medio_011/codellama_7b/Livro.java,Livro@1:7,Livro,1:7,ClassDeclaration,5,5,3,5,1,7,3,4,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codellama_7b,prompt_medio_011/codellama_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codegemma_7b,prompt_medio_011/codegemma_7b/Biblioteca.java,Biblioteca@3:14,Biblioteca,3:14,ClassDeclaration,4,4,1,4,1,3,3,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codegemma_7b,prompt_medio_011/codegemma_7b/Livro.java,Livro@1:7,Livro,1:7,ClassDeclaration,5,5,3,5,1,5,5,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codegemma_7b,prompt_medio_011/codegemma_7b/Main.java,Main@1:7,Main,1:7,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,qwen2_5_coder_7b,prompt_medio_011/qwen2_5_coder_7b/Biblioteca.java,Biblioteca@4:7,Biblioteca,4:7,ClassDeclaration,5,5,1,5,1,7,3,4,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,qwen2_5_coder_7b,prompt_medio_011/qwen2_5_coder_7b/Livro.java,Livro@1:7,Livro,1:7,ClassDeclaration,6,6,3,6,1,7,8,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,qwen2_5_coder_7b,prompt_medio_011/qwen2_5_coder_7b/Main.java,Main@3:14,Main,3:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-012,Sistema de pedidos,medio,codellama_7b,prompt_medio_012/codellama_7b/ItemPedido.java,ItemPedido@2:14,ItemPedido,2:14,ClassDeclaration,2,2,2,2,1,1,0,1,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codellama_7b,prompt_medio_012/codellama_7b/Pedido.java,Pedido@2:14,Pedido,2:14,ClassDeclaration,3,3,1,3,1,0,3,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codellama_7b,prompt_medio_012/codellama_7b/Produto.java,Produto@2:14,Produto,2:14,ClassDeclaration,2,2,2,2,1,1,0,1,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codegemma_7b,prompt_medio_012/codegemma_7b/ItemPedido.java,ItemPedido@1:7,ItemPedido,1:7,ClassDeclaration,2,2,2,2,1,0,1,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codegemma_7b,prompt_medio_012/codegemma_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-012,Sistema de pedidos,medio,codegemma_7b,prompt_medio_012/codegemma_7b/Pedido.java,Pedido@1:7,Pedido,1:7,ClassDeclaration,3,3,1,3,1,0,3,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codegemma_7b,prompt_medio_012/codegemma_7b/Produto.java,Produto@1:7,Produto,1:7,ClassDeclaration,2,2,2,2,1,1,0,1,ok
+PROMPT-medio-012,Sistema de pedidos,medio,qwen2_5_coder_7b,prompt_medio_012/qwen2_5_coder_7b/ItemPedido.java,ItemPedido@1:7,ItemPedido,1:7,ClassDeclaration,3,3,2,3,1,1,2,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,qwen2_5_coder_7b,prompt_medio_012/qwen2_5_coder_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-012,Sistema de pedidos,medio,qwen2_5_coder_7b,prompt_medio_012/qwen2_5_coder_7b/Pedido.java,Pedido@4:7,Pedido,4:7,ClassDeclaration,3,3,1,3,1,0,3,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,qwen2_5_coder_7b,prompt_medio_012/qwen2_5_coder_7b/Produto.java,Produto@1:7,Produto,1:7,ClassDeclaration,2,2,2,2,1,1,0,1,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codellama_7b,prompt_medio_013/codellama_7b/Banco.java,Banco@3:7,Banco,3:7,ClassDeclaration,3,3,1,3,1,0,3,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codellama_7b,prompt_medio_013/codellama_7b/ContaBancaria.java,ContaBancaria@1:7,ContaBancaria,1:7,ClassDeclaration,3,3,2,3,1,0,3,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codellama_7b,prompt_medio_013/codellama_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codegemma_7b,prompt_medio_013/codegemma_7b/Banco.java,Banco@3:7,Banco,3:7,ClassDeclaration,3,3,1,3,1,0,3,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codegemma_7b,prompt_medio_013/codegemma_7b/ContaBancaria.java,ContaBancaria@1:7,ContaBancaria,1:7,ClassDeclaration,6,6,3,6,1,7,8,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codegemma_7b,prompt_medio_013/codegemma_7b/SistemaBancario.java,SistemaBancario@1:14,SistemaBancario,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,qwen2_5_coder_7b,prompt_medio_013/qwen2_5_coder_7b/Banco.java,Banco@5:7,Banco,5:7,ClassDeclaration,3,3,1,3,1,0,3,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,qwen2_5_coder_7b,prompt_medio_013/qwen2_5_coder_7b/ContaBancaria.java,ContaBancaria@1:7,ContaBancaria,1:7,ClassDeclaration,4,4,2,4,1,3,3,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,qwen2_5_coder_7b,prompt_medio_013/qwen2_5_coder_7b/Main.java,Main@3:14,Main,3:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-014,Sistema de notas escolares,medio,codellama_7b,prompt_medio_014/codellama_7b/Aluno.java,Aluno@2:14,Aluno,2:14,ClassDeclaration,5,5,3,5,1,7,3,4,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codellama_7b,prompt_medio_014/codellama_7b/Disciplina.java,Disciplina@2:14,Disciplina,2:14,ClassDeclaration,4,4,2,4,1,3,3,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codellama_7b,prompt_medio_014/codellama_7b/SistemaEscolar.java,SistemaEscolar@2:14,SistemaEscolar,2:14,ClassDeclaration,7,5,2,7,1,19,2,17,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codegemma_7b,prompt_medio_014/codegemma_7b/Aluno.java,Aluno@1:7,Aluno,1:7,ClassDeclaration,1,1,2,1,0,,,,na_poucos_metodos
+PROMPT-medio-014,Sistema de notas escolares,medio,codegemma_7b,prompt_medio_014/codegemma_7b/Disciplina.java,Disciplina@1:7,Disciplina,1:7,ClassDeclaration,2,2,2,2,1,0,1,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codegemma_7b,prompt_medio_014/codegemma_7b/SistemaEscolar.java,SistemaEscolar@1:14,SistemaEscolar,1:14,ClassDeclaration,4,4,2,4,1,6,0,6,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,qwen2_5_coder_7b,prompt_medio_014/qwen2_5_coder_7b/Aluno.java,Aluno@4:7,Aluno,4:7,ClassDeclaration,6,6,2,6,1,9,6,3,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,qwen2_5_coder_7b,prompt_medio_014/qwen2_5_coder_7b/Disciplina.java,Disciplina@4:7,Disciplina,4:7,ClassDeclaration,4,4,2,4,1,3,3,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,qwen2_5_coder_7b,prompt_medio_014/qwen2_5_coder_7b/Main.java,Main@3:14,Main,3:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-014,Sistema de notas escolares,medio,qwen2_5_coder_7b,prompt_medio_014/qwen2_5_coder_7b/SistemaEscolar.java,SistemaEscolar@4:7,SistemaEscolar,4:7,ClassDeclaration,6,4,1,6,1,14,1,13,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,codellama_7b,prompt_medio_015/codellama_7b/Estacionamento.java,estacionamento.Estacionamento@6:14,estacionamento.Estacionamento,6:14,ClassDeclaration,4,4,2,3,1,0,3,0,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,codellama_7b,prompt_medio_015/codellama_7b/Veiculo.java,estacionamento.Veiculo@3:7,estacionamento.Veiculo,3:7,ClassDeclaration,3,3,3,3,1,3,0,3,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,codegemma_7b,prompt_medio_015/codegemma_7b/Estacionamento.java,Estacionamento@1:14,Estacionamento,1:14,ClassDeclaration,3,3,3,3,1,0,3,0,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,codegemma_7b,prompt_medio_015/codegemma_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,codegemma_7b,prompt_medio_015/codegemma_7b/Veiculo.java,Veiculo@1:14,Veiculo,1:14,ClassDeclaration,3,3,3,3,1,3,0,3,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,qwen2_5_coder_7b,prompt_medio_015/qwen2_5_coder_7b/Estacionamento.java,Estacionamento@4:7,Estacionamento,4:7,ClassDeclaration,4,4,2,4,1,2,4,0,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,qwen2_5_coder_7b,prompt_medio_015/qwen2_5_coder_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,qwen2_5_coder_7b,prompt_medio_015/qwen2_5_coder_7b/Veiculo.java,Veiculo@3:7,Veiculo,3:7,ClassDeclaration,4,4,3,4,1,3,3,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,codellama_7b,prompt_medio_016/codellama_7b/Agenda.java,br.com.agenda.Agenda@6:14,br.com.agenda.Agenda,6:14,ClassDeclaration,4,4,1,4,1,0,6,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,codellama_7b,prompt_medio_016/codellama_7b/Contato.java,br.com.agenda.Contato@3:7,br.com.agenda.Contato,3:7,ClassDeclaration,6,6,3,6,1,12,3,9,ok
+PROMPT-medio-016,Agenda de contatos,medio,codellama_7b,prompt_medio_016/codellama_7b/Main.java,br.com.agenda.Main@3:14,br.com.agenda.Main,3:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-016,Agenda de contatos,medio,codegemma_7b,prompt_medio_016/codegemma_7b/Agenda.java,Agenda@1:14,Agenda,1:14,ClassDeclaration,4,4,1,4,1,0,6,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,codegemma_7b,prompt_medio_016/codegemma_7b/Contato.java,Contato@1:7,Contato,1:7,ClassDeclaration,3,3,3,3,1,3,0,3,ok
+PROMPT-medio-016,Agenda de contatos,medio,codegemma_7b,prompt_medio_016/codegemma_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-016,Agenda de contatos,medio,qwen2_5_coder_7b,prompt_medio_016/qwen2_5_coder_7b/Agenda.java,Agenda@4:14,Agenda,4:14,ClassDeclaration,4,4,1,4,1,0,6,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,qwen2_5_coder_7b,prompt_medio_016/qwen2_5_coder_7b/Contato.java,Contato@1:7,Contato,1:7,ClassDeclaration,4,4,3,4,1,3,3,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,qwen2_5_coder_7b,prompt_medio_016/qwen2_5_coder_7b/Main.java,Main@3:14,Main,3:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Hospede.java,br.com.reservas.Hospede@5:14,br.com.reservas.Hospede,5:14,ClassDeclaration,10,10,4,10,1,36,9,27,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Main.java,br.com.reservas.Main@5:14,br.com.reservas.Main,5:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Quarto.java,br.com.reservas.Quarto@3:14,br.com.reservas.Quarto,3:14,ClassDeclaration,6,6,3,6,1,12,3,9,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Reserva.java,br.com.reservas.Reserva@5:14,br.com.reservas.Reserva,5:14,ClassDeclaration,10,10,4,10,1,32,13,19,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codegemma_7b,prompt_medio_017/codegemma_7b/Hospede.java,Hospede@1:7,Hospede,1:7,ClassDeclaration,2,2,2,2,1,1,0,1,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codegemma_7b,prompt_medio_017/codegemma_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codegemma_7b,prompt_medio_017/codegemma_7b/Quarto.java,Quarto@1:7,Quarto,1:7,ClassDeclaration,4,4,3,4,1,5,1,4,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codegemma_7b,prompt_medio_017/codegemma_7b/Reserva.java,Reserva@1:7,Reserva,1:7,ClassDeclaration,4,4,4,4,1,6,0,6,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/Hospede.java,Hospede@1:7,Hospede,1:7,ClassDeclaration,3,3,2,3,1,1,2,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/Main.java,Main@3:14,Main,3:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/Quarto.java,Quarto@1:7,Quarto,1:7,ClassDeclaration,5,5,3,5,1,7,3,4,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/Reserva.java,Reserva@3:7,Reserva,3:7,ClassDeclaration,5,5,4,5,1,6,4,2,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/SistemaReservas.java,SistemaReservas@5:14,SistemaReservas,5:14,ClassDeclaration,3,3,2,3,1,2,1,1,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codellama_7b,prompt_medio_018/codellama_7b/GerenciadorTarefas.java,br.com.gerenciador.tarefas.GerenciadorTarefas@3:14,br.com.gerenciador.tarefas.GerenciadorTarefas,3:14,ClassDeclaration,5,5,1,5,1,4,6,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codellama_7b,prompt_medio_018/codellama_7b/Main.java,br.com.gerenciador.tarefas.Main@3:14,br.com.gerenciador.tarefas.Main,3:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codellama_7b,prompt_medio_018/codellama_7b/Prioridade.java,br.com.gerenciador.tarefas.Prioridade@3:14,br.com.gerenciador.tarefas.Prioridade,3:14,ClassDeclaration,2,2,1,2,1,0,1,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codellama_7b,prompt_medio_018/codellama_7b/Tarefa.java,br.com.gerenciador.tarefas.Tarefa@3:14,br.com.gerenciador.tarefas.Tarefa,3:14,ClassDeclaration,6,6,3,6,1,12,3,9,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codegemma_7b,prompt_medio_018/codegemma_7b/GerenciadorTarefas.java,GerenciadorTarefas@1:14,GerenciadorTarefas,1:14,ClassDeclaration,5,5,1,5,1,0,10,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codegemma_7b,prompt_medio_018/codegemma_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codegemma_7b,prompt_medio_018/codegemma_7b/Tarefa.java,Tarefa@1:14,Tarefa,1:14,ClassDeclaration,4,4,3,4,1,5,1,4,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,qwen2_5_coder_7b,prompt_medio_018/qwen2_5_coder_7b/GerenciadorTarefas.java,GerenciadorTarefas@5:7,GerenciadorTarefas,5:7,ClassDeclaration,6,6,1,6,1,5,10,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,qwen2_5_coder_7b,prompt_medio_018/qwen2_5_coder_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,qwen2_5_coder_7b,prompt_medio_018/qwen2_5_coder_7b/Tarefa.java,Tarefa@1:7,Tarefa,1:7,ClassDeclaration,5,5,3,5,1,5,5,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codellama_7b,prompt_medio_019/codellama_7b/Main.java,br.com.exercicio.Main@3:14,br.com.exercicio.Main,3:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-019,Sistema de controle de vendas,medio,codellama_7b,prompt_medio_019/codellama_7b/Produto.java,br.com.exercicio.Produto@3:7,br.com.exercicio.Produto,3:7,ClassDeclaration,3,3,3,3,1,3,0,3,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codellama_7b,prompt_medio_019/codellama_7b/Venda.java,br.com.exercicio.Venda@6:14,br.com.exercicio.Venda,6:14,ClassDeclaration,3,3,2,3,1,0,3,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codellama_7b,prompt_medio_019/codellama_7b/Vendedor.java,br.com.exercicio.Vendedor@6:7,br.com.exercicio.Vendedor,6:7,ClassDeclaration,2,2,2,2,1,0,1,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codegemma_7b,prompt_medio_019/codegemma_7b/ItemVenda.java,ItemVenda@1:7,ItemVenda,1:7,ClassDeclaration,1,1,2,1,0,,,,na_poucos_metodos
+PROMPT-medio-019,Sistema de controle de vendas,medio,codegemma_7b,prompt_medio_019/codegemma_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-019,Sistema de controle de vendas,medio,codegemma_7b,prompt_medio_019/codegemma_7b/Produto.java,Produto@1:7,Produto,1:7,ClassDeclaration,2,2,2,2,1,1,0,1,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codegemma_7b,prompt_medio_019/codegemma_7b/Venda.java,Venda@1:7,Venda,1:7,ClassDeclaration,3,3,2,3,1,0,3,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codegemma_7b,prompt_medio_019/codegemma_7b/Vendedor.java,Vendedor@1:7,Vendedor,1:7,ClassDeclaration,3,3,2,3,1,2,1,1,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,qwen2_5_coder_7b,prompt_medio_019/qwen2_5_coder_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-019,Sistema de controle de vendas,medio,qwen2_5_coder_7b,prompt_medio_019/qwen2_5_coder_7b/Produto.java,Produto@1:7,Produto,1:7,ClassDeclaration,2,2,2,2,1,1,0,1,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,qwen2_5_coder_7b,prompt_medio_019/qwen2_5_coder_7b/Venda.java,Venda@4:7,Venda,4:7,ClassDeclaration,3,3,3,3,1,2,1,1,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,qwen2_5_coder_7b,prompt_medio_019/qwen2_5_coder_7b/Vendedor.java,Vendedor@4:7,Vendedor,4:7,ClassDeclaration,4,4,2,4,1,3,3,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codellama_7b,prompt_medio_020/codellama_7b/Catalogo.java,Catalogo@4:14,Catalogo,4:14,ClassDeclaration,2,2,1,2,1,0,1,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codellama_7b,prompt_medio_020/codellama_7b/Filme.java,Filme@1:14,Filme,1:14,ClassDeclaration,1,1,1,1,0,,,,na_poucos_metodos
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codellama_7b,prompt_medio_020/codellama_7b/Main.java,Main@3:14,Main,3:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codellama_7b,prompt_medio_020/codellama_7b/Midia.java,Midia@1:14,Midia,1:14,ClassDeclaration,2,2,2,2,1,1,0,1,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codellama_7b,prompt_medio_020/codellama_7b/Musica.java,Musica@1:14,Musica,1:14,ClassDeclaration,2,2,2,2,1,1,0,1,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codegemma_7b,prompt_medio_020/codegemma_7b/Catalogo.java,Catalogo@1:14,Catalogo,1:14,ClassDeclaration,2,2,1,2,1,0,1,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codegemma_7b,prompt_medio_020/codegemma_7b/Filme.java,Filme@1:14,Filme,1:14,ClassDeclaration,1,1,1,1,0,,,,na_poucos_metodos
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codegemma_7b,prompt_medio_020/codegemma_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codegemma_7b,prompt_medio_020/codegemma_7b/Midia.java,Midia@1:14,Midia,1:14,ClassDeclaration,2,2,2,2,1,1,0,1,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codegemma_7b,prompt_medio_020/codegemma_7b/Musica.java,Musica@1:14,Musica,1:14,ClassDeclaration,2,2,2,2,1,1,0,1,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Catalogo.java,Catalogo@4:7,Catalogo,4:7,ClassDeclaration,2,2,1,2,1,0,1,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Filme.java,Filme@1:7,Filme,1:7,ClassDeclaration,3,3,1,3,1,0,3,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Main.java,Main@3:14,Main,3:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Midia.java,Midia@1:16,Midia,1:16,ClassDeclaration,5,5,2,5,1,4,6,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Musica.java,Musica@1:7,Musica,1:7,ClassDeclaration,5,5,2,5,1,4,6,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codellama_7b,prompt_dificil_021/codellama_7b/Funcionario.java,br.com.exemplo.Funcionario@3:16,br.com.exemplo.Funcionario,3:16,ClassDeclaration,3,3,2,2,1,1,0,1,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codellama_7b,prompt_dificil_021/codellama_7b/FuncionarioCLT.java,br.com.exemplo.FuncionarioCLT@3:7,br.com.exemplo.FuncionarioCLT,3:7,ClassDeclaration,3,3,1,3,1,2,1,1,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codellama_7b,prompt_dificil_021/codellama_7b/FuncionarioPJ.java,br.com.exemplo.FuncionarioPJ@3:7,br.com.exemplo.FuncionarioPJ,3:7,ClassDeclaration,3,3,1,3,1,2,1,1,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codellama_7b,prompt_dificil_021/codellama_7b/SistemaFuncionarios.java,br.com.exemplo.SistemaFuncionarios@6:14,br.com.exemplo.SistemaFuncionarios,6:14,ClassDeclaration,3,3,1,2,1,0,1,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codegemma_7b,prompt_dificil_021/codegemma_7b/Funcionario.java,Funcionario@1:23,Funcionario,1:23,ClassDeclaration,3,3,2,2,1,1,0,1,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codegemma_7b,prompt_dificil_021/codegemma_7b/FuncionarioCLT.java,FuncionarioCLT@1:14,FuncionarioCLT,1:14,ClassDeclaration,1,1,1,1,0,,,,na_poucos_metodos
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codegemma_7b,prompt_dificil_021/codegemma_7b/FuncionarioPJ.java,FuncionarioPJ@1:14,FuncionarioPJ,1:14,ClassDeclaration,1,1,1,1,0,,,,na_poucos_metodos
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codegemma_7b,prompt_dificil_021/codegemma_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,qwen2_5_coder_7b,prompt_dificil_021/qwen2_5_coder_7b/Funcionario.java,Funcionario@1:23,Funcionario,1:23,ClassDeclaration,5,5,2,4,1,4,2,2,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,qwen2_5_coder_7b,prompt_dificil_021/qwen2_5_coder_7b/FuncionarioCLT.java,FuncionarioCLT@1:14,FuncionarioCLT,1:14,ClassDeclaration,1,1,1,1,0,,,,na_poucos_metodos
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,qwen2_5_coder_7b,prompt_dificil_021/qwen2_5_coder_7b/FuncionarioPJ.java,FuncionarioPJ@1:14,FuncionarioPJ,1:14,ClassDeclaration,1,1,1,1,0,,,,na_poucos_metodos
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,qwen2_5_coder_7b,prompt_dificil_021/qwen2_5_coder_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codellama_7b,prompt_dificil_022/codellama_7b/Circulo.java,Circulo@2:14,Circulo,2:14,ClassDeclaration,1,1,1,1,0,,,,na_poucos_metodos
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codellama_7b,prompt_dificil_022/codellama_7b/FormaGeometrica.java,FormaGeometrica@2:23,FormaGeometrica,2:23,ClassDeclaration,3,3,1,2,1,0,1,0,ok
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codellama_7b,prompt_dificil_022/codellama_7b/Principal.java,Principal@2:14,Principal,2:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codellama_7b,prompt_dificil_022/codellama_7b/Retangulo.java,Retangulo@2:14,Retangulo,2:14,ClassDeclaration,1,1,2,1,0,,,,na_poucos_metodos
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codellama_7b,prompt_dificil_022/codellama_7b/Triangulo.java,Triangulo@2:14,Triangulo,2:14,ClassDeclaration,1,1,2,1,0,,,,na_poucos_metodos
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codegemma_7b,prompt_dificil_022/codegemma_7b/AreaCalculadora.java,AreaCalculadora@4:14,AreaCalculadora,4:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codegemma_7b,prompt_dificil_022/codegemma_7b/Circulo.java,Circulo@1:7,Circulo,1:7,ClassDeclaration,1,1,1,1,0,,,,na_poucos_metodos
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codegemma_7b,prompt_dificil_022/codegemma_7b/FormaGeometrica.java,FormaGeometrica@1:16,FormaGeometrica,1:16,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codegemma_7b,prompt_dificil_022/codegemma_7b/Retangulo.java,Retangulo@1:7,Retangulo,1:7,ClassDeclaration,1,1,2,1,0,,,,na_poucos_metodos
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codegemma_7b,prompt_dificil_022/codegemma_7b/Triangulo.java,Triangulo@1:7,Triangulo,1:7,ClassDeclaration,1,1,2,1,0,,,,na_poucos_metodos
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,qwen2_5_coder_7b,prompt_dificil_022/qwen2_5_coder_7b/Circulo.java,Circulo@1:7,Circulo,1:7,ClassDeclaration,1,1,1,1,0,,,,na_poucos_metodos
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,qwen2_5_coder_7b,prompt_dificil_022/qwen2_5_coder_7b/FormaGeometrica.java,FormaGeometrica@1:16,FormaGeometrica,1:16,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,qwen2_5_coder_7b,prompt_dificil_022/qwen2_5_coder_7b/Main.java,Main@4:14,Main,4:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,qwen2_5_coder_7b,prompt_dificil_022/qwen2_5_coder_7b/Retangulo.java,Retangulo@1:7,Retangulo,1:7,ClassDeclaration,1,1,2,1,0,,,,na_poucos_metodos
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,qwen2_5_coder_7b,prompt_dificil_022/qwen2_5_coder_7b/Triangulo.java,Triangulo@1:7,Triangulo,1:7,ClassDeclaration,1,1,2,1,0,,,,na_poucos_metodos
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codellama_7b,prompt_dificil_023/codellama_7b/Compra.java,br.com.exercicio.Compra@5:14,br.com.exercicio.Compra,5:14,ClassDeclaration,2,2,1,1,0,,,,na_poucos_metodos
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codellama_7b,prompt_dificil_023/codellama_7b/MetodoPagamento.java,br.com.exercicio.MetodoPagamento@3:11,br.com.exercicio.MetodoPagamento,3:11,Interface,1,1,,,0,,,,na_especie
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codellama_7b,prompt_dificil_023/codellama_7b/PagamentoBoleto.java,br.com.exercicio.PagamentoBoleto@3:7,br.com.exercicio.PagamentoBoleto,3:7,ClassDeclaration,1,1,0,1,0,,,,na_sem_campos
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codellama_7b,prompt_dificil_023/codellama_7b/PagamentoCartao.java,br.com.exercicio.PagamentoCartao@3:7,br.com.exercicio.PagamentoCartao,3:7,ClassDeclaration,1,1,0,1,0,,,,na_sem_campos
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codellama_7b,prompt_dificil_023/codellama_7b/PagamentoPix.java,br.com.exercicio.PagamentoPix@3:7,br.com.exercicio.PagamentoPix,3:7,ClassDeclaration,1,1,0,1,0,,,,na_sem_campos
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codegemma_7b,prompt_dificil_023/codegemma_7b/Compra.java,Compra@1:7,Compra,1:7,ClassDeclaration,1,1,1,1,0,,,,na_poucos_metodos
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codegemma_7b,prompt_dificil_023/codegemma_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codegemma_7b,prompt_dificil_023/codegemma_7b/MetodoPagamento.java,MetodoPagamento@1:11,MetodoPagamento,1:11,Interface,1,1,,,0,,,,na_especie
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codegemma_7b,prompt_dificil_023/codegemma_7b/PagamentoBoleto.java,PagamentoBoleto@1:7,PagamentoBoleto,1:7,ClassDeclaration,1,1,1,1,0,,,,na_poucos_metodos
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codegemma_7b,prompt_dificil_023/codegemma_7b/PagamentoCartao.java,PagamentoCartao@1:7,PagamentoCartao,1:7,ClassDeclaration,1,1,2,1,0,,,,na_poucos_metodos
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codegemma_7b,prompt_dificil_023/codegemma_7b/PagamentoPix.java,PagamentoPix@1:7,PagamentoPix,1:7,ClassDeclaration,1,1,1,1,0,,,,na_poucos_metodos
+PROMPT-dificil-023,Sistema de pagamentos,dificil,qwen2_5_coder_7b,prompt_dificil_023/qwen2_5_coder_7b/Compra.java,Compra@1:14,Compra,1:14,ClassDeclaration,1,1,1,1,0,,,,na_poucos_metodos
+PROMPT-dificil-023,Sistema de pagamentos,dificil,qwen2_5_coder_7b,prompt_dificil_023/qwen2_5_coder_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-023,Sistema de pagamentos,dificil,qwen2_5_coder_7b,prompt_dificil_023/qwen2_5_coder_7b/MetodoPagamento.java,MetodoPagamento@1:18,MetodoPagamento,1:18,Interface,1,1,,,0,,,,na_especie
+PROMPT-dificil-023,Sistema de pagamentos,dificil,qwen2_5_coder_7b,prompt_dificil_023/qwen2_5_coder_7b/PagamentoBoleto.java,PagamentoBoleto@1:14,PagamentoBoleto,1:14,ClassDeclaration,1,1,0,1,0,,,,na_sem_campos
+PROMPT-dificil-023,Sistema de pagamentos,dificil,qwen2_5_coder_7b,prompt_dificil_023/qwen2_5_coder_7b/PagamentoCartao.java,PagamentoCartao@1:14,PagamentoCartao,1:14,ClassDeclaration,1,1,0,1,0,,,,na_sem_campos
+PROMPT-dificil-023,Sistema de pagamentos,dificil,qwen2_5_coder_7b,prompt_dificil_023/qwen2_5_coder_7b/PagamentoPix.java,PagamentoPix@1:14,PagamentoPix,1:14,ClassDeclaration,1,1,0,1,0,,,,na_sem_campos
+PROMPT-dificil-024,Sistema de animais,dificil,codellama_7b,prompt_dificil_024/codellama_7b/Animal.java,Animal@2:16,Animal,2:16,ClassDeclaration,3,3,2,2,1,1,0,1,ok
+PROMPT-dificil-024,Sistema de animais,dificil,codellama_7b,prompt_dificil_024/codellama_7b/Cachorro.java,Cachorro@2:7,Cachorro,2:7,ClassDeclaration,1,1,0,1,0,,,,na_sem_campos
+PROMPT-dificil-024,Sistema de animais,dificil,codellama_7b,prompt_dificil_024/codellama_7b/Gato.java,Gato@2:7,Gato,2:7,ClassDeclaration,1,1,0,1,0,,,,na_sem_campos
+PROMPT-dificil-024,Sistema de animais,dificil,codellama_7b,prompt_dificil_024/codellama_7b/Main.java,Main@2:14,Main,2:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-024,Sistema de animais,dificil,codellama_7b,prompt_dificil_024/codellama_7b/Vaca.java,Vaca@2:7,Vaca,2:7,ClassDeclaration,1,1,0,1,0,,,,na_sem_campos
+PROMPT-dificil-024,Sistema de animais,dificil,codegemma_7b,prompt_dificil_024/codegemma_7b/Animal.java,Animal@1:23,Animal,1:23,ClassDeclaration,1,1,2,0,0,,,,na_poucos_metodos
+PROMPT-dificil-024,Sistema de animais,dificil,codegemma_7b,prompt_dificil_024/codegemma_7b/Cachorro.java,Cachorro@1:14,Cachorro,1:14,ClassDeclaration,1,1,0,1,0,,,,na_sem_campos
+PROMPT-dificil-024,Sistema de animais,dificil,codegemma_7b,prompt_dificil_024/codegemma_7b/Gato.java,Gato@1:14,Gato,1:14,ClassDeclaration,1,1,0,1,0,,,,na_sem_campos
+PROMPT-dificil-024,Sistema de animais,dificil,codegemma_7b,prompt_dificil_024/codegemma_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-024,Sistema de animais,dificil,codegemma_7b,prompt_dificil_024/codegemma_7b/Vaca.java,Vaca@1:14,Vaca,1:14,ClassDeclaration,1,1,0,1,0,,,,na_sem_campos
+PROMPT-dificil-024,Sistema de animais,dificil,qwen2_5_coder_7b,prompt_dificil_024/qwen2_5_coder_7b/Animal.java,Animal@1:23,Animal,1:23,ClassDeclaration,5,5,2,4,1,4,2,2,ok
+PROMPT-dificil-024,Sistema de animais,dificil,qwen2_5_coder_7b,prompt_dificil_024/qwen2_5_coder_7b/Cachorro.java,Cachorro@1:14,Cachorro,1:14,ClassDeclaration,1,1,0,1,0,,,,na_sem_campos
+PROMPT-dificil-024,Sistema de animais,dificil,qwen2_5_coder_7b,prompt_dificil_024/qwen2_5_coder_7b/Gato.java,Gato@1:14,Gato,1:14,ClassDeclaration,1,1,0,1,0,,,,na_sem_campos
+PROMPT-dificil-024,Sistema de animais,dificil,qwen2_5_coder_7b,prompt_dificil_024/qwen2_5_coder_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-024,Sistema de animais,dificil,qwen2_5_coder_7b,prompt_dificil_024/qwen2_5_coder_7b/Vaca.java,Vaca@1:14,Vaca,1:14,ClassDeclaration,1,1,0,1,0,,,,na_sem_campos
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codellama_7b,prompt_dificil_025/codellama_7b/Carro.java,Carro@1:7,Carro,1:7,ClassDeclaration,1,1,1,1,0,,,,na_poucos_metodos
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codellama_7b,prompt_dificil_025/codellama_7b/Main.java,Main@3:14,Main,3:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codellama_7b,prompt_dificil_025/codellama_7b/Moto.java,Moto@1:7,Moto,1:7,ClassDeclaration,1,1,1,1,0,,,,na_poucos_metodos
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codellama_7b,prompt_dificil_025/codellama_7b/Veiculo.java,Veiculo@1:16,Veiculo,1:16,ClassDeclaration,4,4,3,3,1,3,0,3,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codegemma_7b,prompt_dificil_025/codegemma_7b/Carro.java,Carro@1:7,Carro,1:7,ClassDeclaration,1,1,1,1,0,,,,na_poucos_metodos
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codegemma_7b,prompt_dificil_025/codegemma_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codegemma_7b,prompt_dificil_025/codegemma_7b/Moto.java,Moto@1:7,Moto,1:7,ClassDeclaration,1,1,1,1,0,,,,na_poucos_metodos
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codegemma_7b,prompt_dificil_025/codegemma_7b/Veiculo.java,Veiculo@1:23,Veiculo,1:23,ClassDeclaration,4,4,3,3,1,3,0,3,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,qwen2_5_coder_7b,prompt_dificil_025/qwen2_5_coder_7b/Carro.java,Carro@1:14,Carro,1:14,ClassDeclaration,1,1,1,1,0,,,,na_poucos_metodos
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,qwen2_5_coder_7b,prompt_dificil_025/qwen2_5_coder_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,qwen2_5_coder_7b,prompt_dificil_025/qwen2_5_coder_7b/Moto.java,Moto@1:14,Moto,1:14,ClassDeclaration,1,1,1,1,0,,,,na_poucos_metodos
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,qwen2_5_coder_7b,prompt_dificil_025/qwen2_5_coder_7b/Veiculo.java,Veiculo@1:23,Veiculo,1:23,ClassDeclaration,4,4,3,3,1,3,0,3,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,codellama_7b,prompt_dificil_026/codellama_7b/GerenciadorNotificacoes.java,GerenciadorNotificacoes@2:14,GerenciadorNotificacoes,2:14,ClassDeclaration,2,2,1,2,1,0,1,0,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,codellama_7b,prompt_dificil_026/codellama_7b/Notificacao.java,Notificacao@2:18,Notificacao,2:18,Interface,1,1,,,0,,,,na_especie
+PROMPT-dificil-026,Sistema de notificações,dificil,codellama_7b,prompt_dificil_026/codellama_7b/NotificacaoEmail.java,NotificacaoEmail@2:14,NotificacaoEmail,2:14,ClassDeclaration,1,1,3,1,0,,,,na_poucos_metodos
+PROMPT-dificil-026,Sistema de notificações,dificil,codellama_7b,prompt_dificil_026/codellama_7b/NotificacaoPush.java,NotificacaoPush@2:14,NotificacaoPush,2:14,ClassDeclaration,1,1,3,1,0,,,,na_poucos_metodos
+PROMPT-dificil-026,Sistema de notificações,dificil,codellama_7b,prompt_dificil_026/codellama_7b/NotificacaoSMS.java,NotificacaoSMS@2:14,NotificacaoSMS,2:14,ClassDeclaration,1,1,2,1,0,,,,na_poucos_metodos
+PROMPT-dificil-026,Sistema de notificações,dificil,codegemma_7b,prompt_dificil_026/codegemma_7b/GerenciadorNotificacoes.java,GerenciadorNotificacoes@1:14,GerenciadorNotificacoes,1:14,ClassDeclaration,1,1,1,1,0,,,,na_poucos_metodos
+PROMPT-dificil-026,Sistema de notificações,dificil,codegemma_7b,prompt_dificil_026/codegemma_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-026,Sistema de notificações,dificil,codegemma_7b,prompt_dificil_026/codegemma_7b/Notificacao.java,Notificacao@1:18,Notificacao,1:18,Interface,1,1,,,0,,,,na_especie
+PROMPT-dificil-026,Sistema de notificações,dificil,codegemma_7b,prompt_dificil_026/codegemma_7b/NotificacaoEmail.java,NotificacaoEmail@1:14,NotificacaoEmail,1:14,ClassDeclaration,1,1,2,1,0,,,,na_poucos_metodos
+PROMPT-dificil-026,Sistema de notificações,dificil,codegemma_7b,prompt_dificil_026/codegemma_7b/NotificacaoPush.java,NotificacaoPush@1:14,NotificacaoPush,1:14,ClassDeclaration,1,1,2,1,0,,,,na_poucos_metodos
+PROMPT-dificil-026,Sistema de notificações,dificil,codegemma_7b,prompt_dificil_026/codegemma_7b/NotificacaoSMS.java,NotificacaoSMS@1:14,NotificacaoSMS,1:14,ClassDeclaration,1,1,2,1,0,,,,na_poucos_metodos
+PROMPT-dificil-026,Sistema de notificações,dificil,qwen2_5_coder_7b,prompt_dificil_026/qwen2_5_coder_7b/GerenciadorNotificacoes.java,GerenciadorNotificacoes@1:14,GerenciadorNotificacoes,1:14,ClassDeclaration,2,2,1,2,1,0,1,0,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,qwen2_5_coder_7b,prompt_dificil_026/qwen2_5_coder_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-026,Sistema de notificações,dificil,qwen2_5_coder_7b,prompt_dificil_026/qwen2_5_coder_7b/Notificacao.java,Notificacao@1:18,Notificacao,1:18,Interface,1,1,,,0,,,,na_especie
+PROMPT-dificil-026,Sistema de notificações,dificil,qwen2_5_coder_7b,prompt_dificil_026/qwen2_5_coder_7b/NotificacaoEmail.java,NotificacaoEmail@1:14,NotificacaoEmail,1:14,ClassDeclaration,1,1,0,1,0,,,,na_sem_campos
+PROMPT-dificil-026,Sistema de notificações,dificil,qwen2_5_coder_7b,prompt_dificil_026/qwen2_5_coder_7b/NotificacaoPush.java,NotificacaoPush@1:14,NotificacaoPush,1:14,ClassDeclaration,1,1,0,1,0,,,,na_sem_campos
+PROMPT-dificil-026,Sistema de notificações,dificil,qwen2_5_coder_7b,prompt_dificil_026/qwen2_5_coder_7b/NotificacaoSMS.java,NotificacaoSMS@1:14,NotificacaoSMS,1:14,ClassDeclaration,1,1,0,1,0,,,,na_sem_campos
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codellama_7b,prompt_dificil_027/codellama_7b/Desenvolvedor.java,Desenvolvedor@1:7,Desenvolvedor,1:7,ClassDeclaration,2,2,1,2,1,1,0,1,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codellama_7b,prompt_dificil_027/codellama_7b/Estagiario.java,Estagiario@1:7,Estagiario,1:7,ClassDeclaration,2,2,1,2,1,1,0,1,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codellama_7b,prompt_dificil_027/codellama_7b/Funcionario.java,Funcionario@1:16,Funcionario,1:16,ClassDeclaration,3,3,2,2,1,1,0,1,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codellama_7b,prompt_dificil_027/codellama_7b/Gerente.java,Gerente@1:7,Gerente,1:7,ClassDeclaration,2,2,1,2,1,1,0,1,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codellama_7b,prompt_dificil_027/codellama_7b/Main.java,Main@4:14,Main,4:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codegemma_7b,prompt_dificil_027/codegemma_7b/Desenvolvedor.java,Desenvolvedor@1:14,Desenvolvedor,1:14,ClassDeclaration,1,1,0,1,0,,,,na_sem_campos
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codegemma_7b,prompt_dificil_027/codegemma_7b/Estagiario.java,Estagiario@1:14,Estagiario,1:14,ClassDeclaration,1,1,0,1,0,,,,na_sem_campos
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codegemma_7b,prompt_dificil_027/codegemma_7b/Funcionario.java,Funcionario@1:23,Funcionario,1:23,ClassDeclaration,3,3,2,2,1,1,0,1,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codegemma_7b,prompt_dificil_027/codegemma_7b/Gerente.java,Gerente@1:14,Gerente,1:14,ClassDeclaration,1,1,0,1,0,,,,na_sem_campos
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codegemma_7b,prompt_dificil_027/codegemma_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,qwen2_5_coder_7b,prompt_dificil_027/qwen2_5_coder_7b/Desenvolvedor.java,Desenvolvedor@1:14,Desenvolvedor,1:14,ClassDeclaration,1,1,1,1,0,,,,na_poucos_metodos
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,qwen2_5_coder_7b,prompt_dificil_027/qwen2_5_coder_7b/Estagiario.java,Estagiario@1:14,Estagiario,1:14,ClassDeclaration,1,1,1,1,0,,,,na_poucos_metodos
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,qwen2_5_coder_7b,prompt_dificil_027/qwen2_5_coder_7b/Funcionario.java,Funcionario@1:23,Funcionario,1:23,ClassDeclaration,4,4,2,3,1,1,2,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,qwen2_5_coder_7b,prompt_dificil_027/qwen2_5_coder_7b/Gerente.java,Gerente@1:14,Gerente,1:14,ClassDeclaration,1,1,1,1,0,,,,na_poucos_metodos
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,qwen2_5_coder_7b,prompt_dificil_027/qwen2_5_coder_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-028,Sistema de transporte,dificil,codellama_7b,prompt_dificil_028/codellama_7b/Aviao.java,Aviao@2:14,Aviao,2:14,ClassDeclaration,2,2,1,2,1,0,1,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codellama_7b,prompt_dificil_028/codellama_7b/Caminhao.java,Caminhao@2:14,Caminhao,2:14,ClassDeclaration,2,2,1,2,1,0,1,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codellama_7b,prompt_dificil_028/codellama_7b/Navio.java,Navio@2:14,Navio,2:14,ClassDeclaration,2,2,1,2,1,0,1,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codellama_7b,prompt_dificil_028/codellama_7b/Responsavel.java,Responsavel@2:14,Responsavel,2:14,ClassDeclaration,2,2,1,2,1,0,1,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codellama_7b,prompt_dificil_028/codellama_7b/Transportavel.java,Transportavel@2:18,Transportavel,2:18,Interface,2,2,,,0,,,,na_especie
+PROMPT-dificil-028,Sistema de transporte,dificil,codegemma_7b,prompt_dificil_028/codegemma_7b/Aviao.java,Aviao@1:7,Aviao,1:7,ClassDeclaration,2,2,2,2,1,0,1,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codegemma_7b,prompt_dificil_028/codegemma_7b/Caminhao.java,Caminhao@1:7,Caminhao,1:7,ClassDeclaration,2,2,2,2,1,0,1,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codegemma_7b,prompt_dificil_028/codegemma_7b/Navio.java,Navio@1:7,Navio,1:7,ClassDeclaration,2,2,2,2,1,0,1,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codegemma_7b,prompt_dificil_028/codegemma_7b/Transportavel.java,Transportavel@1:11,Transportavel,1:11,Interface,2,2,,,0,,,,na_especie
+PROMPT-dificil-028,Sistema de transporte,dificil,codegemma_7b,prompt_dificil_028/codegemma_7b/Transporte.java,Transporte@1:14,Transporte,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-028,Sistema de transporte,dificil,qwen2_5_coder_7b,prompt_dificil_028/qwen2_5_coder_7b/Aviao.java,Aviao@1:14,Aviao,1:14,ClassDeclaration,2,2,3,2,1,0,1,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,qwen2_5_coder_7b,prompt_dificil_028/qwen2_5_coder_7b/Caminhao.java,Caminhao@1:14,Caminhao,1:14,ClassDeclaration,2,2,3,2,1,0,1,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,qwen2_5_coder_7b,prompt_dificil_028/qwen2_5_coder_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-028,Sistema de transporte,dificil,qwen2_5_coder_7b,prompt_dificil_028/qwen2_5_coder_7b/Navio.java,Navio@1:14,Navio,1:14,ClassDeclaration,2,2,3,2,1,0,1,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,qwen2_5_coder_7b,prompt_dificil_028/qwen2_5_coder_7b/Transportadora.java,Transportadora@1:14,Transportadora,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-028,Sistema de transporte,dificil,qwen2_5_coder_7b,prompt_dificil_028/qwen2_5_coder_7b/Transportavel.java,Transportavel@1:18,Transportavel,1:18,Interface,2,2,,,0,,,,na_especie
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codellama_7b,prompt_dificil_029/codellama_7b/ContaBancaria.java,ContaBancaria@1:14,ContaBancaria,1:14,ClassDeclaration,7,7,2,6,1,8,7,1,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codellama_7b,prompt_dificil_029/codellama_7b/DepositoNegativoException.java,DepositoNegativoException@1:7,DepositoNegativoException,1:7,ClassDeclaration,0,0,0,0,0,,,,na_sem_campos
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codellama_7b,prompt_dificil_029/codellama_7b/SaldoInsuficienteException.java,SaldoInsuficienteException@1:7,SaldoInsuficienteException,1:7,ClassDeclaration,0,0,0,0,0,,,,na_sem_campos
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codegemma_7b,prompt_dificil_029/codegemma_7b/ContaBancaria.java,ContaBancaria@1:14,ContaBancaria,1:14,ClassDeclaration,4,4,2,4,1,3,3,0,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codegemma_7b,prompt_dificil_029/codegemma_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codegemma_7b,prompt_dificil_029/codegemma_7b/SaldoInsuficienteException.java,SaldoInsuficienteException@1:7,SaldoInsuficienteException,1:7,ClassDeclaration,0,0,0,0,0,,,,na_sem_campos
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codegemma_7b,prompt_dificil_029/codegemma_7b/ValorNegativoException.java,ValorNegativoException@1:7,ValorNegativoException,1:7,ClassDeclaration,0,0,0,0,0,,,,na_sem_campos
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,qwen2_5_coder_7b,prompt_dificil_029/qwen2_5_coder_7b/ContaBancaria.java,ContaBancaria@1:14,ContaBancaria,1:14,ClassDeclaration,4,4,2,4,1,3,3,0,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,qwen2_5_coder_7b,prompt_dificil_029/qwen2_5_coder_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,qwen2_5_coder_7b,prompt_dificil_029/qwen2_5_coder_7b/SaldoInsuficienteException.java,SaldoInsuficienteException@1:7,SaldoInsuficienteException,1:7,ClassDeclaration,0,0,0,0,0,,,,na_sem_campos
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codellama_7b,prompt_dificil_030/codellama_7b/Computador.java,Computador@2:7,Computador,2:7,ClassDeclaration,4,4,1,4,1,6,0,6,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codellama_7b,prompt_dificil_030/codellama_7b/Conectavel.java,Conectavel@2:11,Conectavel,2:11,Interface,2,2,,,0,,,,na_especie
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codellama_7b,prompt_dificil_030/codellama_7b/EquipamentoEletronico.java,EquipamentoEletronico@2:16,EquipamentoEletronico,2:16,ClassDeclaration,4,4,2,2,1,1,0,1,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codellama_7b,prompt_dificil_030/codellama_7b/Main.java,Main@2:14,Main,2:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codellama_7b,prompt_dificil_030/codellama_7b/Smartphone.java,Smartphone@2:7,Smartphone,2:7,ClassDeclaration,4,4,1,4,1,6,0,6,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codegemma_7b,prompt_dificil_030/codegemma_7b/Computador.java,Computador@1:14,Computador,1:14,ClassDeclaration,4,4,0,4,0,,,,na_sem_campos
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codegemma_7b,prompt_dificil_030/codegemma_7b/Conectavel.java,Conectavel@1:18,Conectavel,1:18,Interface,2,2,,,0,,,,na_especie
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codegemma_7b,prompt_dificil_030/codegemma_7b/EquipamentoEletronico.java,EquipamentoEletronico@1:23,EquipamentoEletronico,1:23,ClassDeclaration,2,2,2,0,0,,,,na_poucos_metodos
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codegemma_7b,prompt_dificil_030/codegemma_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codegemma_7b,prompt_dificil_030/codegemma_7b/Smartphone.java,Smartphone@1:14,Smartphone,1:14,ClassDeclaration,4,4,0,4,0,,,,na_sem_campos
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,qwen2_5_coder_7b,prompt_dificil_030/qwen2_5_coder_7b/Computador.java,Computador@1:14,Computador,1:14,ClassDeclaration,4,4,0,4,0,,,,na_sem_campos
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,qwen2_5_coder_7b,prompt_dificil_030/qwen2_5_coder_7b/Conectavel.java,Conectavel@1:18,Conectavel,1:18,Interface,2,2,,,0,,,,na_especie
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,qwen2_5_coder_7b,prompt_dificil_030/qwen2_5_coder_7b/EquipamentoEletronico.java,EquipamentoEletronico@1:23,EquipamentoEletronico,1:23,ClassDeclaration,4,4,2,2,1,1,0,1,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,qwen2_5_coder_7b,prompt_dificil_030/qwen2_5_coder_7b/Main.java,Main@1:14,Main,1:14,ClassDeclaration,1,1,0,0,0,,,,na_sem_campos
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,qwen2_5_coder_7b,prompt_dificil_030/qwen2_5_coder_7b/Smartphone.java,Smartphone@1:14,Smartphone,1:14,ClassDeclaration,4,4,0,4,0,,,,na_sem_campos

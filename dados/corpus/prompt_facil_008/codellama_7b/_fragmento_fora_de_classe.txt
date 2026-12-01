@@ -1,0 +1,11 @@
+// Exemplo de uso:
+
+Retangulo retangulo = new Retangulo(5, 3);
+
+System.out.println("Área do retângulo: " + retangulo.calcularArea());
+System.out.println("Perímetro do retângulo: " + retangulo.calcularPerimetro());
+
+// Saída:
+
+Área do retângulo: 15
+Perímetro do retângulo: 16

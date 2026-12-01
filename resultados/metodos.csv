@@ -1,0 +1,931 @@
+﻿id,titulo,dificuldade,modelo,arquivo,tipo_id,posicao,assinatura,declaracao,visibilidade,cyclo,cyclo_estado,cognitiva,cognitiva_estado
+PROMPT-facil-001,Cadastro de alunos,facil,codellama_7b,prompt_facil_001/codellama_7b/Aluno.java,Aluno@1:7,8:12,"Aluno(String, int, double, double, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-001,Cadastro de alunos,facil,codellama_7b,prompt_facil_001/codellama_7b/Aluno.java,Aluno@1:7,16:19,calcularMédia(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-001,Cadastro de alunos,facil,codellama_7b,prompt_facil_001/codellama_7b/Aluno.java,Aluno@1:7,20:20,foiAprovado(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-001,Cadastro de alunos,facil,codellama_7b,prompt_facil_001/codellama_7b/Aluno.java,Aluno@1:7,24:19,toString(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-001,Cadastro de alunos,facil,codellama_7b,prompt_facil_001/codellama_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-001,Cadastro de alunos,facil,codegemma_7b,prompt_facil_001/codegemma_7b/Aluno.java,Aluno@1:14,9:12,"Aluno(String, String, double, double, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-001,Cadastro de alunos,facil,codegemma_7b,prompt_facil_001/codegemma_7b/Aluno.java,Aluno@1:14,17:19,calcularMedia(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-001,Cadastro de alunos,facil,codegemma_7b,prompt_facil_001/codegemma_7b/Aluno.java,Aluno@1:14,21:20,isAprovado(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-001,Cadastro de alunos,facil,codegemma_7b,prompt_facil_001/codegemma_7b/Aluno.java,Aluno@1:14,25:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-001,Cadastro de alunos,facil,codegemma_7b,prompt_facil_001/codegemma_7b/Aluno.java,Aluno@1:14,29:19,getMatricula(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-001,Cadastro de alunos,facil,codegemma_7b,prompt_facil_001/codegemma_7b/Aluno.java,Aluno@1:14,33:19,getNota1(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-001,Cadastro de alunos,facil,codegemma_7b,prompt_facil_001/codegemma_7b/Aluno.java,Aluno@1:14,37:19,getNota2(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-001,Cadastro de alunos,facil,codegemma_7b,prompt_facil_001/codegemma_7b/Aluno.java,Aluno@1:14,41:19,getNota3(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-001,Cadastro de alunos,facil,codegemma_7b,prompt_facil_001/codegemma_7b/Main.java,Main@1:14,3:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-001,Cadastro de alunos,facil,qwen2_5_coder_7b,prompt_facil_001/qwen2_5_coder_7b/Aluno.java,Aluno@1:14,6:12,"Aluno(String, String, double[])",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-001,Cadastro de alunos,facil,qwen2_5_coder_7b,prompt_facil_001/qwen2_5_coder_7b/Aluno.java,Aluno@1:14,12:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-001,Cadastro de alunos,facil,qwen2_5_coder_7b,prompt_facil_001/qwen2_5_coder_7b/Aluno.java,Aluno@1:14,16:19,getMatricula(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-001,Cadastro de alunos,facil,qwen2_5_coder_7b,prompt_facil_001/qwen2_5_coder_7b/Aluno.java,Aluno@1:14,20:21,getNotas(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-001,Cadastro de alunos,facil,qwen2_5_coder_7b,prompt_facil_001/qwen2_5_coder_7b/Aluno.java,Aluno@1:14,24:19,calcularMedia(),metodo,V_PUBLIC,5,ok,3,ok
+PROMPT-facil-001,Cadastro de alunos,facil,qwen2_5_coder_7b,prompt_facil_001/qwen2_5_coder_7b/Aluno.java,Aluno@1:14,35:20,isAprovado(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-001,Cadastro de alunos,facil,qwen2_5_coder_7b,prompt_facil_001/qwen2_5_coder_7b/Aluno.java,Aluno@1:14,40:19,toString(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-001,Cadastro de alunos,facil,qwen2_5_coder_7b,prompt_facil_001/qwen2_5_coder_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-002,Conta bancária,facil,codellama_7b,prompt_facil_002/codellama_7b/ContaBancaria.java,ContaBancaria@3:14,7:12,"ContaBancaria(String, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-002,Conta bancária,facil,codellama_7b,prompt_facil_002/codellama_7b/ContaBancaria.java,ContaBancaria@3:14,12:17,depositar(double),metodo,V_PUBLIC,3,ok,1,ok
+PROMPT-facil-002,Conta bancária,facil,codellama_7b,prompt_facil_002/codellama_7b/ContaBancaria.java,ContaBancaria@3:14,19:17,sacar(double),metodo,V_PUBLIC,4,ok,2,ok
+PROMPT-facil-002,Conta bancária,facil,codellama_7b,prompt_facil_002/codellama_7b/ContaBancaria.java,ContaBancaria@3:14,26:19,consultarSaldo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-002,Conta bancária,facil,codellama_7b,prompt_facil_002/codellama_7b/ContaBancaria.java,ContaBancaria@3:14,30:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-002,Conta bancária,facil,codegemma_7b,prompt_facil_002/codegemma_7b/ContaBancaria.java,ContaBancaria@1:14,6:12,"ContaBancaria(String, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-002,Conta bancária,facil,codegemma_7b,prompt_facil_002/codegemma_7b/ContaBancaria.java,ContaBancaria@1:14,11:17,depositar(double),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-facil-002,Conta bancária,facil,codegemma_7b,prompt_facil_002/codegemma_7b/ContaBancaria.java,ContaBancaria@1:14,19:17,sacar(double),metodo,V_PUBLIC,4,ok,3,ok
+PROMPT-facil-002,Conta bancária,facil,codegemma_7b,prompt_facil_002/codegemma_7b/ContaBancaria.java,ContaBancaria@1:14,27:19,consultarSaldo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-002,Conta bancária,facil,codegemma_7b,prompt_facil_002/codegemma_7b/ContaBancaria.java,ContaBancaria@1:14,31:19,getTitular(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-002,Conta bancária,facil,codegemma_7b,prompt_facil_002/codegemma_7b/ContaBancaria.java,ContaBancaria@1:14,35:17,setTitular(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-002,Conta bancária,facil,codegemma_7b,prompt_facil_002/codegemma_7b/ContaBancaria.java,ContaBancaria@1:14,39:19,getSaldo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-002,Conta bancária,facil,codegemma_7b,prompt_facil_002/codegemma_7b/ContaBancaria.java,ContaBancaria@1:14,43:17,setSaldo(double),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-002,Conta bancária,facil,codegemma_7b,prompt_facil_002/codegemma_7b/ContaBancaria.java,ContaBancaria@1:14,47:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-002,Conta bancária,facil,qwen2_5_coder_7b,prompt_facil_002/qwen2_5_coder_7b/ContaBancaria.java,ContaBancaria@1:14,5:12,"ContaBancaria(String, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-002,Conta bancária,facil,qwen2_5_coder_7b,prompt_facil_002/qwen2_5_coder_7b/ContaBancaria.java,ContaBancaria@1:14,10:19,getTitular(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-002,Conta bancária,facil,qwen2_5_coder_7b,prompt_facil_002/qwen2_5_coder_7b/ContaBancaria.java,ContaBancaria@1:14,14:19,getSaldo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-002,Conta bancária,facil,qwen2_5_coder_7b,prompt_facil_002/qwen2_5_coder_7b/ContaBancaria.java,ContaBancaria@1:14,18:17,depositar(double),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-facil-002,Conta bancária,facil,qwen2_5_coder_7b,prompt_facil_002/qwen2_5_coder_7b/ContaBancaria.java,ContaBancaria@1:14,26:17,sacar(double),metodo,V_PUBLIC,4,ok,3,ok
+PROMPT-facil-002,Conta bancária,facil,qwen2_5_coder_7b,prompt_facil_002/qwen2_5_coder_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-facil-003,Cadastro de produtos,facil,codellama_7b,prompt_facil_003/codellama_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-003,Cadastro de produtos,facil,codellama_7b,prompt_facil_003/codellama_7b/Produto.java,Produto@1:14,6:12,"Produto(String, double, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-003,Cadastro de produtos,facil,codellama_7b,prompt_facil_003/codellama_7b/Produto.java,Produto@1:14,12:19,calcularValorTotalEstoque(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-003,Cadastro de produtos,facil,codellama_7b,prompt_facil_003/codellama_7b/Produto.java,Produto@1:14,16:17,adicionarUnidades(int),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-facil-003,Cadastro de produtos,facil,codellama_7b,prompt_facil_003/codellama_7b/Produto.java,Produto@1:14,24:17,removerUnidades(int),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-facil-003,Cadastro de produtos,facil,codegemma_7b,prompt_facil_003/codegemma_7b/Main.java,Main@1:14,3:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-003,Cadastro de produtos,facil,codegemma_7b,prompt_facil_003/codegemma_7b/Produto.java,Produto@1:14,7:12,"Produto(String, double, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-003,Cadastro de produtos,facil,codegemma_7b,prompt_facil_003/codegemma_7b/Produto.java,Produto@1:14,13:19,calcularValorTotalEstoque(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-003,Cadastro de produtos,facil,codegemma_7b,prompt_facil_003/codegemma_7b/Produto.java,Produto@1:14,17:17,adicionarUnidades(int),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-facil-003,Cadastro de produtos,facil,codegemma_7b,prompt_facil_003/codegemma_7b/Produto.java,Produto@1:14,23:17,removerUnidades(int),metodo,V_PUBLIC,4,ok,3,ok
+PROMPT-facil-003,Cadastro de produtos,facil,codegemma_7b,prompt_facil_003/codegemma_7b/Produto.java,Produto@1:14,31:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-003,Cadastro de produtos,facil,codegemma_7b,prompt_facil_003/codegemma_7b/Produto.java,Produto@1:14,35:19,getPreco(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-003,Cadastro de produtos,facil,codegemma_7b,prompt_facil_003/codegemma_7b/Produto.java,Produto@1:14,39:16,getQuantidadeEmEstoque(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-003,Cadastro de produtos,facil,qwen2_5_coder_7b,prompt_facil_003/qwen2_5_coder_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-003,Cadastro de produtos,facil,qwen2_5_coder_7b,prompt_facil_003/qwen2_5_coder_7b/Produto.java,Produto@1:14,6:12,"Produto(String, double, int)",construtor,V_PUBLIC,5,ok,2,ok
+PROMPT-facil-003,Cadastro de produtos,facil,qwen2_5_coder_7b,prompt_facil_003/qwen2_5_coder_7b/Produto.java,Produto@1:14,18:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-003,Cadastro de produtos,facil,qwen2_5_coder_7b,prompt_facil_003/qwen2_5_coder_7b/Produto.java,Produto@1:14,22:19,getPreco(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-003,Cadastro de produtos,facil,qwen2_5_coder_7b,prompt_facil_003/qwen2_5_coder_7b/Produto.java,Produto@1:14,26:16,getQuantidadeEmEstoque(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-003,Cadastro de produtos,facil,qwen2_5_coder_7b,prompt_facil_003/qwen2_5_coder_7b/Produto.java,Produto@1:14,30:17,setPreco(double),metodo,V_PUBLIC,3,ok,1,ok
+PROMPT-facil-003,Cadastro de produtos,facil,qwen2_5_coder_7b,prompt_facil_003/qwen2_5_coder_7b/Produto.java,Produto@1:14,37:17,setQuantidadeEmEstoque(int),metodo,V_PUBLIC,3,ok,1,ok
+PROMPT-facil-003,Cadastro de produtos,facil,qwen2_5_coder_7b,prompt_facil_003/qwen2_5_coder_7b/Produto.java,Produto@1:14,44:19,calcularValorTotalDoEstoque(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-003,Cadastro de produtos,facil,qwen2_5_coder_7b,prompt_facil_003/qwen2_5_coder_7b/Produto.java,Produto@1:14,48:17,adicionarUnidades(int),metodo,V_PUBLIC,3,ok,1,ok
+PROMPT-facil-003,Cadastro de produtos,facil,qwen2_5_coder_7b,prompt_facil_003/qwen2_5_coder_7b/Produto.java,Produto@1:14,55:17,removerUnidades(int),metodo,V_PUBLIC,5,ok,2,ok
+PROMPT-facil-004,Controle de funcionários,facil,codellama_7b,prompt_facil_004/codellama_7b/Funcionario.java,Funcionario@3:14,8:12,"Funcionario(String, String, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-004,Controle de funcionários,facil,codellama_7b,prompt_facil_004/codellama_7b/Funcionario.java,Funcionario@3:14,14:17,aplicarReajuste(double),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-facil-004,Controle de funcionários,facil,codellama_7b,prompt_facil_004/codellama_7b/Funcionario.java,Funcionario@3:14,20:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-004,Controle de funcionários,facil,codellama_7b,prompt_facil_004/codellama_7b/Funcionario.java,Funcionario@3:14,24:17,setNome(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-004,Controle de funcionários,facil,codellama_7b,prompt_facil_004/codellama_7b/Funcionario.java,Funcionario@3:14,28:19,getCargo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-004,Controle de funcionários,facil,codellama_7b,prompt_facil_004/codellama_7b/Funcionario.java,Funcionario@3:14,32:17,setCargo(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-004,Controle de funcionários,facil,codellama_7b,prompt_facil_004/codellama_7b/Funcionario.java,Funcionario@3:14,36:19,getSalario(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-004,Controle de funcionários,facil,codellama_7b,prompt_facil_004/codellama_7b/Funcionario.java,Funcionario@3:14,40:17,setSalario(double),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-004,Controle de funcionários,facil,codellama_7b,prompt_facil_004/codellama_7b/Funcionario.java,Funcionario@3:14,44:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-004,Controle de funcionários,facil,codegemma_7b,prompt_facil_004/codegemma_7b/Funcionario.java,Funcionario@1:14,7:12,"Funcionario(String, String, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-004,Controle de funcionários,facil,codegemma_7b,prompt_facil_004/codegemma_7b/Funcionario.java,Funcionario@1:14,13:17,aplicarReajuste(double),metodo,V_PUBLIC,3,ok,1,ok
+PROMPT-facil-004,Controle de funcionários,facil,codegemma_7b,prompt_facil_004/codegemma_7b/Funcionario.java,Funcionario@1:14,20:19,getSalario(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-004,Controle de funcionários,facil,codegemma_7b,prompt_facil_004/codegemma_7b/Funcionario.java,Funcionario@1:14,24:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-004,Controle de funcionários,facil,qwen2_5_coder_7b,prompt_facil_004/qwen2_5_coder_7b/Funcionario.java,Funcionario@1:14,6:12,"Funcionario(String, String, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-004,Controle de funcionários,facil,qwen2_5_coder_7b,prompt_facil_004/qwen2_5_coder_7b/Funcionario.java,Funcionario@1:14,12:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-004,Controle de funcionários,facil,qwen2_5_coder_7b,prompt_facil_004/qwen2_5_coder_7b/Funcionario.java,Funcionario@1:14,16:17,setNome(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-004,Controle de funcionários,facil,qwen2_5_coder_7b,prompt_facil_004/qwen2_5_coder_7b/Funcionario.java,Funcionario@1:14,20:19,getCargo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-004,Controle de funcionários,facil,qwen2_5_coder_7b,prompt_facil_004/qwen2_5_coder_7b/Funcionario.java,Funcionario@1:14,24:17,setCargo(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-004,Controle de funcionários,facil,qwen2_5_coder_7b,prompt_facil_004/qwen2_5_coder_7b/Funcionario.java,Funcionario@1:14,28:19,getSalario(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-004,Controle de funcionários,facil,qwen2_5_coder_7b,prompt_facil_004/qwen2_5_coder_7b/Funcionario.java,Funcionario@1:14,32:17,setSalario(double),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-facil-004,Controle de funcionários,facil,qwen2_5_coder_7b,prompt_facil_004/qwen2_5_coder_7b/Funcionario.java,Funcionario@1:14,40:17,aplicarReajuste(double),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-facil-004,Controle de funcionários,facil,qwen2_5_coder_7b,prompt_facil_004/qwen2_5_coder_7b/Funcionario.java,Funcionario@1:14,49:19,toString(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-004,Controle de funcionários,facil,qwen2_5_coder_7b,prompt_facil_004/qwen2_5_coder_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-005,Biblioteca de livros,facil,codellama_7b,prompt_facil_005/codellama_7b/Livro.java,Livro@1:14,7:12,"Livro(String, String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-005,Biblioteca de livros,facil,codellama_7b,prompt_facil_005/codellama_7b/Livro.java,Livro@1:14,14:17,emprestar(),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-facil-005,Biblioteca de livros,facil,codellama_7b,prompt_facil_005/codellama_7b/Livro.java,Livro@1:14,22:17,devolver(),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-facil-005,Biblioteca de livros,facil,codellama_7b,prompt_facil_005/codellama_7b/Livro.java,Livro@1:14,30:19,getTitulo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-005,Biblioteca de livros,facil,codellama_7b,prompt_facil_005/codellama_7b/Livro.java,Livro@1:14,34:19,getAutor(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-005,Biblioteca de livros,facil,codellama_7b,prompt_facil_005/codellama_7b/Livro.java,Livro@1:14,38:16,getAnoPublicacao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-005,Biblioteca de livros,facil,codellama_7b,prompt_facil_005/codellama_7b/Livro.java,Livro@1:14,42:20,isDisponivel(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-005,Biblioteca de livros,facil,codellama_7b,prompt_facil_005/codellama_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-005,Biblioteca de livros,facil,codegemma_7b,prompt_facil_005/codegemma_7b/Livro.java,Livro@1:14,8:12,"Livro(String, String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-005,Biblioteca de livros,facil,codegemma_7b,prompt_facil_005/codegemma_7b/Livro.java,Livro@1:14,15:19,getTitulo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-005,Biblioteca de livros,facil,codegemma_7b,prompt_facil_005/codegemma_7b/Livro.java,Livro@1:14,19:19,getAutor(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-005,Biblioteca de livros,facil,codegemma_7b,prompt_facil_005/codegemma_7b/Livro.java,Livro@1:14,23:16,getAnoPublicacao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-005,Biblioteca de livros,facil,codegemma_7b,prompt_facil_005/codegemma_7b/Livro.java,Livro@1:14,27:20,isDisponivel(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-005,Biblioteca de livros,facil,codegemma_7b,prompt_facil_005/codegemma_7b/Livro.java,Livro@1:14,31:17,emprestar(),metodo,V_PUBLIC,3,ok,1,ok
+PROMPT-facil-005,Biblioteca de livros,facil,codegemma_7b,prompt_facil_005/codegemma_7b/Livro.java,Livro@1:14,38:17,devolver(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-005,Biblioteca de livros,facil,codegemma_7b,prompt_facil_005/codegemma_7b/Main.java,Main@1:14,3:24,main(String[]),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-facil-005,Biblioteca de livros,facil,qwen2_5_coder_7b,prompt_facil_005/qwen2_5_coder_7b/Livro.java,Livro@1:14,7:12,"Livro(String, String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-005,Biblioteca de livros,facil,qwen2_5_coder_7b,prompt_facil_005/qwen2_5_coder_7b/Livro.java,Livro@1:14,14:19,getTitulo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-005,Biblioteca de livros,facil,qwen2_5_coder_7b,prompt_facil_005/qwen2_5_coder_7b/Livro.java,Livro@1:14,18:19,getAutor(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-005,Biblioteca de livros,facil,qwen2_5_coder_7b,prompt_facil_005/qwen2_5_coder_7b/Livro.java,Livro@1:14,22:16,getAnoPublicacao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-005,Biblioteca de livros,facil,qwen2_5_coder_7b,prompt_facil_005/qwen2_5_coder_7b/Livro.java,Livro@1:14,26:20,isDisponibilidade(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-005,Biblioteca de livros,facil,qwen2_5_coder_7b,prompt_facil_005/qwen2_5_coder_7b/Livro.java,Livro@1:14,30:17,emprestar(),metodo,V_PUBLIC,3,ok,1,ok
+PROMPT-facil-005,Biblioteca de livros,facil,qwen2_5_coder_7b,prompt_facil_005/qwen2_5_coder_7b/Livro.java,Livro@1:14,38:17,devolver(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-005,Biblioteca de livros,facil,qwen2_5_coder_7b,prompt_facil_005/qwen2_5_coder_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-facil-006,Conversor de temperaturas,facil,codellama_7b,prompt_facil_006/codellama_7b/ConversorTemperatura.java,ConversorTemperatura@3:14,4:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-006,Conversor de temperaturas,facil,codellama_7b,prompt_facil_006/codellama_7b/ConversorTemperatura.java,ConversorTemperatura@3:14,18:26,celsiusParaFahrenheit(double),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-006,Conversor de temperaturas,facil,codellama_7b,prompt_facil_006/codellama_7b/ConversorTemperatura.java,ConversorTemperatura@3:14,22:26,fahrenheitParaCelsius(double),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-006,Conversor de temperaturas,facil,codegemma_7b,prompt_facil_006/codegemma_7b/ConversorTemperatura.java,ConversorTemperatura@1:14,6:26,celsiusParaFahrenheit(double),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-006,Conversor de temperaturas,facil,codegemma_7b,prompt_facil_006/codegemma_7b/ConversorTemperatura.java,ConversorTemperatura@1:14,10:26,fahrenheitParaCelsius(double),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-006,Conversor de temperaturas,facil,codegemma_7b,prompt_facil_006/codegemma_7b/ConversorTemperatura.java,ConversorTemperatura@1:14,14:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-006,Conversor de temperaturas,facil,qwen2_5_coder_7b,prompt_facil_006/qwen2_5_coder_7b/ConversorTemperatura.java,ConversorTemperatura@1:14,4:26,celsiusParaFahrenheit(double),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-006,Conversor de temperaturas,facil,qwen2_5_coder_7b,prompt_facil_006/qwen2_5_coder_7b/ConversorTemperatura.java,ConversorTemperatura@1:14,9:26,fahrenheitParaCelsius(double),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-006,Conversor de temperaturas,facil,qwen2_5_coder_7b,prompt_facil_006/qwen2_5_coder_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-007,Cadastro de veículos,facil,codellama_7b,prompt_facil_007/codellama_7b/Main.java,Main@1:7,2:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-007,Cadastro de veículos,facil,codellama_7b,prompt_facil_007/codellama_7b/Veiculo.java,Veiculo@1:7,7:12,"Veiculo(String, String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-007,Cadastro de veículos,facil,codellama_7b,prompt_facil_007/codellama_7b/Veiculo.java,Veiculo@1:7,14:17,acelerar(),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-facil-007,Cadastro de veículos,facil,codellama_7b,prompt_facil_007/codellama_7b/Veiculo.java,Veiculo@1:7,20:17,frear(),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-facil-007,Cadastro de veículos,facil,codellama_7b,prompt_facil_007/codellama_7b/Veiculo.java,Veiculo@1:7,26:16,getVelocidadeAtual(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-007,Cadastro de veículos,facil,codellama_7b,prompt_facil_007/codellama_7b/Veiculo.java,Veiculo@1:7,30:17,setVelocidadeAtual(int),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-facil-007,Cadastro de veículos,facil,codegemma_7b,prompt_facil_007/codegemma_7b/Veiculo.java,Veiculo@1:14,8:12,"Veiculo(String, String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-007,Cadastro de veículos,facil,codegemma_7b,prompt_facil_007/codegemma_7b/Veiculo.java,Veiculo@1:14,15:17,acelerar(int),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-facil-007,Cadastro de veículos,facil,codegemma_7b,prompt_facil_007/codegemma_7b/Veiculo.java,Veiculo@1:14,21:17,frear(int),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-facil-007,Cadastro de veículos,facil,codegemma_7b,prompt_facil_007/codegemma_7b/Veiculo.java,Veiculo@1:14,27:16,getVelocidadeAtual(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-007,Cadastro de veículos,facil,qwen2_5_coder_7b,prompt_facil_007/qwen2_5_coder_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-007,Cadastro de veículos,facil,qwen2_5_coder_7b,prompt_facil_007/qwen2_5_coder_7b/Veiculo.java,Veiculo@1:14,7:12,"Veiculo(String, String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-007,Cadastro de veículos,facil,qwen2_5_coder_7b,prompt_facil_007/qwen2_5_coder_7b/Veiculo.java,Veiculo@1:14,14:19,getMarca(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-007,Cadastro de veículos,facil,qwen2_5_coder_7b,prompt_facil_007/qwen2_5_coder_7b/Veiculo.java,Veiculo@1:14,18:17,setMarca(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-007,Cadastro de veículos,facil,qwen2_5_coder_7b,prompt_facil_007/qwen2_5_coder_7b/Veiculo.java,Veiculo@1:14,22:19,getModelo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-007,Cadastro de veículos,facil,qwen2_5_coder_7b,prompt_facil_007/qwen2_5_coder_7b/Veiculo.java,Veiculo@1:14,26:17,setModelo(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-007,Cadastro de veículos,facil,qwen2_5_coder_7b,prompt_facil_007/qwen2_5_coder_7b/Veiculo.java,Veiculo@1:14,30:16,getAno(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-007,Cadastro de veículos,facil,qwen2_5_coder_7b,prompt_facil_007/qwen2_5_coder_7b/Veiculo.java,Veiculo@1:14,34:17,setAno(int),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-007,Cadastro de veículos,facil,qwen2_5_coder_7b,prompt_facil_007/qwen2_5_coder_7b/Veiculo.java,Veiculo@1:14,38:16,getVelocidadeAtual(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-007,Cadastro de veículos,facil,qwen2_5_coder_7b,prompt_facil_007/qwen2_5_coder_7b/Veiculo.java,Veiculo@1:14,42:17,acelerar(int),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-facil-007,Cadastro de veículos,facil,qwen2_5_coder_7b,prompt_facil_007/qwen2_5_coder_7b/Veiculo.java,Veiculo@1:14,50:17,frear(int),metodo,V_PUBLIC,4,ok,4,ok
+PROMPT-facil-008,Calculadora geométrica,facil,codellama_7b,prompt_facil_008/codellama_7b/Retangulo.java,Retangulo@3:14,7:12,"Retangulo(double, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-008,Calculadora geométrica,facil,codellama_7b,prompt_facil_008/codellama_7b/Retangulo.java,Retangulo@3:14,12:19,getLargura(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-008,Calculadora geométrica,facil,codellama_7b,prompt_facil_008/codellama_7b/Retangulo.java,Retangulo@3:14,16:19,getAltura(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-008,Calculadora geométrica,facil,codellama_7b,prompt_facil_008/codellama_7b/Retangulo.java,Retangulo@3:14,20:19,calcularArea(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-008,Calculadora geométrica,facil,codellama_7b,prompt_facil_008/codellama_7b/Retangulo.java,Retangulo@3:14,24:19,calcularPerimetro(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-008,Calculadora geométrica,facil,codellama_7b,prompt_facil_008/codellama_7b/Retangulo.java,Retangulo@3:14,28:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-008,Calculadora geométrica,facil,codegemma_7b,prompt_facil_008/codegemma_7b/Retangulo.java,Retangulo@1:14,6:12,"Retangulo(double, double)",construtor,V_PUBLIC,4,ok,2,ok
+PROMPT-facil-008,Calculadora geométrica,facil,codegemma_7b,prompt_facil_008/codegemma_7b/Retangulo.java,Retangulo@1:14,14:19,getArea(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-008,Calculadora geométrica,facil,codegemma_7b,prompt_facil_008/codegemma_7b/Retangulo.java,Retangulo@1:14,18:19,getPerimetro(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-008,Calculadora geométrica,facil,codegemma_7b,prompt_facil_008/codegemma_7b/Retangulo.java,Retangulo@1:14,22:24,main(String[]),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-facil-008,Calculadora geométrica,facil,qwen2_5_coder_7b,prompt_facil_008/qwen2_5_coder_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-facil-008,Calculadora geométrica,facil,qwen2_5_coder_7b,prompt_facil_008/qwen2_5_coder_7b/Retangulo.java,Retangulo@1:14,5:12,"Retangulo(double, double)",construtor,V_PUBLIC,4,ok,2,ok
+PROMPT-facil-008,Calculadora geométrica,facil,qwen2_5_coder_7b,prompt_facil_008/qwen2_5_coder_7b/Retangulo.java,Retangulo@1:14,13:19,calcularArea(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-008,Calculadora geométrica,facil,qwen2_5_coder_7b,prompt_facil_008/qwen2_5_coder_7b/Retangulo.java,Retangulo@1:14,17:19,calcularPerimetro(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-008,Calculadora geométrica,facil,qwen2_5_coder_7b,prompt_facil_008/qwen2_5_coder_7b/Retangulo.java,Retangulo@1:14,21:19,getLargura(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-008,Calculadora geométrica,facil,qwen2_5_coder_7b,prompt_facil_008/qwen2_5_coder_7b/Retangulo.java,Retangulo@1:14,25:17,setLargura(double),metodo,V_PUBLIC,3,ok,1,ok
+PROMPT-facil-008,Calculadora geométrica,facil,qwen2_5_coder_7b,prompt_facil_008/qwen2_5_coder_7b/Retangulo.java,Retangulo@1:14,32:19,getAltura(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-008,Calculadora geométrica,facil,qwen2_5_coder_7b,prompt_facil_008/qwen2_5_coder_7b/Retangulo.java,Retangulo@1:14,36:17,setAltura(double),metodo,V_PUBLIC,3,ok,1,ok
+PROMPT-facil-009,Cadastro de clientes,facil,codellama_7b,prompt_facil_009/codellama_7b/Cliente.java,Cliente@1:7,6:12,"Cliente(String, String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-009,Cadastro de clientes,facil,codellama_7b,prompt_facil_009/codellama_7b/Cliente.java,Cliente@1:7,12:17,atualizarEmail(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-009,Cadastro de clientes,facil,codellama_7b,prompt_facil_009/codellama_7b/Cliente.java,Cliente@1:7,16:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-009,Cadastro de clientes,facil,codellama_7b,prompt_facil_009/codellama_7b/Cliente.java,Cliente@1:7,20:19,getCpf(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-009,Cadastro de clientes,facil,codellama_7b,prompt_facil_009/codellama_7b/Cliente.java,Cliente@1:7,24:19,getEmail(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-009,Cadastro de clientes,facil,codellama_7b,prompt_facil_009/codellama_7b/Cliente.java,Cliente@1:7,28:17,apresentarDados(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-009,Cadastro de clientes,facil,codellama_7b,prompt_facil_009/codellama_7b/Main.java,Main@1:7,2:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-009,Cadastro de clientes,facil,codegemma_7b,prompt_facil_009/codegemma_7b/Cliente.java,Cliente@1:14,7:12,"Cliente(String, String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-009,Cadastro de clientes,facil,codegemma_7b,prompt_facil_009/codegemma_7b/Cliente.java,Cliente@1:14,13:17,atualizarEmail(String),metodo,V_PUBLIC,4,ok,3,ok
+PROMPT-facil-009,Cadastro de clientes,facil,codegemma_7b,prompt_facil_009/codegemma_7b/Cliente.java,Cliente@1:14,21:17,apresentarDados(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-009,Cadastro de clientes,facil,codegemma_7b,prompt_facil_009/codegemma_7b/Main.java,Main@1:14,3:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-009,Cadastro de clientes,facil,qwen2_5_coder_7b,prompt_facil_009/qwen2_5_coder_7b/Cliente.java,Cliente@1:14,6:12,"Cliente(String, String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-009,Cadastro de clientes,facil,qwen2_5_coder_7b,prompt_facil_009/qwen2_5_coder_7b/Cliente.java,Cliente@1:14,12:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-009,Cadastro de clientes,facil,qwen2_5_coder_7b,prompt_facil_009/qwen2_5_coder_7b/Cliente.java,Cliente@1:14,16:17,setNome(String),metodo,V_PUBLIC,4,ok,2,ok
+PROMPT-facil-009,Cadastro de clientes,facil,qwen2_5_coder_7b,prompt_facil_009/qwen2_5_coder_7b/Cliente.java,Cliente@1:14,23:19,getCpf(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-009,Cadastro de clientes,facil,qwen2_5_coder_7b,prompt_facil_009/qwen2_5_coder_7b/Cliente.java,Cliente@1:14,27:17,setCpf(String),metodo,V_PUBLIC,4,ok,2,ok
+PROMPT-facil-009,Cadastro de clientes,facil,qwen2_5_coder_7b,prompt_facil_009/qwen2_5_coder_7b/Cliente.java,Cliente@1:14,34:19,getEmail(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-009,Cadastro de clientes,facil,qwen2_5_coder_7b,prompt_facil_009/qwen2_5_coder_7b/Cliente.java,Cliente@1:14,38:17,setEmail(String),metodo,V_PUBLIC,4,ok,2,ok
+PROMPT-facil-009,Cadastro de clientes,facil,qwen2_5_coder_7b,prompt_facil_009/qwen2_5_coder_7b/Cliente.java,Cliente@1:14,45:17,atualizarEmail(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-009,Cadastro de clientes,facil,qwen2_5_coder_7b,prompt_facil_009/qwen2_5_coder_7b/Cliente.java,Cliente@1:14,49:17,apresentarDados(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-009,Cadastro de clientes,facil,qwen2_5_coder_7b,prompt_facil_009/qwen2_5_coder_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-facil-010,Controle de estoque simples,facil,codellama_7b,prompt_facil_010/codellama_7b/Estoque.java,Estoque@3:14,7:12,"Estoque(String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-010,Controle de estoque simples,facil,codellama_7b,prompt_facil_010/codellama_7b/Estoque.java,Estoque@3:14,12:17,adicionarUnidades(int),metodo,V_PUBLIC,3,ok,1,ok
+PROMPT-facil-010,Controle de estoque simples,facil,codellama_7b,prompt_facil_010/codellama_7b/Estoque.java,Estoque@3:14,19:17,retirarUnidades(int),metodo,V_PUBLIC,5,ok,2,ok
+PROMPT-facil-010,Controle de estoque simples,facil,codellama_7b,prompt_facil_010/codellama_7b/Estoque.java,Estoque@3:14,29:16,consultarQuantidade(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-010,Controle de estoque simples,facil,codellama_7b,prompt_facil_010/codellama_7b/Estoque.java,Estoque@3:14,33:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-010,Controle de estoque simples,facil,codegemma_7b,prompt_facil_010/codegemma_7b/Estoque.java,Estoque@1:14,6:12,"Estoque(String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-010,Controle de estoque simples,facil,codegemma_7b,prompt_facil_010/codegemma_7b/Estoque.java,Estoque@1:14,11:17,adicionarUnidades(int),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-facil-010,Controle de estoque simples,facil,codegemma_7b,prompt_facil_010/codegemma_7b/Estoque.java,Estoque@1:14,19:17,removerUnidades(int),metodo,V_PUBLIC,4,ok,3,ok
+PROMPT-facil-010,Controle de estoque simples,facil,codegemma_7b,prompt_facil_010/codegemma_7b/Estoque.java,Estoque@1:14,27:16,consultarQuantidade(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-010,Controle de estoque simples,facil,codegemma_7b,prompt_facil_010/codegemma_7b/Estoque.java,Estoque@1:14,31:24,main(String[]),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-facil-010,Controle de estoque simples,facil,qwen2_5_coder_7b,prompt_facil_010/qwen2_5_coder_7b/Estoque.java,Estoque@1:14,5:12,"Estoque(String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-010,Controle de estoque simples,facil,qwen2_5_coder_7b,prompt_facil_010/qwen2_5_coder_7b/Estoque.java,Estoque@1:14,10:19,getNomeProduto(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-010,Controle de estoque simples,facil,qwen2_5_coder_7b,prompt_facil_010/qwen2_5_coder_7b/Estoque.java,Estoque@1:14,14:16,getQuantidadeDisponivel(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-facil-010,Controle de estoque simples,facil,qwen2_5_coder_7b,prompt_facil_010/qwen2_5_coder_7b/Estoque.java,Estoque@1:14,18:17,adicionarUnidades(int),metodo,V_PUBLIC,3,ok,1,ok
+PROMPT-facil-010,Controle de estoque simples,facil,qwen2_5_coder_7b,prompt_facil_010/qwen2_5_coder_7b/Estoque.java,Estoque@1:14,25:17,retirarUnidades(int),metodo,V_PUBLIC,5,ok,2,ok
+PROMPT-facil-010,Controle de estoque simples,facil,qwen2_5_coder_7b,prompt_facil_010/qwen2_5_coder_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,4,ok,3,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codellama_7b,prompt_medio_011/codellama_7b/Biblioteca.java,Biblioteca@3:7,6:12,Biblioteca(),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codellama_7b,prompt_medio_011/codellama_7b/Biblioteca.java,Biblioteca@3:7,10:17,cadastrarLivro(Livro),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codellama_7b,prompt_medio_011/codellama_7b/Biblioteca.java,Biblioteca@3:7,14:17,listarLivros(),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codellama_7b,prompt_medio_011/codellama_7b/Biblioteca.java,Biblioteca@3:7,20:17,pesquisarPorTitulo(String),metodo,V_PUBLIC,3,ok,3,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codellama_7b,prompt_medio_011/codellama_7b/Biblioteca.java,Biblioteca@3:7,28:17,emprestarLivro(String),metodo,V_PUBLIC,3,ok,3,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codellama_7b,prompt_medio_011/codellama_7b/Biblioteca.java,Biblioteca@3:7,37:17,devolverLivro(String),metodo,V_PUBLIC,3,ok,3,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codellama_7b,prompt_medio_011/codellama_7b/Livro.java,Livro@1:7,6:12,"Livro(String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codellama_7b,prompt_medio_011/codellama_7b/Livro.java,Livro@1:7,12:19,getTitulo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codellama_7b,prompt_medio_011/codellama_7b/Livro.java,Livro@1:7,16:19,getAutor(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codellama_7b,prompt_medio_011/codellama_7b/Livro.java,Livro@1:7,20:20,isDisponivel(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codellama_7b,prompt_medio_011/codellama_7b/Livro.java,Livro@1:7,24:17,emprestar(),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codellama_7b,prompt_medio_011/codellama_7b/Livro.java,Livro@1:7,32:17,devolver(),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codellama_7b,prompt_medio_011/codellama_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codegemma_7b,prompt_medio_011/codegemma_7b/Biblioteca.java,Biblioteca@3:14,7:12,Biblioteca(),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codegemma_7b,prompt_medio_011/codegemma_7b/Biblioteca.java,Biblioteca@3:14,11:17,"cadastrarLivro(String, String)",metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codegemma_7b,prompt_medio_011/codegemma_7b/Biblioteca.java,Biblioteca@3:14,15:17,listarLivros(),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codegemma_7b,prompt_medio_011/codegemma_7b/Biblioteca.java,Biblioteca@3:14,21:18,pesquisarPorTitulo(String),metodo,V_PUBLIC,3,ok,3,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codegemma_7b,prompt_medio_011/codegemma_7b/Biblioteca.java,Biblioteca@3:14,30:17,emprestarLivro(String),metodo,V_PUBLIC,3,ok,3,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codegemma_7b,prompt_medio_011/codegemma_7b/Livro.java,Livro@1:7,7:12,"Livro(String, String, boolean)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codegemma_7b,prompt_medio_011/codegemma_7b/Livro.java,Livro@1:7,13:19,getTitulo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codegemma_7b,prompt_medio_011/codegemma_7b/Livro.java,Livro@1:7,17:19,getAutor(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codegemma_7b,prompt_medio_011/codegemma_7b/Livro.java,Livro@1:7,21:20,isDisponivel(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codegemma_7b,prompt_medio_011/codegemma_7b/Livro.java,Livro@1:7,25:17,setDisponivel(boolean),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codegemma_7b,prompt_medio_011/codegemma_7b/Livro.java,Livro@1:7,30:19,toString(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,codegemma_7b,prompt_medio_011/codegemma_7b/Main.java,Main@1:7,3:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,qwen2_5_coder_7b,prompt_medio_011/qwen2_5_coder_7b/Biblioteca.java,Biblioteca@4:7,7:12,Biblioteca(),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,qwen2_5_coder_7b,prompt_medio_011/qwen2_5_coder_7b/Biblioteca.java,Biblioteca@4:7,11:17,cadastrarLivro(Livro),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,qwen2_5_coder_7b,prompt_medio_011/qwen2_5_coder_7b/Biblioteca.java,Biblioteca@4:7,16:17,listarLivros(),metodo,V_PUBLIC,3,ok,4,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,qwen2_5_coder_7b,prompt_medio_011/qwen2_5_coder_7b/Biblioteca.java,Biblioteca@4:7,26:18,pesquisarLivroPorTitulo(String),metodo,V_PUBLIC,3,ok,3,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,qwen2_5_coder_7b,prompt_medio_011/qwen2_5_coder_7b/Biblioteca.java,Biblioteca@4:7,35:17,emprestarLivro(String),metodo,V_PUBLIC,2,ok,2,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,qwen2_5_coder_7b,prompt_medio_011/qwen2_5_coder_7b/Biblioteca.java,Biblioteca@4:7,44:17,devolverLivro(String),metodo,V_PUBLIC,2,ok,2,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,qwen2_5_coder_7b,prompt_medio_011/qwen2_5_coder_7b/Livro.java,Livro@1:7,6:12,"Livro(String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,qwen2_5_coder_7b,prompt_medio_011/qwen2_5_coder_7b/Livro.java,Livro@1:7,12:19,getTitulo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,qwen2_5_coder_7b,prompt_medio_011/qwen2_5_coder_7b/Livro.java,Livro@1:7,16:19,getAutor(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,qwen2_5_coder_7b,prompt_medio_011/qwen2_5_coder_7b/Livro.java,Livro@1:7,20:20,isDisponivel(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,qwen2_5_coder_7b,prompt_medio_011/qwen2_5_coder_7b/Livro.java,Livro@1:7,24:17,emprestar(),metodo,V_PUBLIC,2,ok,2,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,qwen2_5_coder_7b,prompt_medio_011/qwen2_5_coder_7b/Livro.java,Livro@1:7,33:17,devolver(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,qwen2_5_coder_7b,prompt_medio_011/qwen2_5_coder_7b/Livro.java,Livro@1:7,39:19,toString(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-011,Sistema de gerenciamento de biblioteca,medio,qwen2_5_coder_7b,prompt_medio_011/qwen2_5_coder_7b/Main.java,Main@3:14,4:24,main(String[]),metodo,V_PUBLIC,9,ok,7,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codellama_7b,prompt_medio_012/codellama_7b/ItemPedido.java,ItemPedido@2:14,6:12,"ItemPedido(Produto, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codellama_7b,prompt_medio_012/codellama_7b/ItemPedido.java,ItemPedido@2:14,11:20,getProduto(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codellama_7b,prompt_medio_012/codellama_7b/ItemPedido.java,ItemPedido@2:14,15:16,getQuantidade(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codellama_7b,prompt_medio_012/codellama_7b/Pedido.java,Pedido@2:14,5:17,"adicionarItem(Produto, int)",metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codellama_7b,prompt_medio_012/codellama_7b/Pedido.java,Pedido@2:14,9:19,calcularValorTotal(),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codellama_7b,prompt_medio_012/codellama_7b/Pedido.java,Pedido@2:14,17:17,exibirResumo(),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codellama_7b,prompt_medio_012/codellama_7b/Produto.java,Produto@2:14,6:12,"Produto(String, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codellama_7b,prompt_medio_012/codellama_7b/Produto.java,Produto@2:14,11:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codellama_7b,prompt_medio_012/codellama_7b/Produto.java,Produto@2:14,15:19,getPreco(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codegemma_7b,prompt_medio_012/codegemma_7b/ItemPedido.java,ItemPedido@1:7,5:12,"ItemPedido(Produto, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codegemma_7b,prompt_medio_012/codegemma_7b/ItemPedido.java,ItemPedido@1:7,10:20,getProduto(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codegemma_7b,prompt_medio_012/codegemma_7b/ItemPedido.java,ItemPedido@1:7,14:19,calcularValor(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codegemma_7b,prompt_medio_012/codegemma_7b/Main.java,Main@1:14,3:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codegemma_7b,prompt_medio_012/codegemma_7b/Pedido.java,Pedido@1:7,4:12,Pedido(),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codegemma_7b,prompt_medio_012/codegemma_7b/Pedido.java,Pedido@1:7,8:17,adicionarItem(ItemPedido),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codegemma_7b,prompt_medio_012/codegemma_7b/Pedido.java,Pedido@1:7,12:19,calcularValorTotal(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codegemma_7b,prompt_medio_012/codegemma_7b/Pedido.java,Pedido@1:7,16:17,exibirResumo(),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codegemma_7b,prompt_medio_012/codegemma_7b/Produto.java,Produto@1:7,5:12,"Produto(String, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codegemma_7b,prompt_medio_012/codegemma_7b/Produto.java,Produto@1:7,10:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,codegemma_7b,prompt_medio_012/codegemma_7b/Produto.java,Produto@1:7,14:19,getPreco(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,qwen2_5_coder_7b,prompt_medio_012/qwen2_5_coder_7b/ItemPedido.java,ItemPedido@1:7,5:12,"ItemPedido(Produto, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,qwen2_5_coder_7b,prompt_medio_012/qwen2_5_coder_7b/ItemPedido.java,ItemPedido@1:7,10:20,getProduto(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,qwen2_5_coder_7b,prompt_medio_012/qwen2_5_coder_7b/ItemPedido.java,ItemPedido@1:7,14:16,getQuantidade(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,qwen2_5_coder_7b,prompt_medio_012/qwen2_5_coder_7b/ItemPedido.java,ItemPedido@1:7,18:19,calcularSubtotal(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,qwen2_5_coder_7b,prompt_medio_012/qwen2_5_coder_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,qwen2_5_coder_7b,prompt_medio_012/qwen2_5_coder_7b/Pedido.java,Pedido@4:7,7:12,Pedido(),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,qwen2_5_coder_7b,prompt_medio_012/qwen2_5_coder_7b/Pedido.java,Pedido@4:7,11:17,"adicionarProduto(Produto, int)",metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,qwen2_5_coder_7b,prompt_medio_012/qwen2_5_coder_7b/Pedido.java,Pedido@4:7,15:19,calcularValorTotal(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,qwen2_5_coder_7b,prompt_medio_012/qwen2_5_coder_7b/Pedido.java,Pedido@4:7,19:17,exibirResumo(),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-medio-012,Sistema de pedidos,medio,qwen2_5_coder_7b,prompt_medio_012/qwen2_5_coder_7b/Produto.java,Produto@1:7,5:12,"Produto(String, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,qwen2_5_coder_7b,prompt_medio_012/qwen2_5_coder_7b/Produto.java,Produto@1:7,10:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-012,Sistema de pedidos,medio,qwen2_5_coder_7b,prompt_medio_012/qwen2_5_coder_7b/Produto.java,Produto@1:7,14:19,getPreco(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codellama_7b,prompt_medio_013/codellama_7b/Banco.java,Banco@3:7,6:12,Banco(),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codellama_7b,prompt_medio_013/codellama_7b/Banco.java,Banco@3:7,10:17,cadastrarConta(ContaBancaria),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codellama_7b,prompt_medio_013/codellama_7b/Banco.java,Banco@3:7,14:26,pesquisarPorNumero(int),metodo,V_PUBLIC,3,ok,3,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codellama_7b,prompt_medio_013/codellama_7b/Banco.java,Banco@3:7,23:17,listarContas(),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codellama_7b,prompt_medio_013/codellama_7b/ContaBancaria.java,ContaBancaria@1:7,5:12,"ContaBancaria(int, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codellama_7b,prompt_medio_013/codellama_7b/ContaBancaria.java,ContaBancaria@1:7,10:17,depositar(double),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codellama_7b,prompt_medio_013/codellama_7b/ContaBancaria.java,ContaBancaria@1:7,16:17,sacar(double),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codellama_7b,prompt_medio_013/codellama_7b/ContaBancaria.java,ContaBancaria@1:7,22:19,getSaldo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codellama_7b,prompt_medio_013/codellama_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codegemma_7b,prompt_medio_013/codegemma_7b/Banco.java,Banco@3:7,7:12,Banco(),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codegemma_7b,prompt_medio_013/codegemma_7b/Banco.java,Banco@3:7,11:17,cadastrarConta(ContaBancaria),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codegemma_7b,prompt_medio_013/codegemma_7b/Banco.java,Banco@3:7,15:26,pesquisarConta(int),metodo,V_PUBLIC,3,ok,3,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codegemma_7b,prompt_medio_013/codegemma_7b/Banco.java,Banco@3:7,24:17,listarContas(),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codegemma_7b,prompt_medio_013/codegemma_7b/ContaBancaria.java,ContaBancaria@1:7,7:12,"ContaBancaria(String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codegemma_7b,prompt_medio_013/codegemma_7b/ContaBancaria.java,ContaBancaria@1:7,13:19,getNomeTitular(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codegemma_7b,prompt_medio_013/codegemma_7b/ContaBancaria.java,ContaBancaria@1:7,17:16,getNumeroConta(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codegemma_7b,prompt_medio_013/codegemma_7b/ContaBancaria.java,ContaBancaria@1:7,21:19,getSaldo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codegemma_7b,prompt_medio_013/codegemma_7b/ContaBancaria.java,ContaBancaria@1:7,25:17,depositar(double),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codegemma_7b,prompt_medio_013/codegemma_7b/ContaBancaria.java,ContaBancaria@1:7,31:17,sacar(double),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codegemma_7b,prompt_medio_013/codegemma_7b/ContaBancaria.java,ContaBancaria@1:7,38:19,toString(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,codegemma_7b,prompt_medio_013/codegemma_7b/SistemaBancario.java,SistemaBancario@1:14,3:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,qwen2_5_coder_7b,prompt_medio_013/qwen2_5_coder_7b/Banco.java,Banco@5:7,8:12,Banco(),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,qwen2_5_coder_7b,prompt_medio_013/qwen2_5_coder_7b/Banco.java,Banco@5:7,12:17,cadastrarConta(ContaBancaria),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,qwen2_5_coder_7b,prompt_medio_013/qwen2_5_coder_7b/Banco.java,Banco@5:7,20:36,pesquisarPorNumero(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,qwen2_5_coder_7b,prompt_medio_013/qwen2_5_coder_7b/Banco.java,Banco@5:7,24:17,listarTodasContas(),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,qwen2_5_coder_7b,prompt_medio_013/qwen2_5_coder_7b/ContaBancaria.java,ContaBancaria@1:7,5:12,ContaBancaria(String),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,qwen2_5_coder_7b,prompt_medio_013/qwen2_5_coder_7b/ContaBancaria.java,ContaBancaria@1:7,10:19,getNumero(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,qwen2_5_coder_7b,prompt_medio_013/qwen2_5_coder_7b/ContaBancaria.java,ContaBancaria@1:7,14:19,getSaldo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,qwen2_5_coder_7b,prompt_medio_013/qwen2_5_coder_7b/ContaBancaria.java,ContaBancaria@1:7,18:17,depositar(double),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,qwen2_5_coder_7b,prompt_medio_013/qwen2_5_coder_7b/ContaBancaria.java,ContaBancaria@1:7,26:17,sacar(double),metodo,V_PUBLIC,4,ok,3,ok
+PROMPT-medio-013,Gerenciamento de contas bancárias,medio,qwen2_5_coder_7b,prompt_medio_013/qwen2_5_coder_7b/Main.java,Main@3:14,4:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codellama_7b,prompt_medio_014/codellama_7b/Aluno.java,Aluno@2:14,7:12,"Aluno(String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codellama_7b,prompt_medio_014/codellama_7b/Aluno.java,Aluno@2:14,12:17,adicionarDisciplina(Disciplina),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codellama_7b,prompt_medio_014/codellama_7b/Aluno.java,Aluno@2:14,16:17,removerDisciplina(Disciplina),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codellama_7b,prompt_medio_014/codellama_7b/Aluno.java,Aluno@2:14,20:29,getDisciplinas(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codellama_7b,prompt_medio_014/codellama_7b/Aluno.java,Aluno@2:14,24:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codellama_7b,prompt_medio_014/codellama_7b/Aluno.java,Aluno@2:14,28:16,getMatricula(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codellama_7b,prompt_medio_014/codellama_7b/Disciplina.java,Disciplina@2:14,6:12,Disciplina(String),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codellama_7b,prompt_medio_014/codellama_7b/Disciplina.java,Disciplina@2:14,10:17,adicionarAluno(Aluno),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codellama_7b,prompt_medio_014/codellama_7b/Disciplina.java,Disciplina@2:14,14:17,removerAluno(Aluno),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codellama_7b,prompt_medio_014/codellama_7b/Disciplina.java,Disciplina@2:14,18:24,getAlunos(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codellama_7b,prompt_medio_014/codellama_7b/Disciplina.java,Disciplina@2:14,22:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codellama_7b,prompt_medio_014/codellama_7b/SistemaEscolar.java,SistemaEscolar@2:14,6:17,cadastrarAluno(Aluno),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codellama_7b,prompt_medio_014/codellama_7b/SistemaEscolar.java,SistemaEscolar@2:14,10:17,cadastrarDisciplina(Disciplina),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codellama_7b,prompt_medio_014/codellama_7b/SistemaEscolar.java,SistemaEscolar@2:14,14:17,"adicionarNota(Aluno, Disciplina, float)",metodo,V_PUBLIC,3,ok,5,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codellama_7b,prompt_medio_014/codellama_7b/SistemaEscolar.java,SistemaEscolar@2:14,28:17,"calcularMedia(Aluno, Disciplina)",metodo,V_PUBLIC,3,ok,5,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codellama_7b,prompt_medio_014/codellama_7b/SistemaEscolar.java,SistemaEscolar@2:14,42:17,"consultarSituacao(Aluno, Disciplina)",metodo,V_PUBLIC,3,ok,5,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codellama_7b,prompt_medio_014/codellama_7b/SistemaEscolar.java,SistemaEscolar@2:14,56:24,buscarDisciplina(Disciplina),metodo,V_PRIVATE,3,ok,3,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codellama_7b,prompt_medio_014/codellama_7b/SistemaEscolar.java,SistemaEscolar@2:14,65:19,buscarAluno(Aluno),metodo,V_PRIVATE,3,ok,3,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codegemma_7b,prompt_medio_014/codegemma_7b/Aluno.java,Aluno@1:7,6:12,Aluno(String),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codegemma_7b,prompt_medio_014/codegemma_7b/Aluno.java,Aluno@1:7,11:17,adicionarDisciplina(Disciplina),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codegemma_7b,prompt_medio_014/codegemma_7b/Disciplina.java,Disciplina@1:7,6:12,Disciplina(String),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codegemma_7b,prompt_medio_014/codegemma_7b/Disciplina.java,Disciplina@1:7,11:17,"adicionarNota(Aluno, double)",metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codegemma_7b,prompt_medio_014/codegemma_7b/Disciplina.java,Disciplina@1:7,16:19,calcularMedia(Aluno),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codegemma_7b,prompt_medio_014/codegemma_7b/SistemaEscolar.java,SistemaEscolar@1:14,6:12,SistemaEscolar(),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codegemma_7b,prompt_medio_014/codegemma_7b/SistemaEscolar.java,SistemaEscolar@1:14,11:17,cadastrarAluno(Aluno),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codegemma_7b,prompt_medio_014/codegemma_7b/SistemaEscolar.java,SistemaEscolar@1:14,15:17,"adicionarNota(Aluno, Disciplina, double)",metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codegemma_7b,prompt_medio_014/codegemma_7b/SistemaEscolar.java,SistemaEscolar@1:14,19:19,"calcularMedia(Aluno, Disciplina)",metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,codegemma_7b,prompt_medio_014/codegemma_7b/SistemaEscolar.java,SistemaEscolar@1:14,23:19,"consultarSituacao(Aluno, Disciplina)",metodo,V_PUBLIC,2,ok,2,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,qwen2_5_coder_7b,prompt_medio_014/qwen2_5_coder_7b/Aluno.java,Aluno@4:7,8:12,Aluno(String),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,qwen2_5_coder_7b,prompt_medio_014/qwen2_5_coder_7b/Aluno.java,Aluno@4:7,13:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,qwen2_5_coder_7b,prompt_medio_014/qwen2_5_coder_7b/Aluno.java,Aluno@4:7,17:29,getDisciplinas(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,qwen2_5_coder_7b,prompt_medio_014/qwen2_5_coder_7b/Aluno.java,Aluno@4:7,21:17,adicionarDisciplina(Disciplina),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,qwen2_5_coder_7b,prompt_medio_014/qwen2_5_coder_7b/Aluno.java,Aluno@4:7,25:17,removerDisciplina(Disciplina),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,qwen2_5_coder_7b,prompt_medio_014/qwen2_5_coder_7b/Aluno.java,Aluno@4:7,29:19,calcularMedia(String),metodo,V_PUBLIC,4,ok,3,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,qwen2_5_coder_7b,prompt_medio_014/qwen2_5_coder_7b/Aluno.java,Aluno@4:7,38:19,getSituacao(String),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,qwen2_5_coder_7b,prompt_medio_014/qwen2_5_coder_7b/Disciplina.java,Disciplina@4:7,8:12,Disciplina(String),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,qwen2_5_coder_7b,prompt_medio_014/qwen2_5_coder_7b/Disciplina.java,Disciplina@4:7,13:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,qwen2_5_coder_7b,prompt_medio_014/qwen2_5_coder_7b/Disciplina.java,Disciplina@4:7,17:25,getNotas(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,qwen2_5_coder_7b,prompt_medio_014/qwen2_5_coder_7b/Disciplina.java,Disciplina@4:7,21:17,adicionarNota(double),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,qwen2_5_coder_7b,prompt_medio_014/qwen2_5_coder_7b/Disciplina.java,Disciplina@4:7,25:19,calcularMedia(),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,qwen2_5_coder_7b,prompt_medio_014/qwen2_5_coder_7b/Main.java,Main@3:14,4:24,main(String[]),metodo,V_PUBLIC,7,ok,3,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,qwen2_5_coder_7b,prompt_medio_014/qwen2_5_coder_7b/SistemaEscolar.java,SistemaEscolar@4:7,7:12,SistemaEscolar(),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,qwen2_5_coder_7b,prompt_medio_014/qwen2_5_coder_7b/SistemaEscolar.java,SistemaEscolar@4:7,11:17,cadastrarAluno(Aluno),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,qwen2_5_coder_7b,prompt_medio_014/qwen2_5_coder_7b/SistemaEscolar.java,SistemaEscolar@4:7,15:17,"adicionarNota(String, String, double)",metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,qwen2_5_coder_7b,prompt_medio_014/qwen2_5_coder_7b/SistemaEscolar.java,SistemaEscolar@4:7,21:19,"calcularMedia(String, String)",metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,qwen2_5_coder_7b,prompt_medio_014/qwen2_5_coder_7b/SistemaEscolar.java,SistemaEscolar@4:7,26:19,"getSituacao(String, String)",metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,qwen2_5_coder_7b,prompt_medio_014/qwen2_5_coder_7b/SistemaEscolar.java,SistemaEscolar@4:7,31:19,encontrarAluno(String),metodo,V_PRIVATE,4,ok,3,ok
+PROMPT-medio-014,Sistema de notas escolares,medio,qwen2_5_coder_7b,prompt_medio_014/qwen2_5_coder_7b/SistemaEscolar.java,SistemaEscolar@4:7,40:24,"encontrarDisciplina(Aluno, String)",metodo,V_PRIVATE,4,ok,3,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,codellama_7b,prompt_medio_015/codellama_7b/Estacionamento.java,estacionamento.Estacionamento@6:14,10:17,registrarEntrada(Veiculo),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,codellama_7b,prompt_medio_015/codellama_7b/Estacionamento.java,estacionamento.Estacionamento@6:14,18:17,registrarSaida(Veiculo),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,codellama_7b,prompt_medio_015/codellama_7b/Estacionamento.java,estacionamento.Estacionamento@6:14,26:16,getQuantidadeVagasOcupadas(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,codellama_7b,prompt_medio_015/codellama_7b/Estacionamento.java,estacionamento.Estacionamento@6:14,30:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,codellama_7b,prompt_medio_015/codellama_7b/Veiculo.java,estacionamento.Veiculo@3:7,8:12,"Veiculo(String, String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,codellama_7b,prompt_medio_015/codellama_7b/Veiculo.java,estacionamento.Veiculo@3:7,14:19,getPlaca(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,codellama_7b,prompt_medio_015/codellama_7b/Veiculo.java,estacionamento.Veiculo@3:7,18:19,getModelo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,codellama_7b,prompt_medio_015/codellama_7b/Veiculo.java,estacionamento.Veiculo@3:7,22:16,getHorarioEntrada(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,codegemma_7b,prompt_medio_015/codegemma_7b/Estacionamento.java,Estacionamento@1:14,7:12,Estacionamento(int),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,codegemma_7b,prompt_medio_015/codegemma_7b/Estacionamento.java,Estacionamento@1:14,12:17,registrarEntrada(Veiculo),metodo,V_PUBLIC,3,ok,1,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,codegemma_7b,prompt_medio_015/codegemma_7b/Estacionamento.java,Estacionamento@1:14,20:17,registrarSaida(String),metodo,V_PUBLIC,4,ok,3,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,codegemma_7b,prompt_medio_015/codegemma_7b/Estacionamento.java,Estacionamento@1:14,31:16,getVagasOcupadas(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,codegemma_7b,prompt_medio_015/codegemma_7b/Main.java,Main@1:14,3:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,codegemma_7b,prompt_medio_015/codegemma_7b/Veiculo.java,Veiculo@1:14,7:12,"Veiculo(String, String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,codegemma_7b,prompt_medio_015/codegemma_7b/Veiculo.java,Veiculo@1:14,13:19,getPlaca(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,codegemma_7b,prompt_medio_015/codegemma_7b/Veiculo.java,Veiculo@1:14,17:19,getModelo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,codegemma_7b,prompt_medio_015/codegemma_7b/Veiculo.java,Veiculo@1:14,21:19,getHorarioEntrada(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,qwen2_5_coder_7b,prompt_medio_015/qwen2_5_coder_7b/Estacionamento.java,Estacionamento@4:7,8:12,Estacionamento(int),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,qwen2_5_coder_7b,prompt_medio_015/qwen2_5_coder_7b/Estacionamento.java,Estacionamento@4:7,13:20,registrarEntrada(Veiculo),metodo,V_PUBLIC,3,ok,1,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,qwen2_5_coder_7b,prompt_medio_015/qwen2_5_coder_7b/Estacionamento.java,Estacionamento@4:7,21:20,registrarSaida(String),metodo,V_PUBLIC,4,ok,3,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,qwen2_5_coder_7b,prompt_medio_015/qwen2_5_coder_7b/Estacionamento.java,Estacionamento@4:7,31:16,getQuantidadeVagasOcupadas(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,qwen2_5_coder_7b,prompt_medio_015/qwen2_5_coder_7b/Estacionamento.java,Estacionamento@4:7,35:16,getCapacidadeMaxima(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,qwen2_5_coder_7b,prompt_medio_015/qwen2_5_coder_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,qwen2_5_coder_7b,prompt_medio_015/qwen2_5_coder_7b/Veiculo.java,Veiculo@3:7,8:12,"Veiculo(String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,qwen2_5_coder_7b,prompt_medio_015/qwen2_5_coder_7b/Veiculo.java,Veiculo@3:7,14:19,getPlaca(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,qwen2_5_coder_7b,prompt_medio_015/qwen2_5_coder_7b/Veiculo.java,Veiculo@3:7,18:19,getModelo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,qwen2_5_coder_7b,prompt_medio_015/qwen2_5_coder_7b/Veiculo.java,Veiculo@3:7,22:26,getHorarioEntrada(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-015,Gerenciamento de estacionamento,medio,qwen2_5_coder_7b,prompt_medio_015/qwen2_5_coder_7b/Veiculo.java,Veiculo@3:7,27:19,toString(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,codellama_7b,prompt_medio_016/codellama_7b/Agenda.java,br.com.agenda.Agenda@6:14,9:12,Agenda(),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,codellama_7b,prompt_medio_016/codellama_7b/Agenda.java,br.com.agenda.Agenda@6:14,13:17,adicionarContato(Contato),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-medio-016,Agenda de contatos,medio,codellama_7b,prompt_medio_016/codellama_7b/Agenda.java,br.com.agenda.Agenda@6:14,19:17,removerContato(Contato),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,codellama_7b,prompt_medio_016/codellama_7b/Agenda.java,br.com.agenda.Agenda@6:14,23:20,pesquisarContato(String),metodo,V_PUBLIC,3,ok,3,ok
+PROMPT-medio-016,Agenda de contatos,medio,codellama_7b,prompt_medio_016/codellama_7b/Agenda.java,br.com.agenda.Agenda@6:14,32:26,listarContatos(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,codellama_7b,prompt_medio_016/codellama_7b/Contato.java,br.com.agenda.Contato@3:7,8:12,"Contato(String, String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,codellama_7b,prompt_medio_016/codellama_7b/Contato.java,br.com.agenda.Contato@3:7,14:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,codellama_7b,prompt_medio_016/codellama_7b/Contato.java,br.com.agenda.Contato@3:7,18:17,setNome(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,codellama_7b,prompt_medio_016/codellama_7b/Contato.java,br.com.agenda.Contato@3:7,22:19,getTelefone(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,codellama_7b,prompt_medio_016/codellama_7b/Contato.java,br.com.agenda.Contato@3:7,26:17,setTelefone(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,codellama_7b,prompt_medio_016/codellama_7b/Contato.java,br.com.agenda.Contato@3:7,30:19,getEmail(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,codellama_7b,prompt_medio_016/codellama_7b/Contato.java,br.com.agenda.Contato@3:7,34:17,setEmail(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,codellama_7b,prompt_medio_016/codellama_7b/Main.java,br.com.agenda.Main@3:14,4:24,main(String[]),metodo,V_PUBLIC,4,ok,4,ok
+PROMPT-medio-016,Agenda de contatos,medio,codegemma_7b,prompt_medio_016/codegemma_7b/Agenda.java,Agenda@1:14,5:12,Agenda(),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,codegemma_7b,prompt_medio_016/codegemma_7b/Agenda.java,Agenda@1:14,9:17,adicionarContato(Contato),metodo,V_PUBLIC,3,ok,1,ok
+PROMPT-medio-016,Agenda de contatos,medio,codegemma_7b,prompt_medio_016/codegemma_7b/Agenda.java,Agenda@1:14,16:17,removerContato(Contato),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,codegemma_7b,prompt_medio_016/codegemma_7b/Agenda.java,Agenda@1:14,20:26,pesquisarContatos(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,codegemma_7b,prompt_medio_016/codegemma_7b/Agenda.java,Agenda@1:14,24:26,listarContatos(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,codegemma_7b,prompt_medio_016/codegemma_7b/Contato.java,Contato@1:7,7:12,"Contato(String, String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,codegemma_7b,prompt_medio_016/codegemma_7b/Contato.java,Contato@1:7,13:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,codegemma_7b,prompt_medio_016/codegemma_7b/Contato.java,Contato@1:7,17:19,getTelefone(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,codegemma_7b,prompt_medio_016/codegemma_7b/Contato.java,Contato@1:7,21:19,getEmail(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,codegemma_7b,prompt_medio_016/codegemma_7b/Main.java,Main@1:14,3:24,main(String[]),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-medio-016,Agenda de contatos,medio,qwen2_5_coder_7b,prompt_medio_016/qwen2_5_coder_7b/Agenda.java,Agenda@4:14,7:12,Agenda(),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,qwen2_5_coder_7b,prompt_medio_016/qwen2_5_coder_7b/Agenda.java,Agenda@4:14,11:17,adicionarContato(Contato),metodo,V_PUBLIC,5,ok,2,ok
+PROMPT-medio-016,Agenda de contatos,medio,qwen2_5_coder_7b,prompt_medio_016/qwen2_5_coder_7b/Agenda.java,Agenda@4:14,21:17,removerContato(String),metodo,V_PUBLIC,4,ok,2,ok
+PROMPT-medio-016,Agenda de contatos,medio,qwen2_5_coder_7b,prompt_medio_016/qwen2_5_coder_7b/Agenda.java,Agenda@4:14,28:20,pesquisarContato(String),metodo,V_PUBLIC,4,ok,2,ok
+PROMPT-medio-016,Agenda de contatos,medio,qwen2_5_coder_7b,prompt_medio_016/qwen2_5_coder_7b/Agenda.java,Agenda@4:14,38:26,listarContatos(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,qwen2_5_coder_7b,prompt_medio_016/qwen2_5_coder_7b/Contato.java,Contato@1:7,6:12,"Contato(String, String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,qwen2_5_coder_7b,prompt_medio_016/qwen2_5_coder_7b/Contato.java,Contato@1:7,12:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,qwen2_5_coder_7b,prompt_medio_016/qwen2_5_coder_7b/Contato.java,Contato@1:7,16:19,getTelefone(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,qwen2_5_coder_7b,prompt_medio_016/qwen2_5_coder_7b/Contato.java,Contato@1:7,20:19,getEmail(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,qwen2_5_coder_7b,prompt_medio_016/qwen2_5_coder_7b/Contato.java,Contato@1:7,25:19,toString(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-016,Agenda de contatos,medio,qwen2_5_coder_7b,prompt_medio_016/qwen2_5_coder_7b/Main.java,Main@3:14,4:24,main(String[]),metodo,V_PUBLIC,4,ok,4,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Hospede.java,br.com.reservas.Hospede@5:14,11:12,"Hospede(String, String, LocalDate)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Hospede.java,br.com.reservas.Hospede@5:14,17:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Hospede.java,br.com.reservas.Hospede@5:14,21:17,setNome(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Hospede.java,br.com.reservas.Hospede@5:14,25:19,getCpf(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Hospede.java,br.com.reservas.Hospede@5:14,29:17,setCpf(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Hospede.java,br.com.reservas.Hospede@5:14,33:22,getDataNascimento(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Hospede.java,br.com.reservas.Hospede@5:14,37:17,setDataNascimento(LocalDate),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Hospede.java,br.com.reservas.Hospede@5:14,41:20,isReserva(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Hospede.java,br.com.reservas.Hospede@5:14,45:17,setReserva(boolean),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Hospede.java,br.com.reservas.Hospede@5:14,49:17,adicionarReserva(Reserva),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Hospede.java,br.com.reservas.Hospede@5:14,53:17,removerReserva(Reserva),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Main.java,br.com.reservas.Main@5:14,6:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Quarto.java,br.com.reservas.Quarto@3:14,8:12,"Quarto(int, String, boolean)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Quarto.java,br.com.reservas.Quarto@3:14,14:16,getNumero(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Quarto.java,br.com.reservas.Quarto@3:14,18:17,setNumero(int),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Quarto.java,br.com.reservas.Quarto@3:14,22:19,getCategoria(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Quarto.java,br.com.reservas.Quarto@3:14,26:17,setCategoria(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Quarto.java,br.com.reservas.Quarto@3:14,30:20,isDisponivel(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Quarto.java,br.com.reservas.Quarto@3:14,34:17,setDisponivel(boolean),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Reserva.java,br.com.reservas.Reserva@5:14,11:12,"Reserva(Hospede, Quarto, LocalDate, LocalDate)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Reserva.java,br.com.reservas.Reserva@5:14,18:20,getHospede(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Reserva.java,br.com.reservas.Reserva@5:14,22:17,setHospede(Hospede),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Reserva.java,br.com.reservas.Reserva@5:14,26:19,getQuarto(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Reserva.java,br.com.reservas.Reserva@5:14,30:17,setQuarto(Quarto),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Reserva.java,br.com.reservas.Reserva@5:14,34:22,getDataEntrada(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Reserva.java,br.com.reservas.Reserva@5:14,38:17,setDataEntrada(LocalDate),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Reserva.java,br.com.reservas.Reserva@5:14,42:22,getDataSaida(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Reserva.java,br.com.reservas.Reserva@5:14,46:17,setDataSaida(LocalDate),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Reserva.java,br.com.reservas.Reserva@5:14,50:17,realizarReserva(),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codellama_7b,prompt_medio_017/codellama_7b/Reserva.java,br.com.reservas.Reserva@5:14,59:17,cancelarReserva(),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codegemma_7b,prompt_medio_017/codegemma_7b/Hospede.java,Hospede@1:7,5:12,"Hospede(String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codegemma_7b,prompt_medio_017/codegemma_7b/Hospede.java,Hospede@1:7,10:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codegemma_7b,prompt_medio_017/codegemma_7b/Hospede.java,Hospede@1:7,14:19,getCpf(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codegemma_7b,prompt_medio_017/codegemma_7b/Main.java,Main@1:14,3:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codegemma_7b,prompt_medio_017/codegemma_7b/Quarto.java,Quarto@1:7,6:12,"Quarto(int, String, boolean)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codegemma_7b,prompt_medio_017/codegemma_7b/Quarto.java,Quarto@1:7,12:16,getNúmero(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codegemma_7b,prompt_medio_017/codegemma_7b/Quarto.java,Quarto@1:7,16:19,getCategoria(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codegemma_7b,prompt_medio_017/codegemma_7b/Quarto.java,Quarto@1:7,20:20,isDisponível(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codegemma_7b,prompt_medio_017/codegemma_7b/Quarto.java,Quarto@1:7,24:17,setDisponível(boolean),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codegemma_7b,prompt_medio_017/codegemma_7b/Reserva.java,Reserva@1:7,7:12,"Reserva(Hospede, Quarto, String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codegemma_7b,prompt_medio_017/codegemma_7b/Reserva.java,Reserva@1:7,14:20,getHóspede(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codegemma_7b,prompt_medio_017/codegemma_7b/Reserva.java,Reserva@1:7,18:19,getQuarto(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codegemma_7b,prompt_medio_017/codegemma_7b/Reserva.java,Reserva@1:7,22:19,getDataEntrada(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,codegemma_7b,prompt_medio_017/codegemma_7b/Reserva.java,Reserva@1:7,26:19,getDataSaída(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/Hospede.java,Hospede@1:7,5:12,"Hospede(String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/Hospede.java,Hospede@1:7,10:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/Hospede.java,Hospede@1:7,14:19,getCpf(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/Hospede.java,Hospede@1:7,19:19,toString(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/Main.java,Main@3:14,4:24,main(String[]),metodo,V_PUBLIC,4,ok,3,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/Quarto.java,Quarto@1:7,6:12,"Quarto(int, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/Quarto.java,Quarto@1:7,12:16,getNumero(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/Quarto.java,Quarto@1:7,16:19,getCategoria(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/Quarto.java,Quarto@1:7,20:20,isDisponivel(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/Quarto.java,Quarto@1:7,24:17,setDisponivel(boolean),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/Quarto.java,Quarto@1:7,29:19,toString(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/Reserva.java,Reserva@3:7,9:12,"Reserva(Quarto, Hospede, LocalDate, LocalDate)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/Reserva.java,Reserva@3:7,16:19,getQuarto(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/Reserva.java,Reserva@3:7,20:20,getHospede(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/Reserva.java,Reserva@3:7,24:22,getDataEntrada(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/Reserva.java,Reserva@3:7,28:22,getDataSaida(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/Reserva.java,Reserva@3:7,33:19,toString(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/SistemaReservas.java,SistemaReservas@5:14,9:12,SistemaReservas(),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/SistemaReservas.java,SistemaReservas@5:14,14:17,adicionarQuarto(Quarto),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/SistemaReservas.java,SistemaReservas@5:14,18:17,"realizarReserva(Quarto, Hospede, LocalDate, LocalDate)",metodo,V_PUBLIC,3,ok,1,ok
+PROMPT-medio-017,Sistema de reserva de quartos,medio,qwen2_5_coder_7b,prompt_medio_017/qwen2_5_coder_7b/SistemaReservas.java,SistemaReservas@5:14,27:17,cancelarReserva(int),metodo,V_PUBLIC,3,ok,1,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codellama_7b,prompt_medio_018/codellama_7b/GerenciadorTarefas.java,br.com.gerenciador.tarefas.GerenciadorTarefas@3:14,6:12,GerenciadorTarefas(),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codellama_7b,prompt_medio_018/codellama_7b/GerenciadorTarefas.java,br.com.gerenciador.tarefas.GerenciadorTarefas@3:14,10:17,adicionarTarefa(Tarefa),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codellama_7b,prompt_medio_018/codellama_7b/GerenciadorTarefas.java,br.com.gerenciador.tarefas.GerenciadorTarefas@3:14,14:17,removerTarefa(Tarefa),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codellama_7b,prompt_medio_018/codellama_7b/GerenciadorTarefas.java,br.com.gerenciador.tarefas.GerenciadorTarefas@3:14,18:17,concluirTarefa(Tarefa),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codellama_7b,prompt_medio_018/codellama_7b/GerenciadorTarefas.java,br.com.gerenciador.tarefas.GerenciadorTarefas@3:14,22:25,listarTarefasPendentes(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codellama_7b,prompt_medio_018/codellama_7b/GerenciadorTarefas.java,br.com.gerenciador.tarefas.GerenciadorTarefas@3:14,28:25,listarTarefasPorPrioridade(Prioridade),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codellama_7b,prompt_medio_018/codellama_7b/Main.java,br.com.gerenciador.tarefas.Main@3:14,4:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codellama_7b,prompt_medio_018/codellama_7b/Prioridade.java,br.com.gerenciador.tarefas.Prioridade@3:14,6:12,Prioridade(String),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codellama_7b,prompt_medio_018/codellama_7b/Prioridade.java,br.com.gerenciador.tarefas.Prioridade@3:14,10:19,getDescricao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codellama_7b,prompt_medio_018/codellama_7b/Prioridade.java,br.com.gerenciador.tarefas.Prioridade@3:14,14:17,setDescricao(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codellama_7b,prompt_medio_018/codellama_7b/Tarefa.java,br.com.gerenciador.tarefas.Tarefa@3:14,8:12,"Tarefa(String, Prioridade)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codellama_7b,prompt_medio_018/codellama_7b/Tarefa.java,br.com.gerenciador.tarefas.Tarefa@3:14,14:19,getDescricao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codellama_7b,prompt_medio_018/codellama_7b/Tarefa.java,br.com.gerenciador.tarefas.Tarefa@3:14,18:17,setDescricao(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codellama_7b,prompt_medio_018/codellama_7b/Tarefa.java,br.com.gerenciador.tarefas.Tarefa@3:14,22:23,getPrioridade(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codellama_7b,prompt_medio_018/codellama_7b/Tarefa.java,br.com.gerenciador.tarefas.Tarefa@3:14,26:17,setPrioridade(Prioridade),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codellama_7b,prompt_medio_018/codellama_7b/Tarefa.java,br.com.gerenciador.tarefas.Tarefa@3:14,30:20,isConcluida(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codellama_7b,prompt_medio_018/codellama_7b/Tarefa.java,br.com.gerenciador.tarefas.Tarefa@3:14,34:17,setConcluida(boolean),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codegemma_7b,prompt_medio_018/codegemma_7b/GerenciadorTarefas.java,GerenciadorTarefas@1:14,5:12,GerenciadorTarefas(),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codegemma_7b,prompt_medio_018/codegemma_7b/GerenciadorTarefas.java,GerenciadorTarefas@1:14,9:17,"adicionarTarefa(String, int)",metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codegemma_7b,prompt_medio_018/codegemma_7b/GerenciadorTarefas.java,GerenciadorTarefas@1:14,13:17,removerTarefa(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codegemma_7b,prompt_medio_018/codegemma_7b/GerenciadorTarefas.java,GerenciadorTarefas@1:14,17:17,concluirTarefa(String),metodo,V_PUBLIC,3,ok,3,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codegemma_7b,prompt_medio_018/codegemma_7b/GerenciadorTarefas.java,GerenciadorTarefas@1:14,26:25,listarTarefasPendentes(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codegemma_7b,prompt_medio_018/codegemma_7b/GerenciadorTarefas.java,GerenciadorTarefas@1:14,30:25,filtrarPorPrioridade(int),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codegemma_7b,prompt_medio_018/codegemma_7b/Main.java,Main@1:14,3:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codegemma_7b,prompt_medio_018/codegemma_7b/Tarefa.java,Tarefa@1:14,7:12,"Tarefa(String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codegemma_7b,prompt_medio_018/codegemma_7b/Tarefa.java,Tarefa@1:14,13:19,getDescricao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codegemma_7b,prompt_medio_018/codegemma_7b/Tarefa.java,Tarefa@1:14,17:16,getPrioridade(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codegemma_7b,prompt_medio_018/codegemma_7b/Tarefa.java,Tarefa@1:14,21:20,isCompletada(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,codegemma_7b,prompt_medio_018/codegemma_7b/Tarefa.java,Tarefa@1:14,25:17,completar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,qwen2_5_coder_7b,prompt_medio_018/qwen2_5_coder_7b/GerenciadorTarefas.java,GerenciadorTarefas@5:7,8:12,GerenciadorTarefas(),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,qwen2_5_coder_7b,prompt_medio_018/qwen2_5_coder_7b/GerenciadorTarefas.java,GerenciadorTarefas@5:7,12:17,adicionarTarefa(Tarefa),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,qwen2_5_coder_7b,prompt_medio_018/qwen2_5_coder_7b/GerenciadorTarefas.java,GerenciadorTarefas@5:7,16:17,removerTarefa(Tarefa),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,qwen2_5_coder_7b,prompt_medio_018/qwen2_5_coder_7b/GerenciadorTarefas.java,GerenciadorTarefas@5:7,20:17,concluirTarefa(Tarefa),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,qwen2_5_coder_7b,prompt_medio_018/qwen2_5_coder_7b/GerenciadorTarefas.java,GerenciadorTarefas@5:7,24:25,listarTarefasPendentes(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,qwen2_5_coder_7b,prompt_medio_018/qwen2_5_coder_7b/GerenciadorTarefas.java,GerenciadorTarefas@5:7,30:25,filtrarTarefasPorPrioridade(int),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,qwen2_5_coder_7b,prompt_medio_018/qwen2_5_coder_7b/GerenciadorTarefas.java,GerenciadorTarefas@5:7,37:19,toString(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,qwen2_5_coder_7b,prompt_medio_018/qwen2_5_coder_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,qwen2_5_coder_7b,prompt_medio_018/qwen2_5_coder_7b/Tarefa.java,Tarefa@1:7,6:12,"Tarefa(String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,qwen2_5_coder_7b,prompt_medio_018/qwen2_5_coder_7b/Tarefa.java,Tarefa@1:7,12:19,getDescricao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,qwen2_5_coder_7b,prompt_medio_018/qwen2_5_coder_7b/Tarefa.java,Tarefa@1:7,16:16,getPrioridade(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,qwen2_5_coder_7b,prompt_medio_018/qwen2_5_coder_7b/Tarefa.java,Tarefa@1:7,20:20,isConcluida(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,qwen2_5_coder_7b,prompt_medio_018/qwen2_5_coder_7b/Tarefa.java,Tarefa@1:7,24:17,concluir(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-018,Sistema de gerenciamento de tarefas,medio,qwen2_5_coder_7b,prompt_medio_018/qwen2_5_coder_7b/Tarefa.java,Tarefa@1:7,29:19,toString(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codellama_7b,prompt_medio_019/codellama_7b/Main.java,br.com.exercicio.Main@3:14,4:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codellama_7b,prompt_medio_019/codellama_7b/Produto.java,br.com.exercicio.Produto@3:7,8:12,"Produto(String, double, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codellama_7b,prompt_medio_019/codellama_7b/Produto.java,br.com.exercicio.Produto@3:7,14:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codellama_7b,prompt_medio_019/codellama_7b/Produto.java,br.com.exercicio.Produto@3:7,18:19,getPreco(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codellama_7b,prompt_medio_019/codellama_7b/Produto.java,br.com.exercicio.Produto@3:7,22:16,getQuantidade(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codellama_7b,prompt_medio_019/codellama_7b/Venda.java,br.com.exercicio.Venda@6:14,10:12,Venda(Vendedor),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codellama_7b,prompt_medio_019/codellama_7b/Venda.java,br.com.exercicio.Venda@6:14,15:17,"adicionarProduto(Produto, int)",metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codellama_7b,prompt_medio_019/codellama_7b/Venda.java,br.com.exercicio.Venda@6:14,19:19,calcularValorTotal(),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codellama_7b,prompt_medio_019/codellama_7b/Venda.java,br.com.exercicio.Venda@6:14,27:17,apresentarHistorico(),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codellama_7b,prompt_medio_019/codellama_7b/Vendedor.java,br.com.exercicio.Vendedor@6:7,10:12,Vendedor(String),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codellama_7b,prompt_medio_019/codellama_7b/Vendedor.java,br.com.exercicio.Vendedor@6:7,15:17,adicionarVenda(Venda),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codellama_7b,prompt_medio_019/codellama_7b/Vendedor.java,br.com.exercicio.Vendedor@6:7,19:17,apresentarHistorico(),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codegemma_7b,prompt_medio_019/codegemma_7b/ItemVenda.java,ItemVenda@1:7,5:12,"ItemVenda(Produto, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codegemma_7b,prompt_medio_019/codegemma_7b/ItemVenda.java,ItemVenda@1:7,10:19,getValorTotal(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codegemma_7b,prompt_medio_019/codegemma_7b/Main.java,Main@1:14,3:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codegemma_7b,prompt_medio_019/codegemma_7b/Produto.java,Produto@1:7,5:12,"Produto(String, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codegemma_7b,prompt_medio_019/codegemma_7b/Produto.java,Produto@1:7,10:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codegemma_7b,prompt_medio_019/codegemma_7b/Produto.java,Produto@1:7,14:19,getPreco(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codegemma_7b,prompt_medio_019/codegemma_7b/Venda.java,Venda@1:7,5:12,Venda(Vendedor),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codegemma_7b,prompt_medio_019/codegemma_7b/Venda.java,Venda@1:7,10:17,"adicionarProduto(Produto, int)",metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codegemma_7b,prompt_medio_019/codegemma_7b/Venda.java,Venda@1:7,14:19,calcularValorTotal(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codegemma_7b,prompt_medio_019/codegemma_7b/Venda.java,Venda@1:7,18:28,getItens(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codegemma_7b,prompt_medio_019/codegemma_7b/Vendedor.java,Vendedor@1:7,5:12,Vendedor(String),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codegemma_7b,prompt_medio_019/codegemma_7b/Vendedor.java,Vendedor@1:7,10:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codegemma_7b,prompt_medio_019/codegemma_7b/Vendedor.java,Vendedor@1:7,14:24,getHistoricoDeVendas(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,codegemma_7b,prompt_medio_019/codegemma_7b/Vendedor.java,Vendedor@1:7,18:17,adicionarVenda(Venda),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,qwen2_5_coder_7b,prompt_medio_019/qwen2_5_coder_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,qwen2_5_coder_7b,prompt_medio_019/qwen2_5_coder_7b/Produto.java,Produto@1:7,5:12,"Produto(String, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,qwen2_5_coder_7b,prompt_medio_019/qwen2_5_coder_7b/Produto.java,Produto@1:7,10:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,qwen2_5_coder_7b,prompt_medio_019/qwen2_5_coder_7b/Produto.java,Produto@1:7,14:19,getPreco(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,qwen2_5_coder_7b,prompt_medio_019/qwen2_5_coder_7b/Venda.java,Venda@4:7,9:12,Venda(Vendedor),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,qwen2_5_coder_7b,prompt_medio_019/qwen2_5_coder_7b/Venda.java,Venda@4:7,15:17,"adicionarProduto(Produto, int)",metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,qwen2_5_coder_7b,prompt_medio_019/qwen2_5_coder_7b/Venda.java,Venda@4:7,20:19,calcularValorTotal(),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,qwen2_5_coder_7b,prompt_medio_019/qwen2_5_coder_7b/Venda.java,Venda@4:7,28:21,getVendedor(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,qwen2_5_coder_7b,prompt_medio_019/qwen2_5_coder_7b/Vendedor.java,Vendedor@4:7,8:12,Vendedor(String),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,qwen2_5_coder_7b,prompt_medio_019/qwen2_5_coder_7b/Vendedor.java,Vendedor@4:7,13:17,realizarVenda(Venda),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,qwen2_5_coder_7b,prompt_medio_019/qwen2_5_coder_7b/Vendedor.java,Vendedor@4:7,17:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,qwen2_5_coder_7b,prompt_medio_019/qwen2_5_coder_7b/Vendedor.java,Vendedor@4:7,21:24,getVendas(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-019,Sistema de controle de vendas,medio,qwen2_5_coder_7b,prompt_medio_019/qwen2_5_coder_7b/Vendedor.java,Vendedor@4:7,25:19,calcularTotalVendas(),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codellama_7b,prompt_medio_020/codellama_7b/Catalogo.java,Catalogo@4:14,7:12,Catalogo(),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codellama_7b,prompt_medio_020/codellama_7b/Catalogo.java,Catalogo@4:14,11:17,cadastrarMidia(Midia),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codellama_7b,prompt_medio_020/codellama_7b/Catalogo.java,Catalogo@4:14,15:24,listarMidias(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codellama_7b,prompt_medio_020/codellama_7b/Filme.java,Filme@1:14,4:12,"Filme(String, int, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codellama_7b,prompt_medio_020/codellama_7b/Filme.java,Filme@1:14,9:16,getDuracao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codellama_7b,prompt_medio_020/codellama_7b/Main.java,Main@3:14,4:24,main(String[]),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codellama_7b,prompt_medio_020/codellama_7b/Midia.java,Midia@1:14,5:12,"Midia(String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codellama_7b,prompt_medio_020/codellama_7b/Midia.java,Midia@1:14,10:19,getTitulo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codellama_7b,prompt_medio_020/codellama_7b/Midia.java,Midia@1:14,14:16,getAnoLancamento(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codellama_7b,prompt_medio_020/codellama_7b/Musica.java,Musica@1:14,5:12,"Musica(String, int, String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codellama_7b,prompt_medio_020/codellama_7b/Musica.java,Musica@1:14,11:19,getArtista(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codellama_7b,prompt_medio_020/codellama_7b/Musica.java,Musica@1:14,15:16,getDuracao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codegemma_7b,prompt_medio_020/codegemma_7b/Catalogo.java,Catalogo@1:14,5:12,Catalogo(),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codegemma_7b,prompt_medio_020/codegemma_7b/Catalogo.java,Catalogo@1:14,9:17,cadastrarMidia(Midia),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codegemma_7b,prompt_medio_020/codegemma_7b/Catalogo.java,Catalogo@1:14,13:24,listarMidias(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codegemma_7b,prompt_medio_020/codegemma_7b/Filme.java,Filme@1:14,5:12,"Filme(String, int, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codegemma_7b,prompt_medio_020/codegemma_7b/Filme.java,Filme@1:14,10:16,getDuracao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codegemma_7b,prompt_medio_020/codegemma_7b/Main.java,Main@1:14,3:24,main(String[]),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codegemma_7b,prompt_medio_020/codegemma_7b/Midia.java,Midia@1:14,6:12,"Midia(String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codegemma_7b,prompt_medio_020/codegemma_7b/Midia.java,Midia@1:14,11:19,getTitulo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codegemma_7b,prompt_medio_020/codegemma_7b/Midia.java,Midia@1:14,15:16,getAnoLancamento(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codegemma_7b,prompt_medio_020/codegemma_7b/Musica.java,Musica@1:14,6:12,"Musica(String, int, String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codegemma_7b,prompt_medio_020/codegemma_7b/Musica.java,Musica@1:14,12:19,getArtista(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,codegemma_7b,prompt_medio_020/codegemma_7b/Musica.java,Musica@1:14,16:16,getDuracao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Catalogo.java,Catalogo@4:7,7:12,Catalogo(),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Catalogo.java,Catalogo@4:7,11:17,cadastrarMidia(Midia),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Catalogo.java,Catalogo@4:7,15:17,listarMidias(),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Filme.java,Filme@1:7,4:12,"Filme(String, int, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Filme.java,Filme@1:7,9:16,getDuracao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Filme.java,Filme@1:7,13:17,setDuracao(int),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Filme.java,Filme@1:7,18:19,toString(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Main.java,Main@3:14,4:24,main(String[]),metodo,V_PUBLIC,6,ok,3,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Midia.java,Midia@1:16,5:12,"Midia(String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Midia.java,Midia@1:16,10:19,getTitulo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Midia.java,Midia@1:16,14:17,setTitulo(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Midia.java,Midia@1:16,18:16,getAnoLancamento(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Midia.java,Midia@1:16,22:17,setAnoLancamento(int),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Midia.java,Midia@1:16,27:19,toString(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Musica.java,Musica@1:7,5:12,"Musica(String, int, String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Musica.java,Musica@1:7,11:19,getArtista(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Musica.java,Musica@1:7,15:17,setArtista(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Musica.java,Musica@1:7,19:16,getDuracao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Musica.java,Musica@1:7,23:17,setDuracao(int),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-medio-020,Sistema de gerenciamento de biblioteca de mídia,medio,qwen2_5_coder_7b,prompt_medio_020/qwen2_5_coder_7b/Musica.java,Musica@1:7,28:19,toString(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codellama_7b,prompt_dificil_021/codellama_7b/Funcionario.java,br.com.exemplo.Funcionario@3:16,7:12,"Funcionario(String, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codellama_7b,prompt_dificil_021/codellama_7b/Funcionario.java,br.com.exemplo.Funcionario@3:16,12:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codellama_7b,prompt_dificil_021/codellama_7b/Funcionario.java,br.com.exemplo.Funcionario@3:16,16:19,getSalarioBase(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codellama_7b,prompt_dificil_021/codellama_7b/Funcionario.java,br.com.exemplo.Funcionario@3:16,20:28,calcularRemuneracao(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codellama_7b,prompt_dificil_021/codellama_7b/FuncionarioCLT.java,br.com.exemplo.FuncionarioCLT@3:7,6:12,"FuncionarioCLT(String, double, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codellama_7b,prompt_dificil_021/codellama_7b/FuncionarioCLT.java,br.com.exemplo.FuncionarioCLT@3:7,11:19,getHorasTrabalhadas(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codellama_7b,prompt_dificil_021/codellama_7b/FuncionarioCLT.java,br.com.exemplo.FuncionarioCLT@3:7,15:17,setHorasTrabalhadas(double),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codellama_7b,prompt_dificil_021/codellama_7b/FuncionarioCLT.java,br.com.exemplo.FuncionarioCLT@3:7,20:19,calcularRemuneracao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codellama_7b,prompt_dificil_021/codellama_7b/FuncionarioPJ.java,br.com.exemplo.FuncionarioPJ@3:7,6:12,"FuncionarioPJ(String, double, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codellama_7b,prompt_dificil_021/codellama_7b/FuncionarioPJ.java,br.com.exemplo.FuncionarioPJ@3:7,11:19,getValorVendas(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codellama_7b,prompt_dificil_021/codellama_7b/FuncionarioPJ.java,br.com.exemplo.FuncionarioPJ@3:7,15:17,setValorVendas(double),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codellama_7b,prompt_dificil_021/codellama_7b/FuncionarioPJ.java,br.com.exemplo.FuncionarioPJ@3:7,20:19,calcularRemuneracao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codellama_7b,prompt_dificil_021/codellama_7b/SistemaFuncionarios.java,br.com.exemplo.SistemaFuncionarios@6:14,9:12,SistemaFuncionarios(),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codellama_7b,prompt_dificil_021/codellama_7b/SistemaFuncionarios.java,br.com.exemplo.SistemaFuncionarios@6:14,13:17,cadastrarFuncionario(Funcionario),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codellama_7b,prompt_dificil_021/codellama_7b/SistemaFuncionarios.java,br.com.exemplo.SistemaFuncionarios@6:14,17:17,imprimirRemuneracoes(),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codellama_7b,prompt_dificil_021/codellama_7b/SistemaFuncionarios.java,br.com.exemplo.SistemaFuncionarios@6:14,23:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codegemma_7b,prompt_dificil_021/codegemma_7b/Funcionario.java,Funcionario@1:23,5:12,"Funcionario(String, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codegemma_7b,prompt_dificil_021/codegemma_7b/Funcionario.java,Funcionario@1:23,10:28,calcularRemuneracaoFinal(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codegemma_7b,prompt_dificil_021/codegemma_7b/Funcionario.java,Funcionario@1:23,12:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codegemma_7b,prompt_dificil_021/codegemma_7b/Funcionario.java,Funcionario@1:23,16:19,getSalarioBase(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codegemma_7b,prompt_dificil_021/codegemma_7b/FuncionarioCLT.java,FuncionarioCLT@1:14,4:12,"FuncionarioCLT(String, double, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codegemma_7b,prompt_dificil_021/codegemma_7b/FuncionarioCLT.java,FuncionarioCLT@1:14,10:19,calcularRemuneracaoFinal(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codegemma_7b,prompt_dificil_021/codegemma_7b/FuncionarioPJ.java,FuncionarioPJ@1:14,4:12,"FuncionarioPJ(String, double, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codegemma_7b,prompt_dificil_021/codegemma_7b/FuncionarioPJ.java,FuncionarioPJ@1:14,10:19,calcularRemuneracaoFinal(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,codegemma_7b,prompt_dificil_021/codegemma_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,qwen2_5_coder_7b,prompt_dificil_021/qwen2_5_coder_7b/Funcionario.java,Funcionario@1:23,5:12,"Funcionario(String, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,qwen2_5_coder_7b,prompt_dificil_021/qwen2_5_coder_7b/Funcionario.java,Funcionario@1:23,10:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,qwen2_5_coder_7b,prompt_dificil_021/qwen2_5_coder_7b/Funcionario.java,Funcionario@1:23,14:17,setNome(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,qwen2_5_coder_7b,prompt_dificil_021/qwen2_5_coder_7b/Funcionario.java,Funcionario@1:23,18:19,getSalarioBase(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,qwen2_5_coder_7b,prompt_dificil_021/qwen2_5_coder_7b/Funcionario.java,Funcionario@1:23,22:17,setSalarioBase(double),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,qwen2_5_coder_7b,prompt_dificil_021/qwen2_5_coder_7b/Funcionario.java,Funcionario@1:23,26:28,calcularRemuneracaoFinal(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,qwen2_5_coder_7b,prompt_dificil_021/qwen2_5_coder_7b/FuncionarioCLT.java,FuncionarioCLT@1:14,4:12,"FuncionarioCLT(String, double, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,qwen2_5_coder_7b,prompt_dificil_021/qwen2_5_coder_7b/FuncionarioCLT.java,FuncionarioCLT@1:14,10:19,calcularRemuneracaoFinal(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,qwen2_5_coder_7b,prompt_dificil_021/qwen2_5_coder_7b/FuncionarioPJ.java,FuncionarioPJ@1:14,4:12,"FuncionarioPJ(String, double, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,qwen2_5_coder_7b,prompt_dificil_021/qwen2_5_coder_7b/FuncionarioPJ.java,FuncionarioPJ@1:14,10:19,calcularRemuneracaoFinal(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-021,Sistema de funcionários com herança,dificil,qwen2_5_coder_7b,prompt_dificil_021/qwen2_5_coder_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codellama_7b,prompt_dificil_022/codellama_7b/Circulo.java,Circulo@2:14,5:12,Circulo(double),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codellama_7b,prompt_dificil_022/codellama_7b/Circulo.java,Circulo@2:14,10:19,calcularArea(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codellama_7b,prompt_dificil_022/codellama_7b/FormaGeometrica.java,FormaGeometrica@2:23,5:28,calcularArea(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codellama_7b,prompt_dificil_022/codellama_7b/FormaGeometrica.java,FormaGeometrica@2:23,7:19,getArea(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codellama_7b,prompt_dificil_022/codellama_7b/FormaGeometrica.java,FormaGeometrica@2:23,11:17,setArea(double),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codellama_7b,prompt_dificil_022/codellama_7b/Principal.java,Principal@2:14,3:24,main(String[]),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codellama_7b,prompt_dificil_022/codellama_7b/Retangulo.java,Retangulo@2:14,6:12,"Retangulo(double, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codellama_7b,prompt_dificil_022/codellama_7b/Retangulo.java,Retangulo@2:14,12:19,calcularArea(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codellama_7b,prompt_dificil_022/codellama_7b/Triangulo.java,Triangulo@2:14,6:12,"Triangulo(double, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codellama_7b,prompt_dificil_022/codellama_7b/Triangulo.java,Triangulo@2:14,12:19,calcularArea(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codegemma_7b,prompt_dificil_022/codegemma_7b/AreaCalculadora.java,AreaCalculadora@4:14,6:24,main(String[]),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codegemma_7b,prompt_dificil_022/codegemma_7b/Circulo.java,Circulo@1:7,4:12,Circulo(double),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codegemma_7b,prompt_dificil_022/codegemma_7b/Circulo.java,Circulo@1:7,9:19,calcularArea(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codegemma_7b,prompt_dificil_022/codegemma_7b/FormaGeometrica.java,FormaGeometrica@1:16,2:28,calcularArea(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codegemma_7b,prompt_dificil_022/codegemma_7b/Retangulo.java,Retangulo@1:7,5:12,"Retangulo(double, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codegemma_7b,prompt_dificil_022/codegemma_7b/Retangulo.java,Retangulo@1:7,11:19,calcularArea(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codegemma_7b,prompt_dificil_022/codegemma_7b/Triangulo.java,Triangulo@1:7,5:12,"Triangulo(double, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,codegemma_7b,prompt_dificil_022/codegemma_7b/Triangulo.java,Triangulo@1:7,11:19,calcularArea(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,qwen2_5_coder_7b,prompt_dificil_022/qwen2_5_coder_7b/Circulo.java,Circulo@1:7,4:12,Circulo(double),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,qwen2_5_coder_7b,prompt_dificil_022/qwen2_5_coder_7b/Circulo.java,Circulo@1:7,9:19,calcularArea(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,qwen2_5_coder_7b,prompt_dificil_022/qwen2_5_coder_7b/FormaGeometrica.java,FormaGeometrica@1:16,2:28,calcularArea(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,qwen2_5_coder_7b,prompt_dificil_022/qwen2_5_coder_7b/Main.java,Main@4:14,5:24,main(String[]),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,qwen2_5_coder_7b,prompt_dificil_022/qwen2_5_coder_7b/Retangulo.java,Retangulo@1:7,5:12,"Retangulo(double, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,qwen2_5_coder_7b,prompt_dificil_022/qwen2_5_coder_7b/Retangulo.java,Retangulo@1:7,11:19,calcularArea(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,qwen2_5_coder_7b,prompt_dificil_022/qwen2_5_coder_7b/Triangulo.java,Triangulo@1:7,5:12,"Triangulo(double, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-022,Sistema de formas geométricas,dificil,qwen2_5_coder_7b,prompt_dificil_022/qwen2_5_coder_7b/Triangulo.java,Triangulo@1:7,11:19,calcularArea(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codellama_7b,prompt_dificil_023/codellama_7b/Compra.java,br.com.exercicio.Compra@5:14,8:12,Compra(MetodoPagamento),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codellama_7b,prompt_dificil_023/codellama_7b/Compra.java,br.com.exercicio.Compra@5:14,12:17,processarPagamento(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codellama_7b,prompt_dificil_023/codellama_7b/Compra.java,br.com.exercicio.Compra@5:14,16:24,main(String[]),metodo,V_PUBLIC,4,ok,1,ok
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codellama_7b,prompt_dificil_023/codellama_7b/MetodoPagamento.java,br.com.exercicio.MetodoPagamento@3:11,4:10,processar(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codellama_7b,prompt_dificil_023/codellama_7b/PagamentoBoleto.java,br.com.exercicio.PagamentoBoleto@3:7,5:17,processar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codellama_7b,prompt_dificil_023/codellama_7b/PagamentoCartao.java,br.com.exercicio.PagamentoCartao@3:7,5:17,processar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codellama_7b,prompt_dificil_023/codellama_7b/PagamentoPix.java,br.com.exercicio.PagamentoPix@3:7,5:17,processar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codegemma_7b,prompt_dificil_023/codegemma_7b/Compra.java,Compra@1:7,4:12,Compra(MetodoPagamento),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codegemma_7b,prompt_dificil_023/codegemma_7b/Compra.java,Compra@1:7,8:17,realizarPagamento(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codegemma_7b,prompt_dificil_023/codegemma_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codegemma_7b,prompt_dificil_023/codegemma_7b/MetodoPagamento.java,MetodoPagamento@1:11,2:10,processarPagamento(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codegemma_7b,prompt_dificil_023/codegemma_7b/PagamentoBoleto.java,PagamentoBoleto@1:7,4:12,PagamentoBoleto(String),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codegemma_7b,prompt_dificil_023/codegemma_7b/PagamentoBoleto.java,PagamentoBoleto@1:7,9:17,processarPagamento(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codegemma_7b,prompt_dificil_023/codegemma_7b/PagamentoCartao.java,PagamentoCartao@1:7,5:12,"PagamentoCartao(String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codegemma_7b,prompt_dificil_023/codegemma_7b/PagamentoCartao.java,PagamentoCartao@1:7,11:17,processarPagamento(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codegemma_7b,prompt_dificil_023/codegemma_7b/PagamentoPix.java,PagamentoPix@1:7,4:12,PagamentoPix(String),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-023,Sistema de pagamentos,dificil,codegemma_7b,prompt_dificil_023/codegemma_7b/PagamentoPix.java,PagamentoPix@1:7,9:17,processarPagamento(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-023,Sistema de pagamentos,dificil,qwen2_5_coder_7b,prompt_dificil_023/qwen2_5_coder_7b/Compra.java,Compra@1:14,4:12,Compra(MetodoPagamento),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-023,Sistema de pagamentos,dificil,qwen2_5_coder_7b,prompt_dificil_023/qwen2_5_coder_7b/Compra.java,Compra@1:14,8:17,realizarCompra(double),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-023,Sistema de pagamentos,dificil,qwen2_5_coder_7b,prompt_dificil_023/qwen2_5_coder_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-023,Sistema de pagamentos,dificil,qwen2_5_coder_7b,prompt_dificil_023/qwen2_5_coder_7b/MetodoPagamento.java,MetodoPagamento@1:18,2:10,processarPagamento(double),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-023,Sistema de pagamentos,dificil,qwen2_5_coder_7b,prompt_dificil_023/qwen2_5_coder_7b/PagamentoBoleto.java,PagamentoBoleto@1:14,3:17,processarPagamento(double),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-023,Sistema de pagamentos,dificil,qwen2_5_coder_7b,prompt_dificil_023/qwen2_5_coder_7b/PagamentoCartao.java,PagamentoCartao@1:14,3:17,processarPagamento(double),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-023,Sistema de pagamentos,dificil,qwen2_5_coder_7b,prompt_dificil_023/qwen2_5_coder_7b/PagamentoPix.java,PagamentoPix@1:14,3:17,processarPagamento(double),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,codellama_7b,prompt_dificil_024/codellama_7b/Animal.java,Animal@2:16,6:12,"Animal(String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,codellama_7b,prompt_dificil_024/codellama_7b/Animal.java,Animal@2:16,11:26,emitirSom(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-024,Sistema de animais,dificil,codellama_7b,prompt_dificil_024/codellama_7b/Animal.java,Animal@2:16,13:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,codellama_7b,prompt_dificil_024/codellama_7b/Animal.java,Animal@2:16,17:16,getIdade(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,codellama_7b,prompt_dificil_024/codellama_7b/Cachorro.java,Cachorro@2:7,3:12,"Cachorro(String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,codellama_7b,prompt_dificil_024/codellama_7b/Cachorro.java,Cachorro@2:7,8:17,emitirSom(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,codellama_7b,prompt_dificil_024/codellama_7b/Gato.java,Gato@2:7,3:12,"Gato(String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,codellama_7b,prompt_dificil_024/codellama_7b/Gato.java,Gato@2:7,8:17,emitirSom(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,codellama_7b,prompt_dificil_024/codellama_7b/Main.java,Main@2:14,3:24,main(String[]),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-dificil-024,Sistema de animais,dificil,codellama_7b,prompt_dificil_024/codellama_7b/Vaca.java,Vaca@2:7,3:12,"Vaca(String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,codellama_7b,prompt_dificil_024/codellama_7b/Vaca.java,Vaca@2:7,8:17,emitirSom(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,codegemma_7b,prompt_dificil_024/codegemma_7b/Animal.java,Animal@1:23,5:12,"Animal(String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,codegemma_7b,prompt_dificil_024/codegemma_7b/Animal.java,Animal@1:23,10:26,emitirSom(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-024,Sistema de animais,dificil,codegemma_7b,prompt_dificil_024/codegemma_7b/Cachorro.java,Cachorro@1:14,2:12,"Cachorro(String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,codegemma_7b,prompt_dificil_024/codegemma_7b/Cachorro.java,Cachorro@1:14,7:17,emitirSom(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,codegemma_7b,prompt_dificil_024/codegemma_7b/Gato.java,Gato@1:14,2:12,"Gato(String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,codegemma_7b,prompt_dificil_024/codegemma_7b/Gato.java,Gato@1:14,7:17,emitirSom(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,codegemma_7b,prompt_dificil_024/codegemma_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-dificil-024,Sistema de animais,dificil,codegemma_7b,prompt_dificil_024/codegemma_7b/Vaca.java,Vaca@1:14,2:12,"Vaca(String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,codegemma_7b,prompt_dificil_024/codegemma_7b/Vaca.java,Vaca@1:14,7:17,emitirSom(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,qwen2_5_coder_7b,prompt_dificil_024/qwen2_5_coder_7b/Animal.java,Animal@1:23,5:12,"Animal(String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,qwen2_5_coder_7b,prompt_dificil_024/qwen2_5_coder_7b/Animal.java,Animal@1:23,10:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,qwen2_5_coder_7b,prompt_dificil_024/qwen2_5_coder_7b/Animal.java,Animal@1:23,14:17,setNome(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,qwen2_5_coder_7b,prompt_dificil_024/qwen2_5_coder_7b/Animal.java,Animal@1:23,18:16,getIdade(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,qwen2_5_coder_7b,prompt_dificil_024/qwen2_5_coder_7b/Animal.java,Animal@1:23,22:17,setIdade(int),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,qwen2_5_coder_7b,prompt_dificil_024/qwen2_5_coder_7b/Animal.java,Animal@1:23,26:26,emitirSom(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-024,Sistema de animais,dificil,qwen2_5_coder_7b,prompt_dificil_024/qwen2_5_coder_7b/Cachorro.java,Cachorro@1:14,2:12,"Cachorro(String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,qwen2_5_coder_7b,prompt_dificil_024/qwen2_5_coder_7b/Cachorro.java,Cachorro@1:14,7:17,emitirSom(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,qwen2_5_coder_7b,prompt_dificil_024/qwen2_5_coder_7b/Gato.java,Gato@1:14,2:12,"Gato(String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,qwen2_5_coder_7b,prompt_dificil_024/qwen2_5_coder_7b/Gato.java,Gato@1:14,7:17,emitirSom(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,qwen2_5_coder_7b,prompt_dificil_024/qwen2_5_coder_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-dificil-024,Sistema de animais,dificil,qwen2_5_coder_7b,prompt_dificil_024/qwen2_5_coder_7b/Vaca.java,Vaca@1:14,2:12,"Vaca(String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-024,Sistema de animais,dificil,qwen2_5_coder_7b,prompt_dificil_024/qwen2_5_coder_7b/Vaca.java,Vaca@1:14,7:17,emitirSom(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codellama_7b,prompt_dificil_025/codellama_7b/Carro.java,Carro@1:7,4:12,"Carro(String, String, int, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codellama_7b,prompt_dificil_025/codellama_7b/Carro.java,Carro@1:7,10:19,calcularConsumo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codellama_7b,prompt_dificil_025/codellama_7b/Main.java,Main@3:14,4:24,main(String[]),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codellama_7b,prompt_dificil_025/codellama_7b/Moto.java,Moto@1:7,4:12,"Moto(String, String, int, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codellama_7b,prompt_dificil_025/codellama_7b/Moto.java,Moto@1:7,10:19,calcularConsumo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codellama_7b,prompt_dificil_025/codellama_7b/Veiculo.java,Veiculo@1:16,6:12,"Veiculo(String, String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codellama_7b,prompt_dificil_025/codellama_7b/Veiculo.java,Veiculo@1:16,12:28,calcularConsumo(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codellama_7b,prompt_dificil_025/codellama_7b/Veiculo.java,Veiculo@1:16,14:19,getMarca(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codellama_7b,prompt_dificil_025/codellama_7b/Veiculo.java,Veiculo@1:16,18:19,getModelo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codellama_7b,prompt_dificil_025/codellama_7b/Veiculo.java,Veiculo@1:16,22:16,getAno(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codegemma_7b,prompt_dificil_025/codegemma_7b/Carro.java,Carro@1:7,5:12,"Carro(String, String, int, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codegemma_7b,prompt_dificil_025/codegemma_7b/Carro.java,Carro@1:7,11:19,calcularConsumo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codegemma_7b,prompt_dificil_025/codegemma_7b/Main.java,Main@1:14,3:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codegemma_7b,prompt_dificil_025/codegemma_7b/Moto.java,Moto@1:7,5:12,"Moto(String, String, int, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codegemma_7b,prompt_dificil_025/codegemma_7b/Moto.java,Moto@1:7,11:19,calcularConsumo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codegemma_7b,prompt_dificil_025/codegemma_7b/Veiculo.java,Veiculo@1:23,7:12,"Veiculo(String, String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codegemma_7b,prompt_dificil_025/codegemma_7b/Veiculo.java,Veiculo@1:23,13:28,calcularConsumo(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codegemma_7b,prompt_dificil_025/codegemma_7b/Veiculo.java,Veiculo@1:23,15:19,getMarca(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codegemma_7b,prompt_dificil_025/codegemma_7b/Veiculo.java,Veiculo@1:23,19:19,getModelo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,codegemma_7b,prompt_dificil_025/codegemma_7b/Veiculo.java,Veiculo@1:23,23:16,getAno(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,qwen2_5_coder_7b,prompt_dificil_025/qwen2_5_coder_7b/Carro.java,Carro@1:14,4:12,"Carro(String, String, int, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,qwen2_5_coder_7b,prompt_dificil_025/qwen2_5_coder_7b/Carro.java,Carro@1:14,10:19,calcularConsumo(double),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,qwen2_5_coder_7b,prompt_dificil_025/qwen2_5_coder_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,qwen2_5_coder_7b,prompt_dificil_025/qwen2_5_coder_7b/Moto.java,Moto@1:14,4:12,"Moto(String, String, int, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,qwen2_5_coder_7b,prompt_dificil_025/qwen2_5_coder_7b/Moto.java,Moto@1:14,10:19,calcularConsumo(double),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,qwen2_5_coder_7b,prompt_dificil_025/qwen2_5_coder_7b/Veiculo.java,Veiculo@1:23,6:12,"Veiculo(String, String, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,qwen2_5_coder_7b,prompt_dificil_025/qwen2_5_coder_7b/Veiculo.java,Veiculo@1:23,12:19,getMarca(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,qwen2_5_coder_7b,prompt_dificil_025/qwen2_5_coder_7b/Veiculo.java,Veiculo@1:23,16:19,getModelo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,qwen2_5_coder_7b,prompt_dificil_025/qwen2_5_coder_7b/Veiculo.java,Veiculo@1:23,20:16,getAno(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-025,Sistema de gerenciamento de veículos,dificil,qwen2_5_coder_7b,prompt_dificil_025/qwen2_5_coder_7b/Veiculo.java,Veiculo@1:23,24:28,calcularConsumo(double),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-026,Sistema de notificações,dificil,codellama_7b,prompt_dificil_026/codellama_7b/GerenciadorNotificacoes.java,GerenciadorNotificacoes@2:14,5:12,GerenciadorNotificacoes(),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,codellama_7b,prompt_dificil_026/codellama_7b/GerenciadorNotificacoes.java,GerenciadorNotificacoes@2:14,9:17,adicionarNotificacao(Notificacao),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,codellama_7b,prompt_dificil_026/codellama_7b/GerenciadorNotificacoes.java,GerenciadorNotificacoes@2:14,13:17,enviarTodasNotificacoes(),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,codellama_7b,prompt_dificil_026/codellama_7b/Notificacao.java,Notificacao@2:18,3:10,enviar(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-026,Sistema de notificações,dificil,codellama_7b,prompt_dificil_026/codellama_7b/NotificacaoEmail.java,NotificacaoEmail@2:14,7:12,"NotificacaoEmail(String, String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,codellama_7b,prompt_dificil_026/codellama_7b/NotificacaoEmail.java,NotificacaoEmail@2:14,14:17,enviar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,codellama_7b,prompt_dificil_026/codellama_7b/NotificacaoPush.java,NotificacaoPush@2:14,7:12,"NotificacaoPush(String, String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,codellama_7b,prompt_dificil_026/codellama_7b/NotificacaoPush.java,NotificacaoPush@2:14,14:17,enviar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,codellama_7b,prompt_dificil_026/codellama_7b/NotificacaoSMS.java,NotificacaoSMS@2:14,6:12,"NotificacaoSMS(String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,codellama_7b,prompt_dificil_026/codellama_7b/NotificacaoSMS.java,NotificacaoSMS@2:14,12:17,enviar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,codegemma_7b,prompt_dificil_026/codegemma_7b/GerenciadorNotificacoes.java,GerenciadorNotificacoes@1:14,4:12,GerenciadorNotificacoes(List<Notificacao>),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,codegemma_7b,prompt_dificil_026/codegemma_7b/GerenciadorNotificacoes.java,GerenciadorNotificacoes@1:14,8:17,enviarTodas(),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,codegemma_7b,prompt_dificil_026/codegemma_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,codegemma_7b,prompt_dificil_026/codegemma_7b/Notificacao.java,Notificacao@1:18,2:10,enviar(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-026,Sistema de notificações,dificil,codegemma_7b,prompt_dificil_026/codegemma_7b/NotificacaoEmail.java,NotificacaoEmail@1:14,5:12,"NotificacaoEmail(String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,codegemma_7b,prompt_dificil_026/codegemma_7b/NotificacaoEmail.java,NotificacaoEmail@1:14,11:17,enviar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,codegemma_7b,prompt_dificil_026/codegemma_7b/NotificacaoPush.java,NotificacaoPush@1:14,5:12,"NotificacaoPush(String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,codegemma_7b,prompt_dificil_026/codegemma_7b/NotificacaoPush.java,NotificacaoPush@1:14,11:17,enviar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,codegemma_7b,prompt_dificil_026/codegemma_7b/NotificacaoSMS.java,NotificacaoSMS@1:14,5:12,"NotificacaoSMS(String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,codegemma_7b,prompt_dificil_026/codegemma_7b/NotificacaoSMS.java,NotificacaoSMS@1:14,11:17,enviar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,qwen2_5_coder_7b,prompt_dificil_026/qwen2_5_coder_7b/GerenciadorNotificacoes.java,GerenciadorNotificacoes@1:14,4:12,GerenciadorNotificacoes(),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,qwen2_5_coder_7b,prompt_dificil_026/qwen2_5_coder_7b/GerenciadorNotificacoes.java,GerenciadorNotificacoes@1:14,8:17,adicionarNotificacao(Notificacao),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,qwen2_5_coder_7b,prompt_dificil_026/qwen2_5_coder_7b/GerenciadorNotificacoes.java,GerenciadorNotificacoes@1:14,12:17,enviarNotificacoes(String),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,qwen2_5_coder_7b,prompt_dificil_026/qwen2_5_coder_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,qwen2_5_coder_7b,prompt_dificil_026/qwen2_5_coder_7b/Notificacao.java,Notificacao@1:18,2:10,enviar(String),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-026,Sistema de notificações,dificil,qwen2_5_coder_7b,prompt_dificil_026/qwen2_5_coder_7b/NotificacaoEmail.java,NotificacaoEmail@1:14,3:17,enviar(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,qwen2_5_coder_7b,prompt_dificil_026/qwen2_5_coder_7b/NotificacaoPush.java,NotificacaoPush@1:14,3:17,enviar(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-026,Sistema de notificações,dificil,qwen2_5_coder_7b,prompt_dificil_026/qwen2_5_coder_7b/NotificacaoSMS.java,NotificacaoSMS@1:14,3:17,enviar(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codellama_7b,prompt_dificil_027/codellama_7b/Desenvolvedor.java,Desenvolvedor@1:7,4:12,"Desenvolvedor(String, double, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codellama_7b,prompt_dificil_027/codellama_7b/Desenvolvedor.java,Desenvolvedor@1:7,9:16,getAnosExperiencia(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codellama_7b,prompt_dificil_027/codellama_7b/Desenvolvedor.java,Desenvolvedor@1:7,14:19,calcularBonificacao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codellama_7b,prompt_dificil_027/codellama_7b/Estagiario.java,Estagiario@1:7,4:12,"Estagiario(String, double, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codellama_7b,prompt_dificil_027/codellama_7b/Estagiario.java,Estagiario@1:7,9:16,getMesesTrabalhados(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codellama_7b,prompt_dificil_027/codellama_7b/Estagiario.java,Estagiario@1:7,14:19,calcularBonificacao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codellama_7b,prompt_dificil_027/codellama_7b/Funcionario.java,Funcionario@1:16,5:12,"Funcionario(String, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codellama_7b,prompt_dificil_027/codellama_7b/Funcionario.java,Funcionario@1:16,10:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codellama_7b,prompt_dificil_027/codellama_7b/Funcionario.java,Funcionario@1:16,14:19,getSalarioBase(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codellama_7b,prompt_dificil_027/codellama_7b/Funcionario.java,Funcionario@1:16,18:28,calcularBonificacao(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codellama_7b,prompt_dificil_027/codellama_7b/Gerente.java,Gerente@1:7,4:12,"Gerente(String, double, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codellama_7b,prompt_dificil_027/codellama_7b/Gerente.java,Gerente@1:7,9:19,getComissao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codellama_7b,prompt_dificil_027/codellama_7b/Gerente.java,Gerente@1:7,14:19,calcularBonificacao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codellama_7b,prompt_dificil_027/codellama_7b/Main.java,Main@4:14,5:24,main(String[]),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codegemma_7b,prompt_dificil_027/codegemma_7b/Desenvolvedor.java,Desenvolvedor@1:14,2:12,"Desenvolvedor(String, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codegemma_7b,prompt_dificil_027/codegemma_7b/Desenvolvedor.java,Desenvolvedor@1:14,7:19,calcularBonificacao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codegemma_7b,prompt_dificil_027/codegemma_7b/Estagiario.java,Estagiario@1:14,2:12,"Estagiario(String, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codegemma_7b,prompt_dificil_027/codegemma_7b/Estagiario.java,Estagiario@1:14,7:19,calcularBonificacao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codegemma_7b,prompt_dificil_027/codegemma_7b/Funcionario.java,Funcionario@1:23,5:12,"Funcionario(String, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codegemma_7b,prompt_dificil_027/codegemma_7b/Funcionario.java,Funcionario@1:23,10:28,calcularBonificacao(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codegemma_7b,prompt_dificil_027/codegemma_7b/Funcionario.java,Funcionario@1:23,12:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codegemma_7b,prompt_dificil_027/codegemma_7b/Funcionario.java,Funcionario@1:23,16:19,getSalarioBase(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codegemma_7b,prompt_dificil_027/codegemma_7b/Gerente.java,Gerente@1:14,2:12,"Gerente(String, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codegemma_7b,prompt_dificil_027/codegemma_7b/Gerente.java,Gerente@1:14,7:19,calcularBonificacao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,codegemma_7b,prompt_dificil_027/codegemma_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,qwen2_5_coder_7b,prompt_dificil_027/qwen2_5_coder_7b/Desenvolvedor.java,Desenvolvedor@1:14,4:12,"Desenvolvedor(String, double, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,qwen2_5_coder_7b,prompt_dificil_027/qwen2_5_coder_7b/Desenvolvedor.java,Desenvolvedor@1:14,10:19,calcularBonificacao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,qwen2_5_coder_7b,prompt_dificil_027/qwen2_5_coder_7b/Estagiario.java,Estagiario@1:14,4:12,"Estagiario(String, double, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,qwen2_5_coder_7b,prompt_dificil_027/qwen2_5_coder_7b/Estagiario.java,Estagiario@1:14,10:19,calcularBonificacao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,qwen2_5_coder_7b,prompt_dificil_027/qwen2_5_coder_7b/Funcionario.java,Funcionario@1:23,5:12,"Funcionario(String, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,qwen2_5_coder_7b,prompt_dificil_027/qwen2_5_coder_7b/Funcionario.java,Funcionario@1:23,10:19,getNome(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,qwen2_5_coder_7b,prompt_dificil_027/qwen2_5_coder_7b/Funcionario.java,Funcionario@1:23,14:19,getSalarioBase(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,qwen2_5_coder_7b,prompt_dificil_027/qwen2_5_coder_7b/Funcionario.java,Funcionario@1:23,18:28,calcularBonificacao(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,qwen2_5_coder_7b,prompt_dificil_027/qwen2_5_coder_7b/Funcionario.java,Funcionario@1:23,21:19,toString(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,qwen2_5_coder_7b,prompt_dificil_027/qwen2_5_coder_7b/Gerente.java,Gerente@1:14,4:12,"Gerente(String, double, int)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,qwen2_5_coder_7b,prompt_dificil_027/qwen2_5_coder_7b/Gerente.java,Gerente@1:14,10:19,calcularBonificacao(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-027,Sistema de funcionários com bonificação,dificil,qwen2_5_coder_7b,prompt_dificil_027/qwen2_5_coder_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codellama_7b,prompt_dificil_028/codellama_7b/Aviao.java,Aviao@2:14,5:12,Aviao(double),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codellama_7b,prompt_dificil_028/codellama_7b/Aviao.java,Aviao@2:14,10:19,calcularCusto(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codellama_7b,prompt_dificil_028/codellama_7b/Aviao.java,Aviao@2:14,15:17,apresentarInformacoes(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codellama_7b,prompt_dificil_028/codellama_7b/Caminhao.java,Caminhao@2:14,5:12,Caminhao(double),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codellama_7b,prompt_dificil_028/codellama_7b/Caminhao.java,Caminhao@2:14,10:19,calcularCusto(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codellama_7b,prompt_dificil_028/codellama_7b/Caminhao.java,Caminhao@2:14,15:17,apresentarInformacoes(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codellama_7b,prompt_dificil_028/codellama_7b/Navio.java,Navio@2:14,5:12,Navio(double),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codellama_7b,prompt_dificil_028/codellama_7b/Navio.java,Navio@2:14,10:19,calcularCusto(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codellama_7b,prompt_dificil_028/codellama_7b/Navio.java,Navio@2:14,15:17,apresentarInformacoes(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codellama_7b,prompt_dificil_028/codellama_7b/Responsavel.java,Responsavel@2:14,5:12,Responsavel(Transportavel),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codellama_7b,prompt_dificil_028/codellama_7b/Responsavel.java,Responsavel@2:14,9:19,calcularCusto(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codellama_7b,prompt_dificil_028/codellama_7b/Responsavel.java,Responsavel@2:14,13:17,apresentarInformacoes(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codellama_7b,prompt_dificil_028/codellama_7b/Transportavel.java,Transportavel@2:18,3:12,calcularCusto(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-028,Sistema de transporte,dificil,codellama_7b,prompt_dificil_028/codellama_7b/Transportavel.java,Transportavel@2:18,4:10,apresentarInformacoes(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-028,Sistema de transporte,dificil,codegemma_7b,prompt_dificil_028/codegemma_7b/Aviao.java,Aviao@1:7,5:12,"Aviao(double, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codegemma_7b,prompt_dificil_028/codegemma_7b/Aviao.java,Aviao@1:7,11:19,calcularCustoTransporte(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codegemma_7b,prompt_dificil_028/codegemma_7b/Aviao.java,Aviao@1:7,16:17,apresentarInformacoesDeslocamento(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codegemma_7b,prompt_dificil_028/codegemma_7b/Caminhao.java,Caminhao@1:7,5:12,"Caminhao(double, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codegemma_7b,prompt_dificil_028/codegemma_7b/Caminhao.java,Caminhao@1:7,11:19,calcularCustoTransporte(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codegemma_7b,prompt_dificil_028/codegemma_7b/Caminhao.java,Caminhao@1:7,16:17,apresentarInformacoesDeslocamento(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codegemma_7b,prompt_dificil_028/codegemma_7b/Navio.java,Navio@1:7,5:12,"Navio(double, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codegemma_7b,prompt_dificil_028/codegemma_7b/Navio.java,Navio@1:7,11:19,calcularCustoTransporte(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codegemma_7b,prompt_dificil_028/codegemma_7b/Navio.java,Navio@1:7,16:17,apresentarInformacoesDeslocamento(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,codegemma_7b,prompt_dificil_028/codegemma_7b/Transportavel.java,Transportavel@1:11,2:12,calcularCustoTransporte(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-028,Sistema de transporte,dificil,codegemma_7b,prompt_dificil_028/codegemma_7b/Transportavel.java,Transportavel@1:11,3:10,apresentarInformacoesDeslocamento(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-028,Sistema de transporte,dificil,codegemma_7b,prompt_dificil_028/codegemma_7b/Transporte.java,Transporte@1:14,2:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,qwen2_5_coder_7b,prompt_dificil_028/qwen2_5_coder_7b/Aviao.java,Aviao@1:14,6:12,"Aviao(String, double, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,qwen2_5_coder_7b,prompt_dificil_028/qwen2_5_coder_7b/Aviao.java,Aviao@1:14,13:19,calcularCusto(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,qwen2_5_coder_7b,prompt_dificil_028/qwen2_5_coder_7b/Aviao.java,Aviao@1:14,18:17,apresentarInformacoes(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,qwen2_5_coder_7b,prompt_dificil_028/qwen2_5_coder_7b/Caminhao.java,Caminhao@1:14,6:12,"Caminhao(String, double, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,qwen2_5_coder_7b,prompt_dificil_028/qwen2_5_coder_7b/Caminhao.java,Caminhao@1:14,13:19,calcularCusto(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,qwen2_5_coder_7b,prompt_dificil_028/qwen2_5_coder_7b/Caminhao.java,Caminhao@1:14,18:17,apresentarInformacoes(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,qwen2_5_coder_7b,prompt_dificil_028/qwen2_5_coder_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,qwen2_5_coder_7b,prompt_dificil_028/qwen2_5_coder_7b/Navio.java,Navio@1:14,6:12,"Navio(String, double, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,qwen2_5_coder_7b,prompt_dificil_028/qwen2_5_coder_7b/Navio.java,Navio@1:14,13:19,calcularCusto(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,qwen2_5_coder_7b,prompt_dificil_028/qwen2_5_coder_7b/Navio.java,Navio@1:14,18:17,apresentarInformacoes(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,qwen2_5_coder_7b,prompt_dificil_028/qwen2_5_coder_7b/Transportadora.java,Transportadora@1:14,2:24,calcularCustos(Transportavel[]),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-dificil-028,Sistema de transporte,dificil,qwen2_5_coder_7b,prompt_dificil_028/qwen2_5_coder_7b/Transportavel.java,Transportavel@1:18,2:12,calcularCusto(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-028,Sistema de transporte,dificil,qwen2_5_coder_7b,prompt_dificil_028/qwen2_5_coder_7b/Transportavel.java,Transportavel@1:18,3:10,apresentarInformacoes(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codellama_7b,prompt_dificil_029/codellama_7b/ContaBancaria.java,ContaBancaria@1:14,5:12,"ContaBancaria(String, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codellama_7b,prompt_dificil_029/codellama_7b/ContaBancaria.java,ContaBancaria@1:14,10:17,depositar(double),metodo,V_PUBLIC,3,ok,1,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codellama_7b,prompt_dificil_029/codellama_7b/ContaBancaria.java,ContaBancaria@1:14,17:17,sacar(double),metodo,V_PUBLIC,3,ok,1,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codellama_7b,prompt_dificil_029/codellama_7b/ContaBancaria.java,ContaBancaria@1:14,24:19,getSaldo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codellama_7b,prompt_dificil_029/codellama_7b/ContaBancaria.java,ContaBancaria@1:14,28:19,getTitular(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codellama_7b,prompt_dificil_029/codellama_7b/ContaBancaria.java,ContaBancaria@1:14,32:17,setTitular(String),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codellama_7b,prompt_dificil_029/codellama_7b/ContaBancaria.java,ContaBancaria@1:14,36:17,setSaldo(double),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codellama_7b,prompt_dificil_029/codellama_7b/ContaBancaria.java,ContaBancaria@1:14,40:24,main(String[]),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codellama_7b,prompt_dificil_029/codellama_7b/DepositoNegativoException.java,DepositoNegativoException@1:7,2:12,DepositoNegativoException(String),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codellama_7b,prompt_dificil_029/codellama_7b/SaldoInsuficienteException.java,SaldoInsuficienteException@1:7,2:12,SaldoInsuficienteException(String),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codegemma_7b,prompt_dificil_029/codegemma_7b/ContaBancaria.java,ContaBancaria@1:14,6:12,"ContaBancaria(String, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codegemma_7b,prompt_dificil_029/codegemma_7b/ContaBancaria.java,ContaBancaria@1:14,11:19,getTitular(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codegemma_7b,prompt_dificil_029/codegemma_7b/ContaBancaria.java,ContaBancaria@1:14,15:19,getSaldo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codegemma_7b,prompt_dificil_029/codegemma_7b/ContaBancaria.java,ContaBancaria@1:14,19:17,depositar(double),metodo,V_PUBLIC,3,ok,1,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codegemma_7b,prompt_dificil_029/codegemma_7b/ContaBancaria.java,ContaBancaria@1:14,26:17,sacar(double),metodo,V_PUBLIC,3,ok,1,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codegemma_7b,prompt_dificil_029/codegemma_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codegemma_7b,prompt_dificil_029/codegemma_7b/SaldoInsuficienteException.java,SaldoInsuficienteException@1:7,2:12,SaldoInsuficienteException(String),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,codegemma_7b,prompt_dificil_029/codegemma_7b/ValorNegativoException.java,ValorNegativoException@1:7,2:12,ValorNegativoException(String),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,qwen2_5_coder_7b,prompt_dificil_029/qwen2_5_coder_7b/ContaBancaria.java,ContaBancaria@1:14,5:12,"ContaBancaria(String, double)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,qwen2_5_coder_7b,prompt_dificil_029/qwen2_5_coder_7b/ContaBancaria.java,ContaBancaria@1:14,10:19,getTitular(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,qwen2_5_coder_7b,prompt_dificil_029/qwen2_5_coder_7b/ContaBancaria.java,ContaBancaria@1:14,14:19,getSaldo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,qwen2_5_coder_7b,prompt_dificil_029/qwen2_5_coder_7b/ContaBancaria.java,ContaBancaria@1:14,18:17,depositar(double),metodo,V_PUBLIC,3,ok,1,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,qwen2_5_coder_7b,prompt_dificil_029/qwen2_5_coder_7b/ContaBancaria.java,ContaBancaria@1:14,25:17,sacar(double),metodo,V_PUBLIC,3,ok,1,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,qwen2_5_coder_7b,prompt_dificil_029/qwen2_5_coder_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,3,ok,2,ok
+PROMPT-dificil-029,Sistema de gerenciamento de contas com exceções,dificil,qwen2_5_coder_7b,prompt_dificil_029/qwen2_5_coder_7b/SaldoInsuficienteException.java,SaldoInsuficienteException@1:7,2:12,SaldoInsuficienteException(String),construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codellama_7b,prompt_dificil_030/codellama_7b/Computador.java,Computador@2:7,5:12,"Computador(String, String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codellama_7b,prompt_dificil_030/codellama_7b/Computador.java,Computador@2:7,11:17,ligar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codellama_7b,prompt_dificil_030/codellama_7b/Computador.java,Computador@2:7,16:17,desligar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codellama_7b,prompt_dificil_030/codellama_7b/Computador.java,Computador@2:7,21:17,conectar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codellama_7b,prompt_dificil_030/codellama_7b/Computador.java,Computador@2:7,26:17,desconectar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codellama_7b,prompt_dificil_030/codellama_7b/Conectavel.java,Conectavel@2:11,3:10,conectar(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codellama_7b,prompt_dificil_030/codellama_7b/Conectavel.java,Conectavel@2:11,4:10,desconectar(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codellama_7b,prompt_dificil_030/codellama_7b/EquipamentoEletronico.java,EquipamentoEletronico@2:16,6:12,"EquipamentoEletronico(String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codellama_7b,prompt_dificil_030/codellama_7b/EquipamentoEletronico.java,EquipamentoEletronico@2:16,11:19,getMarca(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codellama_7b,prompt_dificil_030/codellama_7b/EquipamentoEletronico.java,EquipamentoEletronico@2:16,15:19,getModelo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codellama_7b,prompt_dificil_030/codellama_7b/EquipamentoEletronico.java,EquipamentoEletronico@2:16,19:26,ligar(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codellama_7b,prompt_dificil_030/codellama_7b/EquipamentoEletronico.java,EquipamentoEletronico@2:16,21:26,desligar(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codellama_7b,prompt_dificil_030/codellama_7b/Main.java,Main@2:14,3:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codellama_7b,prompt_dificil_030/codellama_7b/Smartphone.java,Smartphone@2:7,5:12,"Smartphone(String, String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codellama_7b,prompt_dificil_030/codellama_7b/Smartphone.java,Smartphone@2:7,11:17,ligar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codellama_7b,prompt_dificil_030/codellama_7b/Smartphone.java,Smartphone@2:7,16:17,desligar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codellama_7b,prompt_dificil_030/codellama_7b/Smartphone.java,Smartphone@2:7,21:17,conectar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codellama_7b,prompt_dificil_030/codellama_7b/Smartphone.java,Smartphone@2:7,26:17,desconectar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codegemma_7b,prompt_dificil_030/codegemma_7b/Computador.java,Computador@1:14,3:12,"Computador(String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codegemma_7b,prompt_dificil_030/codegemma_7b/Computador.java,Computador@1:14,8:17,ligar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codegemma_7b,prompt_dificil_030/codegemma_7b/Computador.java,Computador@1:14,13:17,desligar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codegemma_7b,prompt_dificil_030/codegemma_7b/Computador.java,Computador@1:14,18:17,conectar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codegemma_7b,prompt_dificil_030/codegemma_7b/Computador.java,Computador@1:14,23:17,desconectar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codegemma_7b,prompt_dificil_030/codegemma_7b/Conectavel.java,Conectavel@1:18,3:10,conectar(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codegemma_7b,prompt_dificil_030/codegemma_7b/Conectavel.java,Conectavel@1:18,5:10,desconectar(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codegemma_7b,prompt_dificil_030/codegemma_7b/EquipamentoEletronico.java,EquipamentoEletronico@1:23,6:12,"EquipamentoEletronico(String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codegemma_7b,prompt_dificil_030/codegemma_7b/EquipamentoEletronico.java,EquipamentoEletronico@1:23,11:26,ligar(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codegemma_7b,prompt_dificil_030/codegemma_7b/EquipamentoEletronico.java,EquipamentoEletronico@1:23,13:26,desligar(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codegemma_7b,prompt_dificil_030/codegemma_7b/Main.java,Main@1:14,3:24,main(String[]),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codegemma_7b,prompt_dificil_030/codegemma_7b/Smartphone.java,Smartphone@1:14,3:12,"Smartphone(String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codegemma_7b,prompt_dificil_030/codegemma_7b/Smartphone.java,Smartphone@1:14,8:17,ligar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codegemma_7b,prompt_dificil_030/codegemma_7b/Smartphone.java,Smartphone@1:14,13:17,desligar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codegemma_7b,prompt_dificil_030/codegemma_7b/Smartphone.java,Smartphone@1:14,18:17,conectar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,codegemma_7b,prompt_dificil_030/codegemma_7b/Smartphone.java,Smartphone@1:14,23:17,desconectar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,qwen2_5_coder_7b,prompt_dificil_030/qwen2_5_coder_7b/Computador.java,Computador@1:14,2:12,"Computador(String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,qwen2_5_coder_7b,prompt_dificil_030/qwen2_5_coder_7b/Computador.java,Computador@1:14,7:17,ligar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,qwen2_5_coder_7b,prompt_dificil_030/qwen2_5_coder_7b/Computador.java,Computador@1:14,12:17,desligar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,qwen2_5_coder_7b,prompt_dificil_030/qwen2_5_coder_7b/Computador.java,Computador@1:14,17:17,conectar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,qwen2_5_coder_7b,prompt_dificil_030/qwen2_5_coder_7b/Computador.java,Computador@1:14,22:17,desconectar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,qwen2_5_coder_7b,prompt_dificil_030/qwen2_5_coder_7b/Conectavel.java,Conectavel@1:18,2:10,conectar(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,qwen2_5_coder_7b,prompt_dificil_030/qwen2_5_coder_7b/Conectavel.java,Conectavel@1:18,3:10,desconectar(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,qwen2_5_coder_7b,prompt_dificil_030/qwen2_5_coder_7b/EquipamentoEletronico.java,EquipamentoEletronico@1:23,5:12,"EquipamentoEletronico(String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,qwen2_5_coder_7b,prompt_dificil_030/qwen2_5_coder_7b/EquipamentoEletronico.java,EquipamentoEletronico@1:23,10:19,getMarca(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,qwen2_5_coder_7b,prompt_dificil_030/qwen2_5_coder_7b/EquipamentoEletronico.java,EquipamentoEletronico@1:23,14:19,getModelo(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,qwen2_5_coder_7b,prompt_dificil_030/qwen2_5_coder_7b/EquipamentoEletronico.java,EquipamentoEletronico@1:23,18:26,ligar(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,qwen2_5_coder_7b,prompt_dificil_030/qwen2_5_coder_7b/EquipamentoEletronico.java,EquipamentoEletronico@1:23,20:26,desligar(),metodo,V_PUBLIC,,na_sem_corpo,,na_sem_corpo
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,qwen2_5_coder_7b,prompt_dificil_030/qwen2_5_coder_7b/Main.java,Main@1:14,2:24,main(String[]),metodo,V_PUBLIC,2,ok,1,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,qwen2_5_coder_7b,prompt_dificil_030/qwen2_5_coder_7b/Smartphone.java,Smartphone@1:14,2:12,"Smartphone(String, String)",construtor,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,qwen2_5_coder_7b,prompt_dificil_030/qwen2_5_coder_7b/Smartphone.java,Smartphone@1:14,7:17,ligar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,qwen2_5_coder_7b,prompt_dificil_030/qwen2_5_coder_7b/Smartphone.java,Smartphone@1:14,12:17,desligar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,qwen2_5_coder_7b,prompt_dificil_030/qwen2_5_coder_7b/Smartphone.java,Smartphone@1:14,17:17,conectar(),metodo,V_PUBLIC,1,ok,0,ok
+PROMPT-dificil-030,Sistema de equipamentos eletrônicos,dificil,qwen2_5_coder_7b,prompt_dificil_030/qwen2_5_coder_7b/Smartphone.java,Smartphone@1:14,22:17,desconectar(),metodo,V_PUBLIC,1,ok,0,ok

@@ -1,0 +1,8 @@
+// Método main
+public static void main(String[] args) {
+    Pedido pedido = new Pedido();
+    pedido.adicionarItem(new Produto("Produto 1", 10.0), 2);
+    pedido.adicionarItem(new Produto("Produto 2", 20.0), 3);
+    pedido.adicionarItem(new Produto("Produto 3", 30.0), 4);
+    pedido.exibirResumo();
+}

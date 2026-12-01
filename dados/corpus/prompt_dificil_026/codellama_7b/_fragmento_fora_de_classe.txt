@@ -1,0 +1,10 @@
+// Método main
+public static void main(String[] args) {
+    GerenciadorNotificacoes gerenciador = new GerenciadorNotificacoes();
+
+    gerenciador.adicionarNotificacao(new NotificacaoEmail("email@exemplo.com", "Assunto", "Mensagem"));
+    gerenciador.adicionarNotificacao(new NotificacaoSMS("+55 11 99999-9999", "Mensagem"));
+    gerenciador.adicionarNotificacao(new NotificacaoPush("+55 11 99999-9999", "Título", "Mensagem"));
+
+    gerenciador.enviarTodasNotificacoes();
+}

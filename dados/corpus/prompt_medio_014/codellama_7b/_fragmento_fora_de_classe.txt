@@ -1,0 +1,25 @@
+// Método main
+public static void main(String[] args) {
+    SistemaEscolar sistemaEscolar = new SistemaEscolar();
+
+    Aluno aluno1 = new Aluno("João", 1234);
+    Aluno aluno2 = new Aluno("Maria", 5678);
+    Disciplina disciplina1 = new Disciplina("Matemática");
+    Disciplina disciplina2 = new Disciplina("Português");
+
+    sistemaEscolar.cadastrarAluno(aluno1);
+    sistemaEscolar.cadastrarAluno(aluno2);
+    sistemaEscolar.cadastrarDisciplina(disciplina1);
+    sistemaEscolar.cadastrarDisciplina(disciplina2);
+
+    sistemaEscolar.adicionarNota(aluno1, disciplina1, 9.5f);
+    sistemaEscolar.adicionarNota(aluno1, disciplina2, 8.5f);
+    sistemaEscolar.adicionarNota(aluno2, disciplina1, 7.5f);
+    sistemaEscolar.adicionarNota(aluno2, disciplina2, 9.5f);
+
+    sistemaEscolar.calcularMedia(aluno1, disciplina1);
+    sistemaEscolar.calcularMedia(aluno2, disciplina2);
+
+    sistemaEscolar.consultarSituacao(aluno1, disciplina1);
+    sistemaEscolar.consultarSituacao(aluno2, disciplina2);
+}

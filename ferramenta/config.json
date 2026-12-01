@@ -1,0 +1,8 @@
+{
+  "ferramenta": "1.0.0",
+  "pmd": "7.29.0",
+  "gson": "2.15.0",
+  "java_fonte": "21",
+  "modelos": ["codellama_7b", "codegemma_7b", "qwen2_5_coder_7b"],
+  "arquivos_esperados": 301
+}

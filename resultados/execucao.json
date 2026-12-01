@@ -1,0 +1,50 @@
+{
+  "ferramenta": "1.0.0",
+  "pmd": "7.29.0",
+  "gson": "2.15.0",
+  "java_fonte": "21",
+  "modelos": [
+    "codellama_7b",
+    "codegemma_7b",
+    "qwen2_5_coder_7b"
+  ],
+  "arquivos_esperados": 301,
+  "python": "3.12.14",
+  "runtime_java": "openjdk version \"25.0.5\" 2026-10-20 LTS\nOpenJDK Runtime Environment Temurin-25.0.5+8 (build 25.0.5+8-LTS)\nOpenJDK 64-Bit Server VM Temurin-25.0.5+8 (build 25.0.5+8-LTS, mixed mode, sharing)",
+  "inputs_sha256": "428bf46f5fc34e878bb5e1e5ab529e9fd6f771acd7885496e69e7c567a63538e",
+  "totais": {
+    "programas": 90,
+    "estados": {
+      "valido": 84,
+      "parcial": 6
+    },
+    "arquivos": 301,
+    "analisados": 300,
+    "tipos": 300,
+    "metodos": 731,
+    "operacoes": 930,
+    "fragmentos": 5
+  },
+  "jars": {
+    "antlr4-runtime-4.13.2.jar": "dd3e8a13a2d669bf84fb8d834de35ce4875f27157698d206241ec8488aadcaf7",
+    "asm-9.11.1.jar": "ae4e6e10d59d0a1500317764b21881ad883f8550e33c66e6142f7032c6fb566c",
+    "checker-qual-3.55.1.jar": "857658c8bdcbff794949a8d9922f88d63ee3751c203c7cd7d21ea97f9e745288",
+    "commons-io-2.22.0.jar": "2b9a7b1f726fb86216dbd2c8321eabe0221dbd5b1be81c18e1cb53811b104758",
+    "commons-lang3-3.21.0.jar": "a2af247ec4db6eb8947e18e23e0433e4871a7c5d0a40e1f92e46ede54ae1defe",
+    "error_prone_annotations-2.50.0.jar": "4667724877f1d37a689202da191e23efa7657c62eef93ccdac406eccfe5cdd0a",
+    "failureaccess-1.0.3.jar": "cbfc3906b19b8f55dd7cfd6dfe0aa4532e834250d7f080bd8d211a3e246b59cb",
+    "gson-2.15.0.jar": "96d3dd843dc2911de01cdabcd50064cb9e860353102a0a78c96fd833d396fc7d",
+    "gson-extras-3.3.0.jar": "54be55d601de31867daa1e22f25ee75219a78f9132c747dcc90f6c4b29aaf674",
+    "guava-33.7.2-jre.jar": "b530942257fb935f8b2cfaa5f8eb5bd59c555fd8e8d01b8ce98912e077ea606c",
+    "jspecify-1.0.1.jar": "070d75f261fe4c5b8202508366715f7f2d4660f88c8ef7e6d3575e48c9683b66",
+    "nice-xml-messages-3.1.jar": "0b4ceb5b8362d43c9c6c49b1bd57f1c5da54d3c5c7c305fa39c0a04462bb4799",
+    "pcollections-4.0.2.jar": "2bbeef5797a241300c4f7513cd546239629ed7deda4fc0c31df90bb95f5f13ef",
+    "pmd-core-7.29.0.jar": "f73a3236b8d312eb90fdc3c5ef33252f873bc152f1a764e64736dfb726d62962",
+    "pmd-java-7.29.0.jar": "671602be3006a6c8d20d5303951e1cbfe1ddec51600641dd571b849f16a15f0c",
+    "Saxon-HE-12.10.jar": "b571af282f25d7301059f788b9a149aab8b5cdc14ef3d212dc5425d3dcbb9a97",
+    "slf4j-api-1.7.36.jar": "d3ef575e3e4979678dc01bf1dcce51021493b4d11fb7f1be8ad982877c16a1c0",
+    "slf4j-simple-1.7.36.jar": "2f39bed943d624dfa8f4102d0571283a10870b6aa36f197a8a506f147010c10f",
+    "xmlresolver-5.3.3.jar": "1fe4d5b92f708dcdb82dbce12919e0171e6b5ca62c6dca6220483625098feb5f",
+    "xmlresolver-5.3.3-data.jar": "b0c487ad2f3e558be8d829c916d2458d10aca6a5bafa7a4d0524b70845e48a5c"
+  }
+}

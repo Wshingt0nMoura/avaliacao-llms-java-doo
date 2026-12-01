@@ -1,0 +1,14 @@
+// Método main
+public static void main(String[] args) {
+    Responsavel responsavel = new Responsavel(new Caminhao(100.0));
+    responsavel.calcularCusto();
+    responsavel.apresentarInformacoes();
+
+    responsavel = new Responsavel(new Navio(200.0));
+    responsavel.calcularCusto();
+    responsavel.apresentarInformacoes();
+
+    responsavel = new Responsavel(new Aviao(300.0));
+    responsavel.calcularCusto();
+    responsavel.apresentarInformacoes();
+}

@@ -1,0 +1,3 @@
+interface MetodoPagamento {
+    void processarPagamento();
+}
